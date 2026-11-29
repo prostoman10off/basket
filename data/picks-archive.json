@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T07:12:09.075Z",
-  "source_updated_at": "2026-11-29T07:11:47.304096+00:00",
+  "updated_at": "2026-11-29T07:13:04.462Z",
+  "source_updated_at": "2026-11-29T07:12:44.991485+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -13608,6 +13608,14 @@
       }
     },
     "401910052": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-11-29T07:12:16.226683+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -13618,6 +13626,14 @@
       }
     },
     "401910053": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHX",
+        "picked_team": "Phoenix Suns",
+        "voted_at": "2026-11-29T07:12:44.991485+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",

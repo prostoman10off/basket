@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T07:12:09.235Z",
+  "updatedAt": "2026-11-29T07:13:04.628Z",
   "sourceUpdatedAt": {
-    "picks": "2026-11-29T07:12:09.075Z",
-    "currentSeason": "2026-11-29T07:12:09.009Z",
-    "previousSeason": "2026-11-29T07:12:09.009Z"
+    "picks": "2026-11-29T07:13:04.462Z",
+    "currentSeason": "2026-11-29T07:13:04.403Z",
+    "previousSeason": "2026-11-29T07:13:04.403Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 197,
       "correctPicks": 197,
       "wrongPicks": 89,
-      "pendingPicks": 2,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 288,
+      "totalPicks": 290,
       "gradedPicks": 286,
       "accuracy": 69,
       "place": 2
@@ -1305,6 +1305,23 @@
       "homeTeamAbbr": "POR"
     },
     {
+      "id": "401910053_ivan",
+      "gameId": "401910053",
+      "gameDate": "2026-11-29T22:00Z",
+      "gameName": "Phoenix Suns at Utah Jazz",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHX",
+      "pickedTeamName": "Phoenix Suns",
+      "votedAt": "2026-11-29T07:12:44.991485+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHX",
+      "homeTeamAbbr": "UTA"
+    },
+    {
       "id": "401910053_andrei",
       "gameId": "401910053",
       "gameDate": "2026-11-29T22:00Z",
@@ -1354,6 +1371,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "LAL",
       "homeTeamAbbr": "MEM"
+    },
+    {
+      "id": "401910052_ivan",
+      "gameId": "401910052",
+      "gameDate": "2026-11-29T21:00Z",
+      "gameName": "Boston Celtics at San Antonio Spurs",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-11-29T07:12:16.226683+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "SAS"
     },
     {
       "id": "401910052_andrei",
