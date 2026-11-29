@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:46:49.192847+00:00",
+  "updated_at": "2026-11-29T09:46:57.400421+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -13994,6 +13994,14 @@
         "picked_abbr": "PHX",
         "picked_team": "Phoenix Suns",
         "voted_at": "2026-11-29T07:12:44.991485+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "PHX",
+        "picked_team": "Phoenix Suns",
+        "voted_at": "2026-11-29T09:46:57.400421+00:00"
       }
     },
     "401910055": {
