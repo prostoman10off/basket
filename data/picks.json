@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:46:27.669441+00:00",
+  "updated_at": "2026-11-29T09:46:42.207204+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -13942,6 +13942,14 @@
         "picked_abbr": "LAL",
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-11-29T07:11:47.304096+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-11-29T09:46:42.207204+00:00"
       }
     },
     "401910052": {
