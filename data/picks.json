@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:13:22.699267+00:00",
+  "updated_at": "2026-11-29T07:13:40.979344+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14034,6 +14034,14 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-11-29T06:31:18.939936+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-11-29T07:13:40.979344+00:00"
       }
     },
     "401910059": {
