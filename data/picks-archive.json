@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T05:52:29.883Z",
-  "source_updated_at": "2026-11-29T05:52:11.198805+00:00",
+  "updated_at": "2026-11-29T06:04:37.608Z",
+  "source_updated_at": "2026-11-29T06:04:20.478335+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -4433,6 +4433,136 @@
       "home_abbr": "HOU",
       "status": "pre",
       "status_detail": "Sat, November 28th at 8:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910051": {
+      "event_id": "401910051",
+      "date": "2026-11-29T21:00Z",
+      "name": "Los Angeles Lakers at Memphis Grizzlies",
+      "short_name": "LAL @ MEM",
+      "away_team": "Los Angeles Lakers",
+      "away_abbr": "LAL",
+      "home_team": "Memphis Grizzlies",
+      "home_abbr": "MEM",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 4:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910052": {
+      "event_id": "401910052",
+      "date": "2026-11-29T21:00Z",
+      "name": "Boston Celtics at San Antonio Spurs",
+      "short_name": "BOS @ SA",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "San Antonio Spurs",
+      "home_abbr": "SA",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 4:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910053": {
+      "event_id": "401910053",
+      "date": "2026-11-29T22:00Z",
+      "name": "Phoenix Suns at Utah Jazz",
+      "short_name": "PHX @ UTAH",
+      "away_team": "Phoenix Suns",
+      "away_abbr": "PHX",
+      "home_team": "Utah Jazz",
+      "home_abbr": "UTAH",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910054": {
+      "event_id": "401910054",
+      "date": "2026-11-29T20:30Z",
+      "name": "Miami Heat at Cleveland Cavaliers",
+      "short_name": "MIA @ CLE",
+      "away_team": "Miami Heat",
+      "away_abbr": "MIA",
+      "home_team": "Cleveland Cavaliers",
+      "home_abbr": "CLE",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 3:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910055": {
+      "event_id": "401910055",
+      "date": "2026-11-29T23:00Z",
+      "name": "Orlando Magic at Detroit Pistons",
+      "short_name": "ORL @ DET",
+      "away_team": "Orlando Magic",
+      "away_abbr": "ORL",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910056": {
+      "event_id": "401910056",
+      "date": "2026-11-29T23:00Z",
+      "name": "Atlanta Hawks at New York Knicks",
+      "short_name": "ATL @ NY",
+      "away_team": "Atlanta Hawks",
+      "away_abbr": "ATL",
+      "home_team": "New York Knicks",
+      "home_abbr": "NY",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910057": {
+      "event_id": "401910057",
+      "date": "2026-11-29T23:00Z",
+      "name": "Denver Nuggets at Toronto Raptors",
+      "short_name": "DEN @ TOR",
+      "away_team": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910058": {
+      "event_id": "401910058",
+      "date": "2026-11-29T23:00Z",
+      "name": "New Orleans Pelicans at Portland Trail Blazers",
+      "short_name": "NO @ POR",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910059": {
+      "event_id": "401910059",
+      "date": "2026-11-30T01:30Z",
+      "name": "LA Clippers at Golden State Warriors",
+      "short_name": "LAC @ GS",
+      "away_team": "LA Clippers",
+      "away_abbr": "LAC",
+      "home_team": "Golden State Warriors",
+      "home_abbr": "GS",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 8:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910060": {
+      "event_id": "401910060",
+      "date": "2026-11-30T02:00Z",
+      "name": "Minnesota Timberwolves at Sacramento Kings",
+      "short_name": "MIN @ SAC",
+      "away_team": "Minnesota Timberwolves",
+      "away_abbr": "MIN",
+      "home_team": "Sacramento Kings",
+      "home_abbr": "SAC",
+      "status": "pre",
+      "status_detail": "Sun, November 29th at 9:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -13459,6 +13589,16 @@
         "voted_at": "2026-11-28T08:29:42.401023+00:00"
       }
     },
+    "401910051": {},
+    "401910052": {},
+    "401910053": {},
+    "401910054": {},
+    "401910055": {},
+    "401910056": {},
+    "401910057": {},
+    "401910058": {},
+    "401910059": {},
+    "401910060": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
