@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-11-29T09:48:16.554Z",
+  "updatedAt": "2026-11-29T09:55:40.981Z",
   "sourceUpdatedAt": {
-    "picks": "2026-11-29T09:48:16.388Z",
-    "currentSeason": "2026-11-29T09:48:16.325Z",
-    "previousSeason": "2026-11-29T09:48:16.325Z"
+    "picks": "2026-11-29T09:55:40.722Z",
+    "currentSeason": "2026-11-29T09:55:40.529Z",
+    "previousSeason": "2026-11-29T09:55:40.529Z"
   },
   "scoring": {
     "correct": 1,
@@ -1229,7 +1229,7 @@
       "playerPhoto": "Seva.jpg",
       "pickedTeamAbbr": "MIN",
       "pickedTeamName": "Minnesota Timberwolves",
-      "votedAt": "2026-11-29T09:47:52.289981+00:00",
+      "votedAt": "2026-11-29T09:55:25.521087+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
