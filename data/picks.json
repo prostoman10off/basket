@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:34:04.999457+00:00",
+  "updated_at": "2026-11-30T06:57:53.305616+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14267,6 +14267,14 @@
         "picked_abbr": "WSH",
         "picked_team": "Washington Wizards",
         "voted_at": "2026-11-30T06:33:30.659936+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-11-30T06:57:53.305616+00:00"
       }
     },
     "401910062": {
