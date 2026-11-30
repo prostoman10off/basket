@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T06:34:32.429Z",
-  "source_updated_at": "2026-11-30T06:34:04.999457+00:00",
+  "updated_at": "2026-11-30T06:58:54.518Z",
+  "source_updated_at": "2026-11-30T06:58:28.065637+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -13949,6 +13949,14 @@
         "picked_team": "Charlotte Hornets",
         "voted_at": "2026-11-30T06:28:46.424847+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-11-30T06:57:53.305616+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -13966,6 +13974,14 @@
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
         "voted_at": "2026-11-30T06:28:53.120658+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-11-30T06:58:00.152070+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -13985,6 +14001,14 @@
         "picked_team": "Oklahoma City Thunder",
         "voted_at": "2026-11-30T06:29:18.805357+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-11-30T06:58:05.600386+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -14002,6 +14026,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-11-30T06:29:02.457604+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-11-30T06:58:10.684007+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -14021,6 +14053,14 @@
         "picked_team": "Boston Celtics",
         "voted_at": "2026-11-30T06:29:29.282857+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-11-30T06:58:15.851550+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -14039,6 +14079,14 @@
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-11-30T06:29:42.173429+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-11-30T06:58:20.995945+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -14056,6 +14104,14 @@
         "picked_abbr": "NO",
         "picked_team": "New Orleans Pelicans",
         "voted_at": "2026-11-30T06:29:50.201672+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-11-30T06:58:28.065637+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
