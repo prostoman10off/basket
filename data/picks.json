@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:58:20.995945+00:00",
+  "updated_at": "2026-11-30T06:58:28.065637+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14423,6 +14423,14 @@
         "picked_abbr": "SAC",
         "picked_team": "Sacramento Kings",
         "voted_at": "2026-11-30T06:34:04.999457+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-11-30T06:58:28.065637+00:00"
       }
     }
   },
@@ -18005,7 +18013,7 @@
         "58800473",
         "5280657145"
       ],
-      "accepted_at": null,
+      "accepted_at": "2026-11-30T06:58:28.065637+00:00",
       "closed": false,
       "closed_at": null,
       "chat_id": -1003329582837,
