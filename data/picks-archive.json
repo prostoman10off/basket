@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T17:56:05.685Z",
-  "source_updated_at": "2026-11-29T16:59:26.228934+00:00",
+  "updated_at": "2026-11-30T06:00:49.454Z",
+  "source_updated_at": "2026-11-30T06:00:33.597980+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -4563,6 +4563,97 @@
       "home_abbr": "SAC",
       "status": "pre",
       "status_detail": "Sun, November 29th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910061": {
+      "event_id": "401910061",
+      "date": "2026-12-01T00:00Z",
+      "name": "Washington Wizards at Charlotte Hornets",
+      "short_name": "WSH @ CHA",
+      "away_team": "Washington Wizards",
+      "away_abbr": "WSH",
+      "home_team": "Charlotte Hornets",
+      "home_abbr": "CHA",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910062": {
+      "event_id": "401910062",
+      "date": "2026-12-01T00:00Z",
+      "name": "Denver Nuggets at Detroit Pistons",
+      "short_name": "DEN @ DET",
+      "away_team": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910063": {
+      "event_id": "401910063",
+      "date": "2026-12-01T00:30Z",
+      "name": "Oklahoma City Thunder at Brooklyn Nets",
+      "short_name": "OKC @ BKN",
+      "away_team": "Oklahoma City Thunder",
+      "away_abbr": "OKC",
+      "home_team": "Brooklyn Nets",
+      "home_abbr": "BKN",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910064": {
+      "event_id": "401910064",
+      "date": "2026-12-01T00:30Z",
+      "name": "Los Angeles Lakers at Houston Rockets",
+      "short_name": "LAL @ HOU",
+      "away_team": "Los Angeles Lakers",
+      "away_abbr": "LAL",
+      "home_team": "Houston Rockets",
+      "home_abbr": "HOU",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910065": {
+      "event_id": "401910065",
+      "date": "2026-12-01T01:00Z",
+      "name": "Boston Celtics at Dallas Mavericks",
+      "short_name": "BOS @ DAL",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Dallas Mavericks",
+      "home_abbr": "DAL",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910066": {
+      "event_id": "401910066",
+      "date": "2026-12-01T01:00Z",
+      "name": "San Antonio Spurs at Milwaukee Bucks",
+      "short_name": "SA @ MIL",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Milwaukee Bucks",
+      "home_abbr": "MIL",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910067": {
+      "event_id": "401910067",
+      "date": "2026-12-01T03:00Z",
+      "name": "New Orleans Pelicans at Sacramento Kings",
+      "short_name": "NO @ SAC",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Sacramento Kings",
+      "home_abbr": "SAC",
+      "status": "pre",
+      "status_detail": "Mon, November 30th at 10:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -13849,6 +13940,13 @@
         "voted_at": "2026-11-29T06:31:32.264479+00:00"
       }
     },
+    "401910061": {},
+    "401910062": {},
+    "401910063": {},
+    "401910064": {},
+    "401910065": {},
+    "401910066": {},
+    "401910067": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
