@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T06:29:50.201672+00:00",
+  "updated_at": "2026-11-30T06:33:30.659936+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14259,6 +14259,14 @@
         "picked_abbr": "CHA",
         "picked_team": "Charlotte Hornets",
         "voted_at": "2026-11-30T06:28:46.424847+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-11-30T06:33:30.659936+00:00"
       }
     },
     "401910062": {
