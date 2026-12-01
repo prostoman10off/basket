@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:12:46.095314+00:00",
+  "updated_at": "2026-12-01T06:12:50.894685+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14709,6 +14709,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-01T06:08:21.869216+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-01T06:12:50.894685+00:00"
       }
     },
     "401910074": {
