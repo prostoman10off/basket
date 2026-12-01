@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:08:04.843767+00:00",
+  "updated_at": "2026-12-01T06:08:09.934919+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -14617,6 +14617,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-01T06:04:54.508815+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-01T06:08:09.934919+00:00"
       }
     },
     "401910073": {
