@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T06:03:57.435Z",
-  "source_updated_at": "2026-12-01T06:03:38.770231+00:00",
+  "updated_at": "2026-12-01T06:05:56.938Z",
+  "source_updated_at": "2026-12-01T06:05:30.797841+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -14226,14 +14226,86 @@
         "voted_at": "2026-11-30T06:34:04.999457+00:00"
       }
     },
-    "401910068": {},
-    "401910069": {},
-    "401910070": {},
-    "401910071": {},
-    "401910072": {},
-    "401910073": {},
-    "401910074": {},
-    "401910075": {},
+    "401910068": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "CLE",
+        "picked_team": "Cleveland Cavaliers",
+        "voted_at": "2026-12-01T06:04:18.548274+00:00"
+      }
+    },
+    "401910069": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-01T06:04:30.966729+00:00"
+      }
+    },
+    "401910070": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-01T06:04:38.591640+00:00"
+      }
+    },
+    "401910071": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-01T06:04:48.032831+00:00"
+      }
+    },
+    "401910072": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-01T06:04:54.508815+00:00"
+      }
+    },
+    "401910073": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHX",
+        "picked_team": "Phoenix Suns",
+        "voted_at": "2026-12-01T06:05:15.994967+00:00"
+      }
+    },
+    "401910074": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-01T06:05:30.797841+00:00"
+      }
+    },
+    "401910075": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-01T06:05:23.065258+00:00"
+      }
+    },
     "401914101": {
       "42552913": {
         "user_id": 42552913,

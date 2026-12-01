@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-01T06:03:57.382Z",
+  "updatedAt": "2026-12-01T06:05:56.890Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910067",
+      "name": "New Orleans Pelicans at Sacramento Kings",
+      "shortName": "NO @ SAC",
+      "date": "2026-12-01T03:00Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "23",
+        "name": "Sacramento Kings",
+        "shortName": "Kings",
+        "abbreviation": "SAC",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "score": 105
+      },
+      "awayTeam": {
+        "id": "3",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "abbreviation": "NO",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "score": 113
+      }
+    },
     {
       "id": "401910065",
       "name": "Boston Celtics at Dallas Mavericks",
