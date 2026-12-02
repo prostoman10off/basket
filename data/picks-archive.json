@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T07:19:34.985Z",
-  "source_updated_at": "2026-12-02T07:19:10.861048+00:00",
+  "updated_at": "2026-12-02T07:20:55.242Z",
+  "source_updated_at": "2026-12-02T07:20:15.186345+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -14760,6 +14760,14 @@
       }
     },
     "401910083": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHX",
+        "picked_team": "Phoenix Suns",
+        "voted_at": "2026-12-02T07:20:08.215114+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -14778,6 +14786,14 @@
       }
     },
     "401910084": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-02T07:20:15.186345+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -14796,6 +14812,14 @@
       }
     },
     "401910085": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "ATL",
+        "picked_team": "Atlanta Hawks",
+        "voted_at": "2026-12-02T07:19:58.719793+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -14814,6 +14838,14 @@
       }
     },
     "401910088": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-02T07:19:49.742830+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
