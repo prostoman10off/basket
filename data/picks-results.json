@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-02T06:44:15.016Z",
+  "updatedAt": "2026-12-02T07:17:47.215Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-02T06:44:14.839Z",
-    "currentSeason": "2026-12-02T06:44:14.778Z",
-    "previousSeason": "2026-12-02T06:44:14.778Z"
+    "picks": "2026-12-02T07:17:47.084Z",
+    "currentSeason": "2026-12-02T07:17:47.029Z",
+    "previousSeason": "2026-12-02T07:17:47.029Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 211,
       "correctPicks": 211,
       "wrongPicks": 100,
-      "pendingPicks": 0,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 311,
+      "totalPicks": 315,
       "gradedPicks": 311,
       "accuracy": 68,
       "place": 2
@@ -1395,6 +1395,23 @@
       "homeTeamAbbr": "DAL"
     },
     {
+      "id": "401910080_ivan",
+      "gameId": "401910080",
+      "gameDate": "2026-12-03T01:00Z",
+      "gameName": "New York Knicks at Milwaukee Bucks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "NYK",
+      "pickedTeamName": "New York Knicks",
+      "votedAt": "2026-12-02T07:17:21.829976+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NYK",
+      "homeTeamAbbr": "MIL"
+    },
+    {
       "id": "401910080_seva",
       "gameId": "401910080",
       "gameDate": "2026-12-03T01:00Z",
@@ -1565,6 +1582,23 @@
       "homeTeamAbbr": "SAS"
     },
     {
+      "id": "401910078_ivan",
+      "gameId": "401910078",
+      "gameDate": "2026-12-03T00:30Z",
+      "gameName": "Charlotte Hornets at Boston Celtics",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-02T07:16:44.672360+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CHA",
+      "homeTeamAbbr": "BOS"
+    },
+    {
       "id": "401910078_seva",
       "gameId": "401910078",
       "gameDate": "2026-12-03T00:30Z",
@@ -1599,6 +1633,23 @@
       "homeTeamAbbr": "BOS"
     },
     {
+      "id": "401910076_ivan",
+      "gameId": "401910076",
+      "gameDate": "2026-12-03T00:00Z",
+      "gameName": "Memphis Grizzlies at Detroit Pistons",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MEM",
+      "pickedTeamName": "Memphis Grizzlies",
+      "votedAt": "2026-12-02T07:16:27.816576+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MEM",
+      "homeTeamAbbr": "DET"
+    },
+    {
       "id": "401910076_seva",
       "gameId": "401910076",
       "gameDate": "2026-12-03T00:00Z",
@@ -1631,6 +1682,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "MEM",
       "homeTeamAbbr": "DET"
+    },
+    {
+      "id": "401910077_ivan",
+      "gameId": "401910077",
+      "gameDate": "2026-12-03T00:00Z",
+      "gameName": "Denver Nuggets at Philadelphia 76ers",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-02T07:16:36.988650+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DEN",
+      "homeTeamAbbr": "PHI"
     },
     {
       "id": "401910077_seva",
