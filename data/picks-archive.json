@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T07:17:47.084Z",
-  "source_updated_at": "2026-12-02T07:17:21.829976+00:00",
+  "updated_at": "2026-12-02T07:19:34.985Z",
+  "source_updated_at": "2026-12-02T07:19:10.861048+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -14656,6 +14656,14 @@
       }
     },
     "401910079": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DAL",
+        "picked_team": "Dallas Mavericks",
+        "voted_at": "2026-12-02T07:18:52.258538+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -14700,6 +14708,14 @@
       }
     },
     "401910081": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-02T07:18:59.990582+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -14718,6 +14734,14 @@
       }
     },
     "401910082": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-02T07:19:10.861048+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
