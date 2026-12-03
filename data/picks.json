@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:59:26.119040+00:00",
+  "updated_at": "2026-12-03T06:01:04.227842+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -5056,6 +5056,45 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Wed, December 2nd at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910086": {
+      "event_id": "401910086",
+      "date": "2026-12-04T00:30Z",
+      "name": "Washington Wizards at Miami Heat",
+      "short_name": "WSH @ MIA",
+      "away_team": "Washington Wizards",
+      "away_abbr": "WSH",
+      "home_team": "Miami Heat",
+      "home_abbr": "MIA",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910087": {
+      "event_id": "401910087",
+      "date": "2026-12-04T01:00Z",
+      "name": "Cleveland Cavaliers at Chicago Bulls",
+      "short_name": "CLE @ CHI",
+      "away_team": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910089": {
+      "event_id": "401910089",
+      "date": "2026-12-04T03:00Z",
+      "name": "Utah Jazz at Portland Trail Blazers",
+      "short_name": "UTAH @ POR",
+      "away_team": "Utah Jazz",
+      "away_abbr": "UTAH",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 10:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -15173,7 +15212,10 @@
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-02T07:20:15.186345+00:00"
       }
-    }
+    },
+    "401910086": {},
+    "401910087": {},
+    "401910089": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -18976,6 +19018,27 @@
       "reminder_at": "2026-12-02T14:00:00+00:00",
       "reminder_sent_at": "2026-12-02T14:00:26.343794+00:00",
       "closes_at": "2026-12-02T16:59:00+00:00"
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "event_ids": [
+        "401910086",
+        "401910087",
+        "401910089"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-03T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-03T16:59:00+00:00"
     }
   }
 }
