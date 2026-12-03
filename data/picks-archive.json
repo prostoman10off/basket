@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T22:47:18.474Z",
-  "source_updated_at": "2026-12-02T16:59:26.119040+00:00",
+  "updated_at": "2026-12-03T06:01:40.633Z",
+  "source_updated_at": "2026-12-03T06:01:20.370148+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -4890,6 +4890,32 @@
       "status_detail": "Wed, December 2nd at 8:00 PM EST",
       "winner_abbr": null
     },
+    "401910086": {
+      "event_id": "401910086",
+      "date": "2026-12-04T00:30Z",
+      "name": "Washington Wizards at Miami Heat",
+      "short_name": "WSH @ MIA",
+      "away_team": "Washington Wizards",
+      "away_abbr": "WSH",
+      "home_team": "Miami Heat",
+      "home_abbr": "MIA",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910087": {
+      "event_id": "401910087",
+      "date": "2026-12-04T01:00Z",
+      "name": "Cleveland Cavaliers at Chicago Bulls",
+      "short_name": "CLE @ CHI",
+      "away_team": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 8:00 PM EST",
+      "winner_abbr": null
+    },
     "401910088": {
       "event_id": "401910088",
       "date": "2026-12-03T01:00Z",
@@ -4901,6 +4927,19 @@
       "home_abbr": "SA",
       "status": "pre",
       "status_detail": "Wed, December 2nd at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910089": {
+      "event_id": "401910089",
+      "date": "2026-12-04T03:00Z",
+      "name": "Utah Jazz at Portland Trail Blazers",
+      "short_name": "UTAH @ POR",
+      "away_team": "Utah Jazz",
+      "away_abbr": "UTAH",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Thu, December 3rd at 10:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -14837,6 +14876,8 @@
         "voted_at": "2026-12-02T06:43:41.646352+00:00"
       }
     },
+    "401910086": {},
+    "401910087": {},
     "401910088": {
       "42552913": {
         "user_id": 42552913,
@@ -14863,6 +14904,7 @@
         "voted_at": "2026-12-02T06:43:46.389645+00:00"
       }
     },
+    "401910089": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
