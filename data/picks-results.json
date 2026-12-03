@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T06:50:16.227Z",
+  "updatedAt": "2026-12-03T06:51:30.774Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-03T06:50:16.050Z",
-    "currentSeason": "2026-12-03T06:50:15.989Z",
-    "previousSeason": "2026-12-03T06:50:15.989Z"
+    "picks": "2026-12-03T06:51:30.592Z",
+    "currentSeason": "2026-12-03T06:51:30.533Z",
+    "previousSeason": "2026-12-03T06:51:30.533Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 219,
       "correctPicks": 219,
       "wrongPicks": 103,
-      "pendingPicks": 0,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 322,
+      "totalPicks": 325,
       "gradedPicks": 322,
       "accuracy": 68,
       "place": 1
@@ -1357,6 +1357,23 @@
       "homeTeamAbbr": "POR"
     },
     {
+      "id": "401910089_andrei",
+      "gameId": "401910089",
+      "gameDate": "2026-12-04T03:00Z",
+      "gameName": "Utah Jazz at Portland Trail Blazers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-03T06:51:06.232640+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "UTA",
+      "homeTeamAbbr": "POR"
+    },
+    {
       "id": "401910087_ivan",
       "gameId": "401910087",
       "gameDate": "2026-12-04T01:00Z",
@@ -1391,6 +1408,23 @@
       "homeTeamAbbr": "CHI"
     },
     {
+      "id": "401910087_andrei",
+      "gameId": "401910087",
+      "gameDate": "2026-12-04T01:00Z",
+      "gameName": "Cleveland Cavaliers at Chicago Bulls",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "CLE",
+      "pickedTeamName": "Cleveland Cavaliers",
+      "votedAt": "2026-12-03T06:51:00.912512+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CLE",
+      "homeTeamAbbr": "CHI"
+    },
+    {
       "id": "401910086_ivan",
       "gameId": "401910086",
       "gameDate": "2026-12-04T00:30Z",
@@ -1418,6 +1452,23 @@
       "pickedTeamAbbr": "MIA",
       "pickedTeamName": "Miami Heat",
       "votedAt": "2026-12-03T06:02:42.425150+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "WAS",
+      "homeTeamAbbr": "MIA"
+    },
+    {
+      "id": "401910086_andrei",
+      "gameId": "401910086",
+      "gameDate": "2026-12-04T00:30Z",
+      "gameName": "Washington Wizards at Miami Heat",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "MIA",
+      "pickedTeamName": "Miami Heat",
+      "votedAt": "2026-12-03T06:50:54.594148+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,

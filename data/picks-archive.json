@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:50:16.050Z",
-  "source_updated_at": "2026-12-03T06:49:47.668669+00:00",
+  "updated_at": "2026-12-03T06:51:30.592Z",
+  "source_updated_at": "2026-12-03T06:51:06.232640+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -14892,6 +14892,14 @@
         "picked_abbr": "MIA",
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-03T06:02:42.425150+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-03T06:50:54.594148+00:00"
       }
     },
     "401910087": {
@@ -14910,6 +14918,14 @@
         "picked_abbr": "CLE",
         "picked_team": "Cleveland Cavaliers",
         "voted_at": "2026-12-03T06:02:31.776267+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "CLE",
+        "picked_team": "Cleveland Cavaliers",
+        "voted_at": "2026-12-03T06:51:00.912512+00:00"
       }
     },
     "401910088": {
@@ -14954,6 +14970,14 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-12-03T06:02:37.369485+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-03T06:51:06.232640+00:00"
       }
     },
     "401914101": {
