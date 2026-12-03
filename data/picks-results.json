@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T06:49:04.121Z",
+  "updatedAt": "2026-12-03T06:50:16.227Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-03T06:49:04.015Z",
-    "currentSeason": "2026-12-03T06:49:03.974Z",
-    "previousSeason": "2026-12-03T06:49:03.974Z"
+    "picks": "2026-12-03T06:50:16.050Z",
+    "currentSeason": "2026-12-03T06:50:15.989Z",
+    "previousSeason": "2026-12-03T06:50:15.989Z"
   },
   "scoring": {
     "correct": 1,
@@ -1332,7 +1332,7 @@
       "playerPhoto": "Ivan.jpg",
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
-      "votedAt": "2026-12-03T06:48:23.686261+00:00",
+      "votedAt": "2026-12-03T06:49:41.276185+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
@@ -1366,7 +1366,7 @@
       "playerPhoto": "Ivan.jpg",
       "pickedTeamAbbr": "CLE",
       "pickedTeamName": "Cleveland Cavaliers",
-      "votedAt": "2026-12-03T06:48:34.728693+00:00",
+      "votedAt": "2026-12-03T06:49:47.668669+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
