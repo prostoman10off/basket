@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:54:35.897382+00:00",
+  "updated_at": "2026-12-04T06:54:41.087169+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15359,6 +15359,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-04T06:38:52.549367+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-04T06:54:41.087169+00:00"
       }
     }
   },
@@ -19215,7 +19223,7 @@
         "58800473",
         "5280657145"
       ],
-      "accepted_at": null,
+      "accepted_at": "2026-12-04T06:54:41.087169+00:00",
       "closed": false,
       "closed_at": null,
       "chat_id": -1003329582837,
