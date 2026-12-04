@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:30:13.366150+00:00",
+  "updated_at": "2026-12-04T06:38:46.833611+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15325,6 +15325,14 @@
         "picked_abbr": "PHI",
         "picked_team": "Philadelphia 76ers",
         "voted_at": "2026-12-04T06:30:07.581475+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-04T06:38:46.833611+00:00"
       }
     },
     "401909451": {
