@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T06:30:50.211Z",
-  "source_updated_at": "2026-12-04T06:30:13.366150+00:00",
+  "updated_at": "2026-12-04T06:39:18.105Z",
+  "source_updated_at": "2026-12-04T06:38:52.549367+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8358,6 +8358,14 @@
         "picked_abbr": "PHI",
         "picked_team": "Philadelphia 76ers",
         "voted_at": "2026-12-04T06:30:07.581475+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-04T06:38:46.833611+00:00"
       }
     },
     "401909451": {
@@ -8368,6 +8376,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-04T06:30:13.366150+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-04T06:38:52.549367+00:00"
       }
     },
     "401909834": {

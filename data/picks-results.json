@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-04T06:30:50.379Z",
+  "updatedAt": "2026-12-04T06:39:18.294Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-04T06:30:50.211Z",
-    "currentSeason": "2026-12-04T06:30:50.140Z",
-    "previousSeason": "2026-12-04T06:30:50.140Z"
+    "picks": "2026-12-04T06:39:18.105Z",
+    "currentSeason": "2026-12-04T06:39:18.043Z",
+    "previousSeason": "2026-12-04T06:39:18.042Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 222,
       "correctPicks": 222,
       "wrongPicks": 103,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 325,
+      "totalPicks": 327,
       "gradedPicks": 325,
       "accuracy": 68,
       "place": 1
@@ -1370,6 +1370,23 @@
       "homeTeamAbbr": "DAL"
     },
     {
+      "id": "401909451_andrei",
+      "gameId": "401909451",
+      "gameDate": "2026-12-05T02:30Z",
+      "gameName": "San Antonio Spurs at Dallas Mavericks",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2026-12-04T06:38:52.549367+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "DAL"
+    },
+    {
       "id": "401909450_seva",
       "gameId": "401909450",
       "gameDate": "2026-12-05T00:00Z",
@@ -1380,6 +1397,23 @@
       "pickedTeamAbbr": "PHI",
       "pickedTeamName": "Philadelphia 76ers",
       "votedAt": "2026-12-04T06:30:07.581475+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHI",
+      "homeTeamAbbr": "ATL"
+    },
+    {
+      "id": "401909450_andrei",
+      "gameId": "401909450",
+      "gameDate": "2026-12-05T00:00Z",
+      "gameName": "Philadelphia 76ers at Atlanta Hawks",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-04T06:38:46.833611+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
