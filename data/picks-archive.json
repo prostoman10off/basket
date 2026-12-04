@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T02:01:59.780Z",
-  "source_updated_at": "2026-12-03T16:59:26.430321+00:00",
+  "updated_at": "2026-12-04T06:05:04.773Z",
+  "source_updated_at": "2026-12-04T06:04:47.239001+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -1612,6 +1612,32 @@
       "home_abbr": "POR",
       "status": "pre",
       "status_detail": "Fri, November 27th at 9:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909450": {
+      "event_id": "401909450",
+      "date": "2026-12-05T00:00Z",
+      "name": "Philadelphia 76ers at Atlanta Hawks",
+      "short_name": "PHI @ ATL",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "status": "pre",
+      "status_detail": "Fri, December 4th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909451": {
+      "event_id": "401909451",
+      "date": "2026-12-05T02:30Z",
+      "name": "San Antonio Spurs at Dallas Mavericks",
+      "short_name": "SA @ DAL",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Dallas Mavericks",
+      "home_abbr": "DAL",
+      "status": "pre",
+      "status_detail": "Fri, December 4th at 9:30 PM EST",
       "winner_abbr": null
     },
     "401909834": {
@@ -8324,6 +8350,8 @@
         "voted_at": "2026-11-27T05:39:28.466230+00:00"
       }
     },
+    "401909450": {},
+    "401909451": {},
     "401909834": {
       "42552913": {
         "user_id": 42552913,
