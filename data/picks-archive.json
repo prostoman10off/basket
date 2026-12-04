@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T06:39:18.105Z",
-  "source_updated_at": "2026-12-04T06:38:52.549367+00:00",
+  "updated_at": "2026-12-04T06:55:05.405Z",
+  "source_updated_at": "2026-12-04T06:54:41.087169+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8351,6 +8351,14 @@
       }
     },
     "401909450": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-04T06:54:35.897382+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -8369,6 +8377,14 @@
       }
     },
     "401909451": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-04T06:54:41.087169+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
