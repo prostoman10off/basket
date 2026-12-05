@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T06:03:48.505965+00:00",
+  "updated_at": "2026-12-05T06:04:50.778677+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -5121,6 +5121,32 @@
       "home_abbr": "DAL",
       "status": "pre",
       "status_detail": "Fri, December 4th at 9:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909452": {
+      "event_id": "401909452",
+      "date": "2026-12-06T00:30Z",
+      "name": "Boston Celtics at Detroit Pistons",
+      "short_name": "BOS @ DET",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Sat, December 5th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909453": {
+      "event_id": "401909453",
+      "date": "2026-12-06T03:00Z",
+      "name": "Memphis Grizzlies at Portland Trail Blazers",
+      "short_name": "MEM @ POR",
+      "away_team": "Memphis Grizzlies",
+      "away_abbr": "MEM",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Sat, December 5th at 10:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -15368,7 +15394,9 @@
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-04T06:54:41.087169+00:00"
       }
-    }
+    },
+    "401909452": {},
+    "401909453": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -19244,6 +19272,26 @@
       "reminder_at": "2026-12-04T14:00:00+00:00",
       "reminder_sent_at": null,
       "closes_at": "2026-12-04T16:59:00+00:00"
+    },
+    "2026-12-06": {
+      "date": "2026-12-06",
+      "event_ids": [
+        "401909452",
+        "401909453"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-05T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-05T16:59:00+00:00"
     }
   }
 }
