@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T06:07:17.189Z",
-  "source_updated_at": "2026-12-05T06:06:55.264747+00:00",
+  "updated_at": "2026-12-05T06:11:42.533Z",
+  "source_updated_at": "2026-12-05T06:11:20.191018+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8429,6 +8429,14 @@
       }
     },
     "401909452": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-05T06:11:11.639936+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -8439,6 +8447,14 @@
       }
     },
     "401909453": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-05T06:11:20.191018+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
