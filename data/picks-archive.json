@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T06:05:22.913Z",
-  "source_updated_at": "2026-12-05T06:05:04.847088+00:00",
+  "updated_at": "2026-12-05T06:07:17.189Z",
+  "source_updated_at": "2026-12-05T06:06:55.264747+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8428,8 +8428,26 @@
         "voted_at": "2026-12-04T06:38:52.549367+00:00"
       }
     },
-    "401909452": {},
-    "401909453": {},
+    "401909452": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-05T06:06:49.454186+00:00"
+      }
+    },
+    "401909453": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-05T06:06:55.264747+00:00"
+      }
+    },
     "401909834": {
       "42552913": {
         "user_id": 42552913,

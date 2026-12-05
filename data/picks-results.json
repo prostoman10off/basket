@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-05T06:05:23.047Z",
+  "updatedAt": "2026-12-05T06:07:17.324Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-05T06:05:22.913Z",
-    "currentSeason": "2026-12-05T06:05:22.853Z",
-    "previousSeason": "2026-12-05T06:05:22.853Z"
+    "picks": "2026-12-05T06:07:17.189Z",
+    "currentSeason": "2026-12-05T06:07:17.136Z",
+    "previousSeason": "2026-12-05T06:07:17.136Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 213,
       "correctPicks": 213,
       "wrongPicks": 114,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 327,
+      "totalPicks": 329,
       "gradedPicks": 327,
       "accuracy": 65,
       "place": 3
@@ -1382,6 +1382,40 @@
     }
   ],
   "results": [
+    {
+      "id": "401909453_seva",
+      "gameId": "401909453",
+      "gameDate": "2026-12-06T03:00Z",
+      "gameName": "Memphis Grizzlies at Portland Trail Blazers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-05T06:06:55.264747+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MEM",
+      "homeTeamAbbr": "POR"
+    },
+    {
+      "id": "401909452_seva",
+      "gameId": "401909452",
+      "gameDate": "2026-12-06T00:30Z",
+      "gameName": "Boston Celtics at Detroit Pistons",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-05T06:06:49.454186+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "DET"
+    },
     {
       "id": "401909451_ivan",
       "gameId": "401909451",
