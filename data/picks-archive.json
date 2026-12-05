@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T06:04:06.256Z",
-  "source_updated_at": "2026-12-05T06:03:48.505965+00:00",
+  "updated_at": "2026-12-05T06:05:22.913Z",
+  "source_updated_at": "2026-12-05T06:05:04.847088+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -1638,6 +1638,32 @@
       "home_abbr": "DAL",
       "status": "pre",
       "status_detail": "Fri, December 4th at 9:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909452": {
+      "event_id": "401909452",
+      "date": "2026-12-06T00:30Z",
+      "name": "Boston Celtics at Detroit Pistons",
+      "short_name": "BOS @ DET",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Sat, December 5th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909453": {
+      "event_id": "401909453",
+      "date": "2026-12-06T03:00Z",
+      "name": "Memphis Grizzlies at Portland Trail Blazers",
+      "short_name": "MEM @ POR",
+      "away_team": "Memphis Grizzlies",
+      "away_abbr": "MEM",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Sat, December 5th at 10:00 PM EST",
       "winner_abbr": null
     },
     "401909834": {
@@ -8402,6 +8428,8 @@
         "voted_at": "2026-12-04T06:38:52.549367+00:00"
       }
     },
+    "401909452": {},
+    "401909453": {},
     "401909834": {
       "42552913": {
         "user_id": 42552913,
