@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T07:46:58.929Z",
-  "source_updated_at": "2026-12-06T07:46:28.446187+00:00",
+  "updated_at": "2026-12-06T07:48:43.117Z",
+  "source_updated_at": "2026-12-06T07:48:16.702156+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15531,6 +15531,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-06T07:45:11.538891+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-06T07:47:41.564828+00:00"
       }
     },
     "401937097": {
@@ -15541,6 +15549,14 @@
         "picked_abbr": "UTAH",
         "picked_team": "Utah Jazz",
         "voted_at": "2026-12-06T07:45:20.441344+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIL",
+        "picked_team": "Milwaukee Bucks",
+        "voted_at": "2026-12-06T07:47:47.288302+00:00"
       }
     },
     "401937098": {
@@ -15551,6 +15567,14 @@
         "picked_abbr": "CLE",
         "picked_team": "Cleveland Cavaliers",
         "voted_at": "2026-12-06T07:45:42.570603+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "CLE",
+        "picked_team": "Cleveland Cavaliers",
+        "voted_at": "2026-12-06T07:47:52.457048+00:00"
       }
     },
     "401937099": {
@@ -15561,6 +15585,14 @@
         "picked_abbr": "NY",
         "picked_team": "New York Knicks",
         "voted_at": "2026-12-06T07:45:28.813455+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-06T07:47:59.086563+00:00"
       }
     },
     "401937100": {
@@ -15571,6 +15603,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-06T07:46:28.446187+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-06T07:48:05.068885+00:00"
       }
     },
     "401937101": {
@@ -15581,6 +15621,14 @@
         "picked_abbr": "LAL",
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-12-06T07:46:09.495966+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-06T07:48:11.278667+00:00"
       }
     },
     "401937102": {
@@ -15591,6 +15639,14 @@
         "picked_abbr": "DEN",
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-12-06T07:46:20.780290+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-06T07:48:16.702156+00:00"
       }
     }
   }
