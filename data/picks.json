@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:47:59.086563+00:00",
+  "updated_at": "2026-12-06T07:48:05.068885+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15602,6 +15602,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-06T07:46:28.446187+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-06T07:48:05.068885+00:00"
       }
     },
     "401937101": {
