@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:34:42.279455+00:00",
+  "updated_at": "2026-12-06T09:34:48.242422+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15642,6 +15642,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-06T07:48:05.068885+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-06T09:34:48.242422+00:00"
       }
     },
     "401937101": {
