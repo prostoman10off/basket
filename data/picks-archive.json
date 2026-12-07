@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T06:35:23.155Z",
-  "source_updated_at": "2026-12-07T06:35:06.006983+00:00",
+  "updated_at": "2026-12-07T06:36:50.264Z",
+  "source_updated_at": "2026-12-07T06:36:21.435458+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15764,11 +15764,38 @@
         "full_name": "Иван Чириков",
         "picked_abbr": "MIA",
         "picked_team": "Miami Heat",
-        "voted_at": "2026-12-07T06:35:06.006983+00:00"
+        "voted_at": "2026-12-07T06:36:21.435458+00:00"
       }
     },
-    "401937104": {},
-    "401937105": {},
-    "401937106": {}
+    "401937104": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-07T06:35:36.610769+00:00"
+      }
+    },
+    "401937105": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "CHI",
+        "picked_team": "Chicago Bulls",
+        "voted_at": "2026-12-07T06:35:49.452218+00:00"
+      }
+    },
+    "401937106": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-07T06:35:57.481641+00:00"
+      }
+    }
   }
 }
