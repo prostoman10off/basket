@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T06:36:50.264Z",
-  "source_updated_at": "2026-12-07T06:36:21.435458+00:00",
+  "updated_at": "2026-12-07T08:27:30.476Z",
+  "source_updated_at": "2026-12-07T08:27:11.164410+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15765,6 +15765,14 @@
         "picked_abbr": "MIA",
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-07T06:36:21.435458+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-07T08:27:11.164410+00:00"
       }
     },
     "401937104": {
@@ -15775,6 +15783,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2026-12-07T06:35:36.610769+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-07T08:26:59.264254+00:00"
       }
     },
     "401937105": {
@@ -15785,6 +15801,14 @@
         "picked_abbr": "CHI",
         "picked_team": "Chicago Bulls",
         "voted_at": "2026-12-07T06:35:49.452218+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "CHI",
+        "picked_team": "Chicago Bulls",
+        "voted_at": "2026-12-07T08:26:54.185162+00:00"
       }
     },
     "401937106": {
@@ -15795,6 +15819,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-07T06:35:57.481641+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-07T08:26:48.334214+00:00"
       }
     }
   }
