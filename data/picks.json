@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:59:07.549860+00:00",
+  "updated_at": "2026-12-07T06:03:18.666666+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -5238,6 +5238,58 @@
       "home_abbr": "DEN",
       "status": "pre",
       "status_detail": "Sun, December 6th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401937103": {
+      "event_id": "401937103",
+      "date": "2026-12-08T00:00Z",
+      "name": "Miami Heat at Indiana Pacers",
+      "short_name": "MIA @ IND",
+      "away_team": "Miami Heat",
+      "away_abbr": "MIA",
+      "home_team": "Indiana Pacers",
+      "home_abbr": "IND",
+      "status": "pre",
+      "status_detail": "Mon, December 7th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401937104": {
+      "event_id": "401937104",
+      "date": "2026-12-08T00:30Z",
+      "name": "Charlotte Hornets at Toronto Raptors",
+      "short_name": "CHA @ TOR",
+      "away_team": "Charlotte Hornets",
+      "away_abbr": "CHA",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Mon, December 7th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401937105": {
+      "event_id": "401937105",
+      "date": "2026-12-08T01:00Z",
+      "name": "Brooklyn Nets at Chicago Bulls",
+      "short_name": "BKN @ CHI",
+      "away_team": "Brooklyn Nets",
+      "away_abbr": "BKN",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Mon, December 7th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401937106": {
+      "event_id": "401937106",
+      "date": "2026-12-08T01:00Z",
+      "name": "Golden State Warriors at New Orleans Pelicans",
+      "short_name": "GS @ NO",
+      "away_team": "Golden State Warriors",
+      "away_abbr": "GS",
+      "home_team": "New Orleans Pelicans",
+      "home_abbr": "NO",
+      "status": "pre",
+      "status_detail": "Mon, December 7th at 8:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -15703,7 +15755,11 @@
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-12-06T09:34:58.907964+00:00"
       }
-    }
+    },
+    "401937103": {},
+    "401937104": {},
+    "401937105": {},
+    "401937106": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -19680,6 +19736,28 @@
       "reminder_at": "2026-12-06T14:00:00+00:00",
       "reminder_sent_at": "2026-12-06T14:00:07.593657+00:00",
       "closes_at": "2026-12-06T16:59:00+00:00"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "event_ids": [
+        "401937103",
+        "401937104",
+        "401937105",
+        "401937106"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-07T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-07T16:59:00+00:00"
     }
   }
 }
