@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T08:27:30.476Z",
-  "source_updated_at": "2026-12-07T08:27:11.164410+00:00",
+  "updated_at": "2026-12-07T08:44:47.532Z",
+  "source_updated_at": "2026-12-07T08:44:29.582695+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15773,6 +15773,14 @@
         "picked_abbr": "MIA",
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-07T08:27:11.164410+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-07T08:44:13.818853+00:00"
       }
     },
     "401937104": {
@@ -15791,6 +15799,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2026-12-07T08:26:59.264254+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-07T08:44:19.255348+00:00"
       }
     },
     "401937105": {
@@ -15809,6 +15825,14 @@
         "picked_abbr": "CHI",
         "picked_team": "Chicago Bulls",
         "voted_at": "2026-12-07T08:26:54.185162+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "CHI",
+        "picked_team": "Chicago Bulls",
+        "voted_at": "2026-12-07T08:44:24.323192+00:00"
       }
     },
     "401937106": {
@@ -15827,6 +15851,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-07T08:26:48.334214+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-12-07T08:44:29.582695+00:00"
       }
     }
   }
