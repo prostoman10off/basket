@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T06:01:02.781184+00:00",
+  "updated_at": "2026-12-08T06:17:31.989810+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15894,6 +15894,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-08T06:00:57.116410+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-08T06:17:31.989810+00:00"
       }
     },
     "401937080": {
