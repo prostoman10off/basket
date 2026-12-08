@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:42:13.023422+00:00",
+  "updated_at": "2026-12-08T07:42:21.163352+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -15933,9 +15933,9 @@
         "user_id": 42552913,
         "username": "Ivan10off",
         "full_name": "Иван Чириков",
-        "picked_abbr": "SA",
-        "picked_team": "San Antonio Spurs",
-        "voted_at": "2026-12-08T07:42:13.023422+00:00"
+        "picked_abbr": "MEM",
+        "picked_team": "Memphis Grizzlies",
+        "voted_at": "2026-12-08T07:42:21.163352+00:00"
       }
     }
   },
