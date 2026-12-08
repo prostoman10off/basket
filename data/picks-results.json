@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T07:42:09.040Z",
+  "updatedAt": "2026-12-08T07:43:05.174Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-08T07:42:08.860Z",
-    "currentSeason": "2026-12-08T07:42:08.794Z",
-    "previousSeason": "2026-12-08T07:42:08.794Z"
+    "picks": "2026-12-08T07:43:05.059Z",
+    "currentSeason": "2026-12-08T07:43:05.010Z",
+    "previousSeason": "2026-12-08T07:43:05.010Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 229,
       "correctPicks": 229,
       "wrongPicks": 111,
-      "pendingPicks": 1,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 341,
+      "totalPicks": 342,
       "gradedPicks": 340,
       "accuracy": 67,
       "place": 2
@@ -1472,6 +1472,23 @@
     }
   ],
   "results": [
+    {
+      "id": "401937080_ivan",
+      "gameId": "401937080",
+      "gameDate": "2026-12-09T02:30Z",
+      "gameName": "San Antonio Spurs at Memphis Grizzlies",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2026-12-08T07:42:33.525064+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "MEM"
+    },
     {
       "id": "401937080_seva",
       "gameId": "401937080",
