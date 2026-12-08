@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T03:01:12.342Z",
-  "source_updated_at": "2026-12-07T16:59:07.804927+00:00",
+  "updated_at": "2026-12-08T06:01:22.338Z",
+  "source_updated_at": "2026-12-08T06:01:02.781184+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -5148,6 +5148,32 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Wed, October 14th at 10:30 PM EDT",
+      "winner_abbr": null
+    },
+    "401937079": {
+      "event_id": "401937079",
+      "date": "2026-12-09T00:00Z",
+      "name": "Boston Celtics at Atlanta Hawks",
+      "short_name": "BOS @ ATL",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "status": "pre",
+      "status_detail": "Tue, December 8th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401937080": {
+      "event_id": "401937080",
+      "date": "2026-12-09T02:30Z",
+      "name": "San Antonio Spurs at Memphis Grizzlies",
+      "short_name": "SA @ MEM",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Memphis Grizzlies",
+      "home_abbr": "MEM",
+      "status": "pre",
+      "status_detail": "Tue, December 8th at 9:30 PM EST",
       "winner_abbr": null
     },
     "401937096": {
@@ -15573,6 +15599,26 @@
         "picked_abbr": "DEN",
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-10-14T05:06:15.115295+00:00"
+      }
+    },
+    "401937079": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-08T06:00:57.116410+00:00"
+      }
+    },
+    "401937080": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-08T06:01:02.781184+00:00"
       }
     },
     "401937096": {
