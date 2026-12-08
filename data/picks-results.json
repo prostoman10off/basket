@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T06:01:22.496Z",
+  "updatedAt": "2026-12-08T06:18:06.542Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-08T06:01:22.338Z",
-    "currentSeason": "2026-12-08T06:01:22.281Z",
-    "previousSeason": "2026-12-08T06:01:22.281Z"
+    "picks": "2026-12-08T06:18:06.374Z",
+    "currentSeason": "2026-12-08T06:18:06.311Z",
+    "previousSeason": "2026-12-08T06:18:06.311Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 229,
       "correctPicks": 229,
       "wrongPicks": 109,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 338,
+      "totalPicks": 340,
       "gradedPicks": 338,
       "accuracy": 68,
       "place": 1
@@ -1490,6 +1490,23 @@
       "homeTeamAbbr": "MEM"
     },
     {
+      "id": "401937080_andrei",
+      "gameId": "401937080",
+      "gameDate": "2026-12-09T02:30Z",
+      "gameName": "San Antonio Spurs at Memphis Grizzlies",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2026-12-08T06:17:38.857315+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "MEM"
+    },
+    {
       "id": "401937079_seva",
       "gameId": "401937079",
       "gameDate": "2026-12-09T00:00Z",
@@ -1500,6 +1517,23 @@
       "pickedTeamAbbr": "BOS",
       "pickedTeamName": "Boston Celtics",
       "votedAt": "2026-12-08T06:00:57.116410+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "ATL"
+    },
+    {
+      "id": "401937079_andrei",
+      "gameId": "401937079",
+      "gameDate": "2026-12-09T00:00Z",
+      "gameName": "Boston Celtics at Atlanta Hawks",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-08T06:17:31.989810+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
