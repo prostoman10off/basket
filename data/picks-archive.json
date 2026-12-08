@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T06:18:06.374Z",
-  "source_updated_at": "2026-12-08T06:17:38.857315+00:00",
+  "updated_at": "2026-12-08T07:42:08.860Z",
+  "source_updated_at": "2026-12-08T07:41:52.269441+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15602,6 +15602,14 @@
       }
     },
     "401937079": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-08T07:41:52.268426+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",

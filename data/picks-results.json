@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T06:18:06.542Z",
+  "updatedAt": "2026-12-08T07:42:09.040Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-08T06:18:06.374Z",
-    "currentSeason": "2026-12-08T06:18:06.311Z",
-    "previousSeason": "2026-12-08T06:18:06.311Z"
+    "picks": "2026-12-08T07:42:08.860Z",
+    "currentSeason": "2026-12-08T07:42:08.794Z",
+    "previousSeason": "2026-12-08T07:42:08.794Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 229,
       "correctPicks": 229,
       "wrongPicks": 111,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 340,
+      "totalPicks": 341,
       "gradedPicks": 340,
       "accuracy": 67,
       "place": 2
@@ -1505,6 +1505,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "SAS",
       "homeTeamAbbr": "MEM"
+    },
+    {
+      "id": "401937079_ivan",
+      "gameId": "401937079",
+      "gameDate": "2026-12-09T00:00Z",
+      "gameName": "Boston Celtics at Atlanta Hawks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-08T07:41:52.268426+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "ATL"
     },
     {
       "id": "401937079_seva",
