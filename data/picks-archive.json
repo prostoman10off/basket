@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:04:06.439Z",
-  "source_updated_at": "2026-12-10T14:03:41.828132+00:00",
+  "updated_at": "2026-12-10T14:07:38.282Z",
+  "source_updated_at": "2026-12-10T14:06:59.197236+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -16109,6 +16109,14 @@
       }
     },
     "401937107": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-10T14:06:27.922475+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16153,6 +16161,14 @@
       }
     },
     "401937109": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "IND",
+        "picked_team": "Indiana Pacers",
+        "voted_at": "2026-12-10T14:06:50.187333+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16229,7 +16245,7 @@
         "full_name": "Иван Чириков",
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
-        "voted_at": "2026-12-10T14:03:41.828132+00:00"
+        "voted_at": "2026-12-10T14:05:00.782010+00:00"
       },
       "58800473": {
         "user_id": 58800473,
@@ -16249,6 +16265,14 @@
       }
     },
     "401937113": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-10T14:04:41.194661+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16267,6 +16291,14 @@
       }
     },
     "401937114": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-10T14:05:22.260374+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16285,6 +16317,14 @@
       }
     },
     "401937115": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-10T14:04:14.530633+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16303,6 +16343,14 @@
       }
     },
     "401937116": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-10T14:06:03.401086+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16321,6 +16369,14 @@
       }
     },
     "401937117": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-10T14:06:11.879557+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16339,6 +16395,14 @@
       }
     },
     "401938680": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-10T14:06:59.197236+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
