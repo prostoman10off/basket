@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:06:20.930250+00:00",
+  "updated_at": "2026-12-10T09:06:28.101183+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -16295,6 +16295,14 @@
         "picked_abbr": "LAL",
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-12-10T06:06:59.389782+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-10T09:06:28.101183+00:00"
       }
     },
     "401937116": {
