@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-10T14:00:25.590Z",
+  "updatedAt": "2026-12-10T14:04:06.622Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-10T14:00:25.427Z",
-    "currentSeason": "2026-12-10T14:00:25.362Z",
-    "previousSeason": "2026-12-10T14:00:25.362Z"
+    "picks": "2026-12-10T14:04:06.439Z",
+    "currentSeason": "2026-12-10T14:04:06.376Z",
+    "previousSeason": "2026-12-10T14:04:06.376Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 231,
       "correctPicks": 231,
       "wrongPicks": 111,
-      "pendingPicks": 0,
+      "pendingPicks": 5,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 342,
+      "totalPicks": 347,
       "gradedPicks": 342,
       "accuracy": 68,
       "place": 2
@@ -1673,6 +1673,23 @@
       "homeTeamAbbr": "PHX"
     },
     {
+      "id": "401937112_ivan",
+      "gameId": "401937112",
+      "gameDate": "2026-12-11T01:00Z",
+      "gameName": "Toronto Raptors at Milwaukee Bucks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "TOR",
+      "pickedTeamName": "Toronto Raptors",
+      "votedAt": "2026-12-10T14:03:41.828132+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "TOR",
+      "homeTeamAbbr": "MIL"
+    },
+    {
       "id": "401937112_seva",
       "gameId": "401937112",
       "gameDate": "2026-12-11T01:00Z",
@@ -1705,6 +1722,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "TOR",
       "homeTeamAbbr": "MIL"
+    },
+    {
+      "id": "401938765_ivan",
+      "gameId": "401938765",
+      "gameDate": "2026-12-11T01:00Z",
+      "gameName": "Portland Trail Blazers at Dallas Mavericks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-10T14:03:26.773419+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "DAL"
     },
     {
       "id": "401938765_seva",
@@ -1741,6 +1775,23 @@
       "homeTeamAbbr": "DAL"
     },
     {
+      "id": "401937110_ivan",
+      "gameId": "401937110",
+      "gameDate": "2026-12-11T00:30Z",
+      "gameName": "New Orleans Pelicans at Brooklyn Nets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BKN",
+      "pickedTeamName": "Brooklyn Nets",
+      "votedAt": "2026-12-10T14:03:00.824045+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NOP",
+      "homeTeamAbbr": "BKN"
+    },
+    {
       "id": "401937110_seva",
       "gameId": "401937110",
       "gameDate": "2026-12-11T00:30Z",
@@ -1773,6 +1824,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "NOP",
       "homeTeamAbbr": "BKN"
+    },
+    {
+      "id": "401937111_ivan",
+      "gameId": "401937111",
+      "gameDate": "2026-12-11T00:30Z",
+      "gameName": "Cleveland Cavaliers at Miami Heat",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MIA",
+      "pickedTeamName": "Miami Heat",
+      "votedAt": "2026-12-10T14:03:09.735823+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CLE",
+      "homeTeamAbbr": "MIA"
     },
     {
       "id": "401937111_seva",
@@ -1841,6 +1909,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "NYK",
       "homeTeamAbbr": "CHA"
+    },
+    {
+      "id": "401937108_ivan",
+      "gameId": "401937108",
+      "gameDate": "2026-12-11T00:00Z",
+      "gameName": "Chicago Bulls at Orlando Magic",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "ORL",
+      "pickedTeamName": "Orlando Magic",
+      "votedAt": "2026-12-10T14:02:35.058772+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CHI",
+      "homeTeamAbbr": "ORL"
     },
     {
       "id": "401937108_seva",
