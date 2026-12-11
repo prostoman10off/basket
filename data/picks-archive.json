@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T06:20:28.158Z",
-  "source_updated_at": "2026-12-11T06:19:52.497444+00:00",
+  "updated_at": "2026-12-11T06:42:05.637Z",
+  "source_updated_at": "2026-12-11T06:41:47.330538+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8823,6 +8823,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-11T06:19:52.497444+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-11T06:41:47.330538+00:00"
       }
     },
     "401909834": {
