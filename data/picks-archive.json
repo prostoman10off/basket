@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T20:57:19.763Z",
-  "source_updated_at": "2026-12-10T16:59:08.331805+00:00",
+  "updated_at": "2026-12-11T06:20:28.158Z",
+  "source_updated_at": "2026-12-11T06:19:52.497444+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -1664,6 +1664,19 @@
       "home_abbr": "POR",
       "status": "pre",
       "status_detail": "Sat, December 5th at 10:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909456": {
+      "event_id": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "name": "San Antonio Spurs at Boston Celtics",
+      "short_name": "SA VS BOS",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Fri, December 11th at 8:00 PM EST",
       "winner_abbr": null
     },
     "401909834": {
@@ -8800,6 +8813,16 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-12-05T06:06:55.264747+00:00"
+      }
+    },
+    "401909456": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-11T06:19:52.497444+00:00"
       }
     },
     "401909834": {
