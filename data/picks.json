@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:59:08.331805+00:00",
+  "updated_at": "2026-12-11T06:19:34.459779+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -5485,6 +5485,19 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Thu, December 10th at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909456": {
+      "event_id": "401909456",
+      "date": "2026-12-12T01:00Z",
+      "name": "San Antonio Spurs at Boston Celtics",
+      "short_name": "SA VS BOS",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Fri, December 11th at 8:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -16444,7 +16457,8 @@
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-10T14:06:11.879557+00:00"
       }
-    }
+    },
+    "401909456": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -20611,6 +20625,25 @@
       "reminder_at": "2026-12-10T14:00:00+00:00",
       "reminder_sent_at": "2026-12-10T14:00:07.552998+00:00",
       "closes_at": "2026-12-10T16:59:00+00:00"
+    },
+    "2026-12-12": {
+      "date": "2026-12-12",
+      "event_ids": [
+        "401909456"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-11T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-11T16:59:00+00:00"
     }
   }
 }
