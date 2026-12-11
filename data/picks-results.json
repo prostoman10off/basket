@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-11T06:42:05.776Z",
+  "updatedAt": "2026-12-11T06:43:49.338Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-11T06:42:05.637Z",
-    "currentSeason": "2026-12-11T06:42:05.579Z",
-    "previousSeason": "2026-12-11T06:42:05.579Z"
+    "picks": "2026-12-11T06:43:49.154Z",
+    "currentSeason": "2026-12-11T06:43:49.092Z",
+    "previousSeason": "2026-12-11T06:43:49.092Z"
   },
   "scoring": {
     "correct": 1,
@@ -1559,7 +1559,7 @@
       "playerPhoto": "Seva.jpg",
       "pickedTeamAbbr": "SAS",
       "pickedTeamName": "San Antonio Spurs",
-      "votedAt": "2026-12-11T06:41:47.330538+00:00",
+      "votedAt": "2026-12-11T06:43:33.440195+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
