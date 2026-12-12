@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T14:00:22.277Z",
+  "updatedAt": "2026-12-12T14:01:25.710Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-12T14:00:22.125Z",
-    "currentSeason": "2026-12-12T14:00:22.064Z",
-    "previousSeason": "2026-12-12T14:00:22.064Z"
+    "picks": "2026-12-12T14:01:25.602Z",
+    "currentSeason": "2026-12-12T14:01:25.557Z",
+    "previousSeason": "2026-12-12T14:01:25.557Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 228,
       "correctPicks": 228,
       "wrongPicks": 128,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 356,
+      "totalPicks": 357,
       "gradedPicks": 356,
       "accuracy": 64,
       "place": 3
@@ -1573,6 +1573,23 @@
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
       "votedAt": "2026-12-12T13:13:50.016578+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ATL",
+      "homeTeamAbbr": "POR"
+    },
+    {
+      "id": "401910097_seva",
+      "gameId": "401910097",
+      "gameDate": "2026-12-13T03:00Z",
+      "gameName": "Atlanta Hawks at Portland Trail Blazers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-12T14:01:08.589894+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
