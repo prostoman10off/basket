@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:02:22.298242+00:00",
+  "updated_at": "2026-12-12T14:02:27.329495+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -16604,6 +16604,14 @@
         "picked_abbr": "MEM",
         "picked_team": "Memphis Grizzlies",
         "voted_at": "2026-12-12T13:12:09.263558+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MEM",
+        "picked_team": "Memphis Grizzlies",
+        "voted_at": "2026-12-12T14:02:27.328500+00:00"
       }
     },
     "401910091": {
@@ -20998,7 +21006,7 @@
         "58800473",
         "5280657145"
       ],
-      "accepted_at": null,
+      "accepted_at": "2026-12-12T14:02:27.329495+00:00",
       "closed": false,
       "closed_at": null,
       "chat_id": -1003329582837,
