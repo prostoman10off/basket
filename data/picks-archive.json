@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:01:51.389Z",
-  "source_updated_at": "2026-12-12T14:01:32.550657+00:00",
+  "updated_at": "2026-12-12T14:02:52.128Z",
+  "source_updated_at": "2026-12-12T14:02:27.329495+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15610,6 +15610,14 @@
         "picked_team": "Memphis Grizzlies",
         "voted_at": "2026-12-12T13:12:09.263558+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MEM",
+        "picked_team": "Memphis Grizzlies",
+        "voted_at": "2026-12-12T14:02:27.328500+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15627,6 +15635,14 @@
         "picked_abbr": "WSH",
         "picked_team": "Washington Wizards",
         "voted_at": "2026-12-12T13:12:47.961253+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-12-12T14:02:22.298242+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -15646,6 +15662,14 @@
         "picked_team": "Philadelphia 76ers",
         "voted_at": "2026-12-12T13:12:56.501800+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-12T14:02:17.117826+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15663,6 +15687,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-12T13:13:10.954124+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-12T14:02:11.728930+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -15682,6 +15714,14 @@
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-12T13:13:18.258834+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-12T14:02:04.311410+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15699,6 +15739,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-12T13:13:25.928252+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-12T14:01:58.999129+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
