@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:01:25.602Z",
-  "source_updated_at": "2026-12-12T14:01:08.589894+00:00",
+  "updated_at": "2026-12-12T14:01:51.389Z",
+  "source_updated_at": "2026-12-12T14:01:32.550657+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15717,6 +15717,14 @@
         "picked_abbr": "DEN",
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-12-12T13:13:35.347639+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-12T14:01:32.550657+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,

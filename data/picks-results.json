@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T14:01:25.710Z",
+  "updatedAt": "2026-12-12T14:01:51.538Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-12T14:01:25.602Z",
-    "currentSeason": "2026-12-12T14:01:25.557Z",
-    "previousSeason": "2026-12-12T14:01:25.557Z"
+    "picks": "2026-12-12T14:01:51.389Z",
+    "currentSeason": "2026-12-12T14:01:51.332Z",
+    "previousSeason": "2026-12-12T14:01:51.332Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 228,
       "correctPicks": 228,
       "wrongPicks": 128,
-      "pendingPicks": 1,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 357,
+      "totalPicks": 358,
       "gradedPicks": 356,
       "accuracy": 64,
       "place": 3
@@ -1624,6 +1624,23 @@
       "pickedTeamAbbr": "DEN",
       "pickedTeamName": "Denver Nuggets",
       "votedAt": "2026-12-12T13:13:35.347639+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DEN",
+      "homeTeamAbbr": "UTA"
+    },
+    {
+      "id": "401910096_seva",
+      "gameId": "401910096",
+      "gameDate": "2026-12-13T02:30Z",
+      "gameName": "Denver Nuggets at Utah Jazz",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "DEN",
+      "pickedTeamName": "Denver Nuggets",
+      "votedAt": "2026-12-12T14:01:32.550657+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
