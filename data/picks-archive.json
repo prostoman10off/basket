@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T13:12:33.163Z",
-  "source_updated_at": "2026-12-12T13:12:09.264080+00:00",
+  "updated_at": "2026-12-12T13:14:12.310Z",
+  "source_updated_at": "2026-12-12T13:13:50.016578+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15620,6 +15620,14 @@
       }
     },
     "401910091": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-12-12T13:12:47.961253+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15630,6 +15638,14 @@
       }
     },
     "401910092": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-12T13:12:56.501800+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15640,6 +15656,14 @@
       }
     },
     "401910093": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-12T13:13:10.954124+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15650,6 +15674,14 @@
       }
     },
     "401910094": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-12T13:13:18.258834+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15660,6 +15692,14 @@
       }
     },
     "401910095": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-12T13:13:25.928252+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15670,6 +15710,14 @@
       }
     },
     "401910096": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-12T13:13:35.347639+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -15680,6 +15728,14 @@
       }
     },
     "401910097": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-12T13:13:50.016578+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
