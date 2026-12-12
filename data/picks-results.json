@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T12:49:28.101Z",
+  "updatedAt": "2026-12-12T13:12:33.279Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-12T12:49:27.990Z",
-    "currentSeason": "2026-12-12T12:49:27.944Z",
-    "previousSeason": "2026-12-12T12:49:27.944Z"
+    "picks": "2026-12-12T13:12:33.163Z",
+    "currentSeason": "2026-12-12T13:12:33.118Z",
+    "previousSeason": "2026-12-12T13:12:33.118Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 238,
       "correctPicks": 238,
       "wrongPicks": 118,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 356,
+      "totalPicks": 357,
       "gradedPicks": 356,
       "accuracy": 67,
       "place": 2
@@ -1680,6 +1680,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "CHA",
       "homeTeamAbbr": "WAS"
+    },
+    {
+      "id": "401910090_ivan",
+      "gameId": "401910090",
+      "gameDate": "2026-12-12T22:00Z",
+      "gameName": "Milwaukee Bucks at Memphis Grizzlies",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MEM",
+      "pickedTeamName": "Memphis Grizzlies",
+      "votedAt": "2026-12-12T13:12:09.263558+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIL",
+      "homeTeamAbbr": "MEM"
     },
     {
       "id": "401910090_andrei",
