@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T03:05:53.056Z",
+  "updatedAt": "2026-12-12T06:03:28.965Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-12T03:05:52.871Z",
-    "currentSeason": "2026-12-12T03:05:52.805Z",
-    "previousSeason": "2026-12-12T03:05:52.805Z"
+    "picks": "2026-12-12T06:03:28.851Z",
+    "currentSeason": "2026-12-12T06:03:28.808Z",
+    "previousSeason": "2026-12-12T06:03:28.808Z"
   },
   "scoring": {
     "correct": 1,
@@ -17,12 +17,12 @@
       "favoriteTeam": "76ers",
       "points": 238,
       "correctPicks": 238,
-      "wrongPicks": 115,
-      "pendingPicks": 1,
+      "wrongPicks": 116,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 354,
-      "gradedPicks": 353,
+      "gradedPicks": 354,
       "accuracy": 67,
       "place": 1
     },
@@ -31,14 +31,14 @@
       "name": "Иван",
       "photo": "Ivan.jpg",
       "favoriteTeam": "Celtics",
-      "points": 237,
-      "correctPicks": 237,
+      "points": 238,
+      "correctPicks": 238,
       "wrongPicks": 118,
-      "pendingPicks": 1,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 356,
-      "gradedPicks": 355,
+      "gradedPicks": 356,
       "accuracy": 67,
       "place": 2
     },
@@ -49,17 +49,47 @@
       "favoriteTeam": "Warriors",
       "points": 228,
       "correctPicks": 228,
-      "wrongPicks": 127,
-      "pendingPicks": 1,
+      "wrongPicks": 128,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 356,
-      "gradedPicks": 355,
+      "gradedPicks": 356,
       "accuracy": 64,
       "place": 3
     }
   ],
   "dailyTotals": [
+    {
+      "date": "2026-12-12",
+      "timeZone": "Asia/Novosibirsk",
+      "players": {
+        "ivan": {
+          "playerId": "ivan",
+          "name": "Иван",
+          "points": 1,
+          "correctPicks": 1,
+          "wrongPicks": 0,
+          "totalPicks": 1
+        },
+        "seva": {
+          "playerId": "seva",
+          "name": "Сева",
+          "points": 0,
+          "correctPicks": 0,
+          "wrongPicks": 1,
+          "totalPicks": 1
+        },
+        "andrei": {
+          "playerId": "andrei",
+          "name": "Андрей",
+          "points": 0,
+          "correctPicks": 0,
+          "wrongPicks": 1,
+          "totalPicks": 1
+        }
+      }
+    },
     {
       "date": "2026-12-11",
       "timeZone": "Asia/Novosibirsk",
@@ -1543,9 +1573,9 @@
       "pickedTeamAbbr": "BOS",
       "pickedTeamName": "Boston Celtics",
       "votedAt": "2026-12-11T06:19:52.497444+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "BOS",
       "awayTeamAbbr": "SAS",
       "homeTeamAbbr": "BOS"
     },
@@ -1560,9 +1590,9 @@
       "pickedTeamAbbr": "SAS",
       "pickedTeamName": "San Antonio Spurs",
       "votedAt": "2026-12-11T06:43:33.440195+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "BOS",
       "awayTeamAbbr": "SAS",
       "homeTeamAbbr": "BOS"
     },
@@ -1577,9 +1607,9 @@
       "pickedTeamAbbr": "SAS",
       "pickedTeamName": "San Antonio Spurs",
       "votedAt": "2026-12-11T07:46:58.440251+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "BOS",
       "awayTeamAbbr": "SAS",
       "homeTeamAbbr": "BOS"
     },
