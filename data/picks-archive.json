@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:01:25.072Z",
-  "source_updated_at": "2026-12-13T06:01:08.110497+00:00",
+  "updated_at": "2026-12-13T06:04:12.848Z",
+  "source_updated_at": "2026-12-13T06:03:44.367428+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15887,12 +15887,66 @@
         "voted_at": "2026-12-12T12:48:59.544209+00:00"
       }
     },
-    "401910098": {},
-    "401910099": {},
-    "401910100": {},
-    "401910101": {},
-    "401910102": {},
-    "401910103": {},
+    "401910098": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-13T06:03:18.179033+00:00"
+      }
+    },
+    "401910099": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-13T06:03:23.107016+00:00"
+      }
+    },
+    "401910100": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-13T06:03:27.895719+00:00"
+      }
+    },
+    "401910101": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-13T06:03:32.623465+00:00"
+      }
+    },
+    "401910102": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-13T06:03:39.074597+00:00"
+      }
+    },
+    "401910103": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-12-13T06:03:44.367428+00:00"
+      }
+    },
     "401914101": {
       "42552913": {
         "user_id": 42552913,
