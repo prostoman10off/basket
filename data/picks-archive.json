@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T06:04:12.848Z",
-  "source_updated_at": "2026-12-13T06:03:44.367428+00:00",
+  "updated_at": "2026-12-13T06:52:06.544Z",
+  "source_updated_at": "2026-12-13T06:51:39.295070+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -15895,6 +15895,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-13T06:03:18.179033+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-13T06:51:11.617896+00:00"
       }
     },
     "401910099": {
@@ -15905,6 +15913,14 @@
         "picked_abbr": "OKC",
         "picked_team": "Oklahoma City Thunder",
         "voted_at": "2026-12-13T06:03:23.107016+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-13T06:51:16.962744+00:00"
       }
     },
     "401910100": {
@@ -15915,6 +15931,14 @@
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
         "voted_at": "2026-12-13T06:03:27.895719+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-13T06:51:22.223064+00:00"
       }
     },
     "401910101": {
@@ -15925,6 +15949,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-13T06:03:32.623465+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-13T06:51:27.256082+00:00"
       }
     },
     "401910102": {
@@ -15935,6 +15967,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-13T06:03:39.074597+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-13T06:51:32.226629+00:00"
       }
     },
     "401910103": {
@@ -15945,6 +15985,14 @@
         "picked_abbr": "NO",
         "picked_team": "New Orleans Pelicans",
         "voted_at": "2026-12-13T06:03:44.367428+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-12-13T06:51:39.295070+00:00"
       }
     },
     "401914101": {
