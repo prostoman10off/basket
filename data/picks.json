@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T16:59:06.441624+00:00",
+  "updated_at": "2026-12-13T06:00:40.109086+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -5602,6 +5602,84 @@
       "home_abbr": "POR",
       "status": "pre",
       "status_detail": "Sat, December 12th at 10:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910098": {
+      "event_id": "401910098",
+      "date": "2026-12-13T20:00Z",
+      "name": "Boston Celtics at Brooklyn Nets",
+      "short_name": "BOS @ BKN",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Brooklyn Nets",
+      "home_abbr": "BKN",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 3:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910099": {
+      "event_id": "401910099",
+      "date": "2026-12-13T20:30Z",
+      "name": "Toronto Raptors at Oklahoma City Thunder",
+      "short_name": "TOR @ OKC",
+      "away_team": "Toronto Raptors",
+      "away_abbr": "TOR",
+      "home_team": "Oklahoma City Thunder",
+      "home_abbr": "OKC",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 3:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910100": {
+      "event_id": "401910100",
+      "date": "2026-12-13T22:00Z",
+      "name": "Detroit Pistons at Indiana Pacers",
+      "short_name": "DET @ IND",
+      "away_team": "Detroit Pistons",
+      "away_abbr": "DET",
+      "home_team": "Indiana Pacers",
+      "home_abbr": "IND",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910101": {
+      "event_id": "401910101",
+      "date": "2026-12-13T23:00Z",
+      "name": "Houston Rockets at Chicago Bulls",
+      "short_name": "HOU @ CHI",
+      "away_team": "Houston Rockets",
+      "away_abbr": "HOU",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910102": {
+      "event_id": "401910102",
+      "date": "2026-12-14T00:00Z",
+      "name": "LA Clippers at San Antonio Spurs",
+      "short_name": "LAC @ SA",
+      "away_team": "LA Clippers",
+      "away_abbr": "LAC",
+      "home_team": "San Antonio Spurs",
+      "home_abbr": "SA",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910103": {
+      "event_id": "401910103",
+      "date": "2026-12-14T02:00Z",
+      "name": "New Orleans Pelicans at Sacramento Kings",
+      "short_name": "NO @ SAC",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Sacramento Kings",
+      "home_abbr": "SAC",
+      "status": "pre",
+      "status_detail": "Sun, December 13th at 9:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -16795,7 +16873,13 @@
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-12-12T14:01:08.589894+00:00"
       }
-    }
+    },
+    "401910098": {},
+    "401910099": {},
+    "401910100": {},
+    "401910101": {},
+    "401910102": {},
+    "401910103": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -21063,6 +21147,30 @@
       "reminder_at": "2026-12-12T14:00:00+00:00",
       "reminder_sent_at": "2026-12-12T14:00:06.219452+00:00",
       "closes_at": "2026-12-12T16:59:00+00:00"
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "event_ids": [
+        "401910098",
+        "401910099",
+        "401910100",
+        "401910101",
+        "401910102",
+        "401910103"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-13T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-13T16:59:00+00:00"
     }
   }
 }
