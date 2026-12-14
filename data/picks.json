@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:32:24.487231+00:00",
+  "updated_at": "2026-12-14T07:32:29.887115+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17319,6 +17319,14 @@
         "picked_abbr": "DAL",
         "picked_team": "Dallas Mavericks",
         "voted_at": "2026-12-14T07:05:04.697009+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DAL",
+        "picked_team": "Dallas Mavericks",
+        "voted_at": "2026-12-14T07:32:29.887115+00:00"
       }
     },
     "401910110": {
