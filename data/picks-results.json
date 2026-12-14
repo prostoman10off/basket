@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T06:07:41.023Z",
+  "updatedAt": "2026-12-14T07:06:28.316Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-14T06:07:40.888Z",
-    "currentSeason": "2026-12-14T06:07:40.837Z",
-    "previousSeason": "2026-12-14T06:07:40.837Z"
+    "picks": "2026-12-14T07:06:28.202Z",
+    "currentSeason": "2026-12-14T07:06:28.155Z",
+    "previousSeason": "2026-12-14T07:06:28.155Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 247,
       "correctPicks": 247,
       "wrongPicks": 123,
-      "pendingPicks": 0,
+      "pendingPicks": 11,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 370,
+      "totalPicks": 381,
       "gradedPicks": 370,
       "accuracy": 67,
       "place": 1
@@ -1623,6 +1623,23 @@
   ],
   "results": [
     {
+      "id": "401910114_ivan",
+      "gameId": "401910114",
+      "gameDate": "2026-12-15T03:00Z",
+      "gameName": "New Orleans Pelicans at Los Angeles Lakers",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "LAL",
+      "pickedTeamName": "Los Angeles Lakers",
+      "votedAt": "2026-12-14T07:05:53.662717+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NOP",
+      "homeTeamAbbr": "LAL"
+    },
+    {
       "id": "401910114_seva",
       "gameId": "401910114",
       "gameDate": "2026-12-15T03:00Z",
@@ -1638,6 +1655,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "NOP",
       "homeTeamAbbr": "LAL"
+    },
+    {
+      "id": "401910112_ivan",
+      "gameId": "401910112",
+      "gameDate": "2026-12-15T02:00Z",
+      "gameName": "Atlanta Hawks at Phoenix Suns",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHX",
+      "pickedTeamName": "Phoenix Suns",
+      "votedAt": "2026-12-14T07:05:28.248411+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ATL",
+      "homeTeamAbbr": "PHX"
     },
     {
       "id": "401910112_seva",
@@ -1657,6 +1691,23 @@
       "homeTeamAbbr": "PHX"
     },
     {
+      "id": "401910113_ivan",
+      "gameId": "401910113",
+      "gameDate": "2026-12-15T02:00Z",
+      "gameName": "Minnesota Timberwolves at Utah Jazz",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MIN",
+      "pickedTeamName": "Minnesota Timberwolves",
+      "votedAt": "2026-12-14T07:05:41.120820+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIN",
+      "homeTeamAbbr": "UTA"
+    },
+    {
       "id": "401910113_seva",
       "gameId": "401910113",
       "gameDate": "2026-12-15T02:00Z",
@@ -1672,6 +1723,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "MIN",
       "homeTeamAbbr": "UTA"
+    },
+    {
+      "id": "401910111_ivan",
+      "gameId": "401910111",
+      "gameDate": "2026-12-15T01:30Z",
+      "gameName": "New York Knicks at Houston Rockets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "HOU",
+      "pickedTeamName": "Houston Rockets",
+      "votedAt": "2026-12-14T07:05:19.911999+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NYK",
+      "homeTeamAbbr": "HOU"
     },
     {
       "id": "401910111_seva",
@@ -1691,6 +1759,23 @@
       "homeTeamAbbr": "HOU"
     },
     {
+      "id": "401910108_ivan",
+      "gameId": "401910108",
+      "gameDate": "2026-12-15T01:00Z",
+      "gameName": "Miami Heat at Chicago Bulls",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MIA",
+      "pickedTeamName": "Miami Heat",
+      "votedAt": "2026-12-14T07:04:46.387640+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIA",
+      "homeTeamAbbr": "CHI"
+    },
+    {
       "id": "401910108_seva",
       "gameId": "401910108",
       "gameDate": "2026-12-15T01:00Z",
@@ -1706,6 +1791,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "MIA",
       "homeTeamAbbr": "CHI"
+    },
+    {
+      "id": "401910109_ivan",
+      "gameId": "401910109",
+      "gameDate": "2026-12-15T01:00Z",
+      "gameName": "Milwaukee Bucks at Dallas Mavericks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-14T07:05:04.697009+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIL",
+      "homeTeamAbbr": "DAL"
     },
     {
       "id": "401910109_seva",
@@ -1725,6 +1827,23 @@
       "homeTeamAbbr": "DAL"
     },
     {
+      "id": "401910110_ivan",
+      "gameId": "401910110",
+      "gameDate": "2026-12-15T01:00Z",
+      "gameName": "Golden State Warriors at Memphis Grizzlies",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "MEM",
+      "pickedTeamName": "Memphis Grizzlies",
+      "votedAt": "2026-12-14T07:05:12.095792+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "GSW",
+      "homeTeamAbbr": "MEM"
+    },
+    {
       "id": "401910110_seva",
       "gameId": "401910110",
       "gameDate": "2026-12-15T01:00Z",
@@ -1740,6 +1859,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "GSW",
       "homeTeamAbbr": "MEM"
+    },
+    {
+      "id": "401910107_ivan",
+      "gameId": "401910107",
+      "gameDate": "2026-12-15T00:30Z",
+      "gameName": "Washington Wizards at Boston Celtics",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-14T07:04:37.658486+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "WAS",
+      "homeTeamAbbr": "BOS"
     },
     {
       "id": "401910107_seva",
@@ -1759,6 +1895,23 @@
       "homeTeamAbbr": "BOS"
     },
     {
+      "id": "401910104_ivan",
+      "gameId": "401910104",
+      "gameDate": "2026-12-15T00:00Z",
+      "gameName": "Toronto Raptors at Charlotte Hornets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "TOR",
+      "pickedTeamName": "Toronto Raptors",
+      "votedAt": "2026-12-14T07:04:13.358645+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "TOR",
+      "homeTeamAbbr": "CHA"
+    },
+    {
       "id": "401910104_seva",
       "gameId": "401910104",
       "gameDate": "2026-12-15T00:00Z",
@@ -1776,6 +1929,23 @@
       "homeTeamAbbr": "CHA"
     },
     {
+      "id": "401910105_ivan",
+      "gameId": "401910105",
+      "gameDate": "2026-12-15T00:00Z",
+      "gameName": "Brooklyn Nets at Detroit Pistons",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-14T07:04:20.213267+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BKN",
+      "homeTeamAbbr": "DET"
+    },
+    {
       "id": "401910105_seva",
       "gameId": "401910105",
       "gameDate": "2026-12-15T00:00Z",
@@ -1791,6 +1961,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "BKN",
       "homeTeamAbbr": "DET"
+    },
+    {
+      "id": "401910106_ivan",
+      "gameId": "401910106",
+      "gameDate": "2026-12-15T00:00Z",
+      "gameName": "Philadelphia 76ers at Orlando Magic",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-14T07:04:27.016916+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHI",
+      "homeTeamAbbr": "ORL"
     },
     {
       "id": "401910106_seva",
