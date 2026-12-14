@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:05:28.248411+00:00",
+  "updated_at": "2026-12-14T07:05:41.120820+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17343,6 +17343,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-14T06:07:05.252265+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-14T07:05:41.120820+00:00"
       }
     },
     "401910114": {
