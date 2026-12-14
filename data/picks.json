@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:04:46.387640+00:00",
+  "updated_at": "2026-12-14T07:05:04.697009+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17271,6 +17271,14 @@
         "picked_abbr": "DAL",
         "picked_team": "Dallas Mavericks",
         "voted_at": "2026-12-14T06:06:38.803990+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DAL",
+        "picked_team": "Dallas Mavericks",
+        "voted_at": "2026-12-14T07:05:04.697009+00:00"
       }
     },
     "401910110": {
