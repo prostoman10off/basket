@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T07:06:28.202Z",
-  "source_updated_at": "2026-12-14T07:05:53.662717+00:00",
+  "updated_at": "2026-12-14T07:07:46.628Z",
+  "source_updated_at": "2026-12-14T07:07:22.910102+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -16335,9 +16335,9 @@
         "user_id": 42552913,
         "username": "Ivan10off",
         "full_name": "Иван Чириков",
-        "picked_abbr": "PHX",
-        "picked_team": "Phoenix Suns",
-        "voted_at": "2026-12-14T07:05:28.248411+00:00"
+        "picked_abbr": "ATL",
+        "picked_team": "Atlanta Hawks",
+        "voted_at": "2026-12-14T07:07:22.910102+00:00"
       },
       "58800473": {
         "user_id": 58800473,
