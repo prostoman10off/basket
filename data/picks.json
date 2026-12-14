@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:07:12.725707+00:00",
+  "updated_at": "2026-12-14T07:04:13.358645+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17181,6 +17181,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2026-12-14T06:06:09.855685+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-14T07:04:13.358645+00:00"
       }
     },
     "401910105": {
