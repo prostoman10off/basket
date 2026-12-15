@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T06:59:56.496Z",
-  "source_updated_at": "2026-12-15T06:59:40.931149+00:00",
+  "updated_at": "2026-12-15T08:39:38.823Z",
+  "source_updated_at": "2026-12-15T08:39:09.859314+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -16498,8 +16498,25 @@
         "voted_at": "2026-12-14T07:33:00.057578+00:00"
       }
     },
-    "401910115": {},
+    "401910115": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-15T08:39:02.386325+00:00"
+      }
+    },
     "401910116": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-15T08:39:09.859314+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
