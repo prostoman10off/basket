@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T15:46:09.182Z",
-  "source_updated_at": "2026-12-14T07:33:00.057578+00:00",
+  "updated_at": "2026-12-15T06:28:39.100Z",
+  "source_updated_at": "2026-12-15T06:28:06.464360+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -5330,6 +5330,32 @@
       "home_abbr": "LAL",
       "status": "pre",
       "status_detail": "Mon, December 14th at 10:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910115": {
+      "event_id": "401910115",
+      "date": "2026-12-16T01:00Z",
+      "name": "San Antonio Spurs at Cleveland Cavaliers",
+      "short_name": "SA @ CLE",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Cleveland Cavaliers",
+      "home_abbr": "CLE",
+      "status": "pre",
+      "status_detail": "Tue, December 15th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910116": {
+      "event_id": "401910116",
+      "date": "2026-12-16T04:00Z",
+      "name": "Denver Nuggets at Portland Trail Blazers",
+      "short_name": "DEN @ POR",
+      "away_team": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "home_team": "Portland Trail Blazers",
+      "home_abbr": "POR",
+      "status": "pre",
+      "status_detail": "Tue, December 15th at 11:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -16472,6 +16498,8 @@
         "voted_at": "2026-12-14T07:33:00.057578+00:00"
       }
     },
+    "401910115": {},
+    "401910116": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
