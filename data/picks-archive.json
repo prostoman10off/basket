@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T09:18:48.405Z",
-  "source_updated_at": "2026-12-15T09:18:05.007805+00:00",
+  "updated_at": "2026-12-15T09:28:50.145Z",
+  "source_updated_at": "2026-12-15T09:28:22.114326+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -16514,6 +16514,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-15T09:18:05.007805+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-15T09:28:15.905678+00:00"
       }
     },
     "401910116": {
@@ -16539,7 +16547,7 @@
         "full_name": "Andrey",
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
-        "voted_at": "2026-12-15T06:59:40.930182+00:00"
+        "voted_at": "2026-12-15T09:28:22.114326+00:00"
       }
     },
     "401914101": {

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T09:18:48.547Z",
+  "updatedAt": "2026-12-15T09:28:50.258Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-15T09:18:48.405Z",
-    "currentSeason": "2026-12-15T09:18:48.352Z",
-    "previousSeason": "2026-12-15T09:18:48.352Z"
+    "picks": "2026-12-15T09:28:50.145Z",
+    "currentSeason": "2026-12-15T09:28:50.104Z",
+    "previousSeason": "2026-12-15T09:28:50.104Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 252,
       "correctPicks": 252,
       "wrongPicks": 127,
-      "pendingPicks": 1,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 380,
+      "totalPicks": 381,
       "gradedPicks": 379,
       "accuracy": 66,
       "place": 2
@@ -1696,7 +1696,7 @@
       "playerPhoto": "Andrei.jpg",
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
-      "votedAt": "2026-12-15T06:59:40.930182+00:00",
+      "votedAt": "2026-12-15T09:28:22.114326+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
@@ -1731,6 +1731,23 @@
       "pickedTeamAbbr": "SAS",
       "pickedTeamName": "San Antonio Spurs",
       "votedAt": "2026-12-15T09:18:05.007805+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "CLE"
+    },
+    {
+      "id": "401910115_andrei",
+      "gameId": "401910115",
+      "gameDate": "2026-12-16T01:00Z",
+      "gameName": "San Antonio Spurs at Cleveland Cavaliers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2026-12-15T09:28:15.905678+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
