@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T06:28:39.218Z",
+  "updatedAt": "2026-12-15T06:59:56.605Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-15T06:28:39.100Z",
-    "currentSeason": "2026-12-15T06:28:39.055Z",
-    "previousSeason": "2026-12-15T06:28:39.055Z"
+    "picks": "2026-12-15T06:59:56.496Z",
+    "currentSeason": "2026-12-15T06:59:56.452Z",
+    "previousSeason": "2026-12-15T06:59:56.452Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 252,
       "correctPicks": 252,
       "wrongPicks": 127,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 379,
+      "totalPicks": 380,
       "gradedPicks": 379,
       "accuracy": 66,
       "place": 2
@@ -1652,6 +1652,23 @@
     }
   ],
   "results": [
+    {
+      "id": "401910116_andrei",
+      "gameId": "401910116",
+      "gameDate": "2026-12-16T04:00Z",
+      "gameName": "Denver Nuggets at Portland Trail Blazers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-15T06:59:40.930182+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DEN",
+      "homeTeamAbbr": "POR"
+    },
     {
       "id": "401910114_ivan",
       "gameId": "401910114",
