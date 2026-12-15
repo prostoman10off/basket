@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-15T08:39:38.940Z",
+  "updatedAt": "2026-12-15T09:18:48.547Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-15T08:39:38.823Z",
-    "currentSeason": "2026-12-15T08:39:38.778Z",
-    "previousSeason": "2026-12-15T08:39:38.778Z"
+    "picks": "2026-12-15T09:18:48.405Z",
+    "currentSeason": "2026-12-15T09:18:48.352Z",
+    "previousSeason": "2026-12-15T09:18:48.352Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 242,
       "correctPicks": 242,
       "wrongPicks": 139,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 381,
+      "totalPicks": 383,
       "gradedPicks": 381,
       "accuracy": 64,
       "place": 3
@@ -1670,6 +1670,23 @@
       "homeTeamAbbr": "POR"
     },
     {
+      "id": "401910116_seva",
+      "gameId": "401910116",
+      "gameDate": "2026-12-16T04:00Z",
+      "gameName": "Denver Nuggets at Portland Trail Blazers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-15T09:17:59.678333+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DEN",
+      "homeTeamAbbr": "POR"
+    },
+    {
       "id": "401910116_andrei",
       "gameId": "401910116",
       "gameDate": "2026-12-16T04:00Z",
@@ -1697,6 +1714,23 @@
       "pickedTeamAbbr": "SAS",
       "pickedTeamName": "San Antonio Spurs",
       "votedAt": "2026-12-15T08:39:02.386325+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "CLE"
+    },
+    {
+      "id": "401910115_seva",
+      "gameId": "401910115",
+      "gameDate": "2026-12-16T01:00Z",
+      "gameName": "San Antonio Spurs at Cleveland Cavaliers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2026-12-15T09:18:05.007805+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
