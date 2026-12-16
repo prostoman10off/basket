@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T06:56:00.931Z",
+  "updatedAt": "2026-12-16T07:06:46.244Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-16T06:56:00.824Z",
-    "currentSeason": "2026-12-16T06:56:00.776Z",
-    "previousSeason": "2026-12-16T06:56:00.776Z"
+    "picks": "2026-12-16T07:06:46.085Z",
+    "currentSeason": "2026-12-16T07:06:46.012Z",
+    "previousSeason": "2026-12-16T07:06:46.012Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 255,
       "correctPicks": 255,
       "wrongPicks": 128,
-      "pendingPicks": 0,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 383,
+      "totalPicks": 386,
       "gradedPicks": 383,
       "accuracy": 67,
       "place": 1
@@ -1955,6 +1955,23 @@
       "homeTeamAbbr": "TOR"
     },
     {
+      "id": "401910117_ivan",
+      "gameId": "401910117",
+      "gameDate": "2026-12-17T00:00Z",
+      "gameName": "Washington Wizards at Boston Celtics",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-16T07:05:58.241091+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "WAS",
+      "homeTeamAbbr": "BOS"
+    },
+    {
       "id": "401910117_seva",
       "gameId": "401910117",
       "gameDate": "2026-12-17T00:00Z",
@@ -1989,6 +2006,23 @@
       "homeTeamAbbr": "BOS"
     },
     {
+      "id": "401910118_ivan",
+      "gameId": "401910118",
+      "gameDate": "2026-12-17T00:00Z",
+      "gameName": "LA Clippers at Charlotte Hornets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "LAC",
+      "pickedTeamName": "LA Clippers",
+      "votedAt": "2026-12-16T07:06:15.825495+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAC",
+      "homeTeamAbbr": "CHA"
+    },
+    {
       "id": "401910118_seva",
       "gameId": "401910118",
       "gameDate": "2026-12-17T00:00Z",
@@ -2021,6 +2055,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "LAC",
       "homeTeamAbbr": "CHA"
+    },
+    {
+      "id": "401910119_ivan",
+      "gameId": "401910119",
+      "gameDate": "2026-12-17T00:00Z",
+      "gameName": "Phoenix Suns at Detroit Pistons",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-16T07:06:25.730777+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHX",
+      "homeTeamAbbr": "DET"
     },
     {
       "id": "401910119_seva",

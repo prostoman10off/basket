@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T06:56:00.824Z",
-  "source_updated_at": "2026-12-16T06:55:28.871190+00:00",
+  "updated_at": "2026-12-16T07:06:46.085Z",
+  "source_updated_at": "2026-12-16T07:06:25.730777+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -16720,6 +16720,14 @@
       }
     },
     "401910117": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-16T07:05:58.241091+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16738,6 +16746,14 @@
       }
     },
     "401910118": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAC",
+        "picked_team": "LA Clippers",
+        "voted_at": "2026-12-16T07:06:15.825495+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -16756,6 +16772,14 @@
       }
     },
     "401910119": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-16T07:06:25.730777+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
