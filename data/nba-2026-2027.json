@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-16T06:05:59.624Z",
+  "updatedAt": "2026-12-16T06:56:00.776Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910116",
+      "name": "Denver Nuggets at Portland Trail Blazers",
+      "shortName": "DEN @ POR",
+      "date": "2026-12-16T04:00Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "22",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "abbreviation": "POR",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "score": 111
+      },
+      "awayTeam": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "abbreviation": "DEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "score": 120
+      }
+    },
     {
       "id": "401910115",
       "name": "San Antonio Spurs at Cleveland Cavaliers",
