@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:54:53.609852+00:00",
+  "updated_at": "2026-12-16T06:54:58.488355+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17840,6 +17840,14 @@
         "picked_abbr": "CHI",
         "picked_team": "Chicago Bulls",
         "voted_at": "2026-12-16T06:04:51.173486+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "CHI",
+        "picked_team": "Chicago Bulls",
+        "voted_at": "2026-12-16T06:54:58.488355+00:00"
       }
     },
     "401910125": {
