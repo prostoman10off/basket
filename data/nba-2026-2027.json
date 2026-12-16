@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-16T06:02:25.375Z",
+  "updatedAt": "2026-12-16T06:03:20.092Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910115",
+      "name": "San Antonio Spurs at Cleveland Cavaliers",
+      "shortName": "SA @ CLE",
+      "date": "2026-12-16T01:00Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "5",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "abbreviation": "CLE",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "score": 113
+      },
+      "awayTeam": {
+        "id": "24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "abbreviation": "SA",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "score": 117
+      }
+    },
     {
       "id": "401910114",
       "name": "New Orleans Pelicans at Los Angeles Lakers",
