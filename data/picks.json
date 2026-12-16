@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:08:21.058380+00:00",
+  "updated_at": "2026-12-16T07:08:30.075093+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -18008,6 +18008,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-16T06:55:23.298634+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-16T07:08:30.075093+00:00"
       }
     },
     "401910129": {
