@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:06:15.825495+00:00",
+  "updated_at": "2026-12-16T07:06:25.730777+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -17774,6 +17774,14 @@
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
         "voted_at": "2026-12-16T06:54:31.428454+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-16T07:06:25.730777+00:00"
       }
     },
     "401910120": {
