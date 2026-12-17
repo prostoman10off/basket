@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:59:13.516306+00:00",
+  "updated_at": "2026-12-17T06:02:42.778125+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -6018,6 +6018,45 @@
       "home_abbr": "MIN",
       "status": "pre",
       "status_detail": "Wed, December 16th at 9:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910130": {
+      "event_id": "401910130",
+      "date": "2026-12-18T00:00Z",
+      "name": "Portland Trail Blazers at Indiana Pacers",
+      "short_name": "POR @ IND",
+      "away_team": "Portland Trail Blazers",
+      "away_abbr": "POR",
+      "home_team": "Indiana Pacers",
+      "home_abbr": "IND",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910131": {
+      "event_id": "401910131",
+      "date": "2026-12-18T00:00Z",
+      "name": "Dallas Mavericks at Philadelphia 76ers",
+      "short_name": "DAL @ PHI",
+      "away_team": "Dallas Mavericks",
+      "away_abbr": "DAL",
+      "home_team": "Philadelphia 76ers",
+      "home_abbr": "PHI",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910132": {
+      "event_id": "401910132",
+      "date": "2026-12-18T02:00Z",
+      "name": "Atlanta Hawks at Denver Nuggets",
+      "short_name": "ATL @ DEN",
+      "away_team": "Atlanta Hawks",
+      "away_abbr": "ATL",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 9:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -18043,7 +18082,10 @@
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-12-16T07:08:37.695160+00:00"
       }
-    }
+    },
+    "401910130": {},
+    "401910131": {},
+    "401910132": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -22611,6 +22653,27 @@
       "reminder_at": "2026-12-16T14:00:00+00:00",
       "reminder_sent_at": "2026-12-16T14:00:13.612588+00:00",
       "closes_at": "2026-12-16T16:59:00+00:00"
+    },
+    "2026-12-18": {
+      "date": "2026-12-18",
+      "event_ids": [
+        "401910130",
+        "401910131",
+        "401910132"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-17T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-17T16:59:00+00:00"
     }
   }
 }
