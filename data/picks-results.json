@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T06:25:51.803Z",
+  "updatedAt": "2026-12-17T06:40:59.626Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-17T06:25:51.659Z",
-    "currentSeason": "2026-12-17T06:25:51.604Z",
-    "previousSeason": "2026-12-17T06:25:51.603Z"
+    "picks": "2026-12-17T06:40:59.505Z",
+    "currentSeason": "2026-12-17T06:40:59.457Z",
+    "previousSeason": "2026-12-17T06:40:59.457Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 262,
       "correctPicks": 262,
       "wrongPicks": 132,
-      "pendingPicks": 0,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 394,
+      "totalPicks": 397,
       "gradedPicks": 394,
       "accuracy": 66,
       "place": 2
@@ -1730,6 +1730,23 @@
       "homeTeamAbbr": "DEN"
     },
     {
+      "id": "401910132_andrei",
+      "gameId": "401910132",
+      "gameDate": "2026-12-18T02:00Z",
+      "gameName": "Atlanta Hawks at Denver Nuggets",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "DEN",
+      "pickedTeamName": "Denver Nuggets",
+      "votedAt": "2026-12-17T06:40:21.646684+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ATL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
       "id": "401910130_seva",
       "gameId": "401910130",
       "gameDate": "2026-12-18T00:00Z",
@@ -1747,6 +1764,23 @@
       "homeTeamAbbr": "IND"
     },
     {
+      "id": "401910130_andrei",
+      "gameId": "401910130",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Portland Trail Blazers at Indiana Pacers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-17T06:40:06.878078+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "IND"
+    },
+    {
       "id": "401910131_seva",
       "gameId": "401910131",
       "gameDate": "2026-12-18T00:00Z",
@@ -1757,6 +1791,23 @@
       "pickedTeamAbbr": "PHI",
       "pickedTeamName": "Philadelphia 76ers",
       "votedAt": "2026-12-17T06:25:12.501723+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "PHI"
+    },
+    {
+      "id": "401910131_andrei",
+      "gameId": "401910131",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Dallas Mavericks at Philadelphia 76ers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-17T06:40:16.055707+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T06:25:51.659Z",
-  "source_updated_at": "2026-12-17T06:25:19.228737+00:00",
+  "updated_at": "2026-12-17T06:40:59.505Z",
+  "source_updated_at": "2026-12-17T06:40:21.646684+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -17104,6 +17104,14 @@
         "picked_abbr": "IND",
         "picked_team": "Indiana Pacers",
         "voted_at": "2026-12-17T06:25:05.091127+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-17T06:40:06.878078+00:00"
       }
     },
     "401910131": {
@@ -17114,6 +17122,14 @@
         "picked_abbr": "PHI",
         "picked_team": "Philadelphia 76ers",
         "voted_at": "2026-12-17T06:25:12.501723+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-17T06:40:16.055707+00:00"
       }
     },
     "401910132": {
@@ -17124,6 +17140,14 @@
         "picked_abbr": "ATL",
         "picked_team": "Atlanta Hawks",
         "voted_at": "2026-12-17T06:25:19.227733+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-17T06:40:21.646684+00:00"
       }
     },
     "401914101": {
