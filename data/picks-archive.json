@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T09:18:56.921Z",
-  "source_updated_at": "2026-12-17T09:18:33.991730+00:00",
+  "updated_at": "2026-12-17T09:21:16.289Z",
+  "source_updated_at": "2026-12-17T09:20:23.168199+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -17123,6 +17123,14 @@
       }
     },
     "401910131": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-17T09:20:14.987970+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
@@ -17141,6 +17149,14 @@
       }
     },
     "401910132": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-17T09:20:23.168199+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",

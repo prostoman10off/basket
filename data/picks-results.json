@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T09:18:57.039Z",
+  "updatedAt": "2026-12-17T09:21:16.417Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-17T09:18:56.921Z",
-    "currentSeason": "2026-12-17T09:18:56.873Z",
-    "previousSeason": "2026-12-17T09:18:56.873Z"
+    "picks": "2026-12-17T09:21:16.289Z",
+    "currentSeason": "2026-12-17T09:21:16.236Z",
+    "previousSeason": "2026-12-17T09:21:16.236Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 263,
       "correctPicks": 263,
       "wrongPicks": 133,
-      "pendingPicks": 1,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 397,
+      "totalPicks": 399,
       "gradedPicks": 396,
       "accuracy": 66,
       "place": 1
@@ -1713,6 +1713,23 @@
   ],
   "results": [
     {
+      "id": "401910132_ivan",
+      "gameId": "401910132",
+      "gameDate": "2026-12-18T02:00Z",
+      "gameName": "Atlanta Hawks at Denver Nuggets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DEN",
+      "pickedTeamName": "Denver Nuggets",
+      "votedAt": "2026-12-17T09:20:23.168199+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ATL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
       "id": "401910132_seva",
       "gameId": "401910132",
       "gameDate": "2026-12-18T02:00Z",
@@ -1796,6 +1813,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "POR",
       "homeTeamAbbr": "IND"
+    },
+    {
+      "id": "401910131_ivan",
+      "gameId": "401910131",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Dallas Mavericks at Philadelphia 76ers",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-17T09:20:14.987970+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "PHI"
     },
     {
       "id": "401910131_seva",
