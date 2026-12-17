@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T06:03:25.441Z",
+  "updatedAt": "2026-12-17T06:25:51.803Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-17T06:03:25.322Z",
-    "currentSeason": "2026-12-17T06:03:25.273Z",
-    "previousSeason": "2026-12-17T06:03:25.273Z"
+    "picks": "2026-12-17T06:25:51.659Z",
+    "currentSeason": "2026-12-17T06:25:51.604Z",
+    "previousSeason": "2026-12-17T06:25:51.603Z"
   },
   "scoring": {
     "correct": 1,
@@ -11,34 +11,34 @@
   },
   "leaderboard": [
     {
+      "playerId": "ivan",
+      "name": "Иван",
+      "photo": "Ivan.jpg",
+      "favoriteTeam": "Celtics",
+      "points": 263,
+      "correctPicks": 263,
+      "wrongPicks": 133,
+      "pendingPicks": 0,
+      "latePicks": 0,
+      "voidPicks": 0,
+      "totalPicks": 396,
+      "gradedPicks": 396,
+      "accuracy": 66,
+      "place": 1
+    },
+    {
       "playerId": "andrei",
       "name": "Андрей",
       "photo": "Andrei.jpg",
       "favoriteTeam": "76ers",
       "points": 262,
       "correctPicks": 262,
-      "wrongPicks": 131,
-      "pendingPicks": 1,
+      "wrongPicks": 132,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 394,
-      "gradedPicks": 393,
-      "accuracy": 67,
-      "place": 1
-    },
-    {
-      "playerId": "ivan",
-      "name": "Иван",
-      "photo": "Ivan.jpg",
-      "favoriteTeam": "Celtics",
-      "points": 262,
-      "correctPicks": 262,
-      "wrongPicks": 133,
-      "pendingPicks": 1,
-      "latePicks": 0,
-      "voidPicks": 0,
-      "totalPicks": 396,
-      "gradedPicks": 395,
+      "gradedPicks": 394,
       "accuracy": 66,
       "place": 2
     },
@@ -49,12 +49,12 @@
       "favoriteTeam": "Warriors",
       "points": 253,
       "correctPicks": 253,
-      "wrongPicks": 142,
-      "pendingPicks": 1,
+      "wrongPicks": 143,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 396,
-      "gradedPicks": 395,
+      "totalPicks": 399,
+      "gradedPicks": 396,
       "accuracy": 64,
       "place": 3
     }
@@ -67,26 +67,26 @@
         "ivan": {
           "playerId": "ivan",
           "name": "Иван",
-          "points": 7,
-          "correctPicks": 7,
+          "points": 8,
+          "correctPicks": 8,
           "wrongPicks": 5,
-          "totalPicks": 12
+          "totalPicks": 13
         },
         "seva": {
           "playerId": "seva",
           "name": "Сева",
           "points": 10,
           "correctPicks": 10,
-          "wrongPicks": 2,
-          "totalPicks": 12
+          "wrongPicks": 3,
+          "totalPicks": 13
         },
         "andrei": {
           "playerId": "andrei",
           "name": "Андрей",
           "points": 9,
           "correctPicks": 9,
-          "wrongPicks": 3,
-          "totalPicks": 12
+          "wrongPicks": 4,
+          "totalPicks": 13
         }
       }
     },
@@ -1713,9 +1713,60 @@
   ],
   "results": [
     {
+      "id": "401910132_seva",
+      "gameId": "401910132",
+      "gameDate": "2026-12-18T02:00Z",
+      "gameName": "Atlanta Hawks at Denver Nuggets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "ATL",
+      "pickedTeamName": "Atlanta Hawks",
+      "votedAt": "2026-12-17T06:25:19.227733+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ATL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
+      "id": "401910130_seva",
+      "gameId": "401910130",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Portland Trail Blazers at Indiana Pacers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "IND",
+      "pickedTeamName": "Indiana Pacers",
+      "votedAt": "2026-12-17T06:25:05.091127+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "IND"
+    },
+    {
+      "id": "401910131_seva",
+      "gameId": "401910131",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Dallas Mavericks at Philadelphia 76ers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-17T06:25:12.501723+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "PHI"
+    },
+    {
       "id": "401910129_ivan",
       "gameId": "401910129",
-      "gameDate": "2026-12-17T02:30Z",
+      "gameDate": "2026-12-17T02:47Z",
       "gameName": "Los Angeles Lakers at Minnesota Timberwolves",
       "playerId": "ivan",
       "playerName": "Иван",
@@ -1723,16 +1774,16 @@
       "pickedTeamAbbr": "LAL",
       "pickedTeamName": "Los Angeles Lakers",
       "votedAt": "2026-12-16T07:08:37.695160+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "LAL",
       "awayTeamAbbr": "LAL",
       "homeTeamAbbr": "MIN"
     },
     {
       "id": "401910129_seva",
       "gameId": "401910129",
-      "gameDate": "2026-12-17T02:30Z",
+      "gameDate": "2026-12-17T02:47Z",
       "gameName": "Los Angeles Lakers at Minnesota Timberwolves",
       "playerId": "seva",
       "playerName": "Сева",
@@ -1740,16 +1791,16 @@
       "pickedTeamAbbr": "MIN",
       "pickedTeamName": "Minnesota Timberwolves",
       "votedAt": "2026-12-16T06:05:27.626410+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "LAL",
       "awayTeamAbbr": "LAL",
       "homeTeamAbbr": "MIN"
     },
     {
       "id": "401910129_andrei",
       "gameId": "401910129",
-      "gameDate": "2026-12-17T02:30Z",
+      "gameDate": "2026-12-17T02:47Z",
       "gameName": "Los Angeles Lakers at Minnesota Timberwolves",
       "playerId": "andrei",
       "playerName": "Андрей",
@@ -1757,9 +1808,9 @@
       "pickedTeamAbbr": "MIN",
       "pickedTeamName": "Minnesota Timberwolves",
       "votedAt": "2026-12-16T06:55:28.871190+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "LAL",
       "awayTeamAbbr": "LAL",
       "homeTeamAbbr": "MIN"
     },
