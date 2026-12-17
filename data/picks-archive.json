@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T07:21:17.156Z",
-  "source_updated_at": "2026-12-17T06:40:21.646684+00:00",
+  "updated_at": "2026-12-17T09:18:56.921Z",
+  "source_updated_at": "2026-12-17T09:18:33.991730+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -17097,6 +17097,14 @@
       }
     },
     "401910130": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "IND",
+        "picked_team": "Indiana Pacers",
+        "voted_at": "2026-12-17T09:18:33.990208+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",

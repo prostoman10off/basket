@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T07:21:17.301Z",
+  "updatedAt": "2026-12-17T09:18:57.039Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-17T07:21:17.156Z",
-    "currentSeason": "2026-12-17T07:21:17.101Z",
-    "previousSeason": "2026-12-17T07:21:17.101Z"
+    "picks": "2026-12-17T09:18:56.921Z",
+    "currentSeason": "2026-12-17T09:18:56.873Z",
+    "previousSeason": "2026-12-17T09:18:56.873Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 263,
       "correctPicks": 263,
       "wrongPicks": 133,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 396,
+      "totalPicks": 397,
       "gradedPicks": 396,
       "accuracy": 66,
       "place": 1
@@ -1745,6 +1745,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "ATL",
       "homeTeamAbbr": "DEN"
+    },
+    {
+      "id": "401910130_ivan",
+      "gameId": "401910130",
+      "gameDate": "2026-12-18T00:00Z",
+      "gameName": "Portland Trail Blazers at Indiana Pacers",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "IND",
+      "pickedTeamName": "Indiana Pacers",
+      "votedAt": "2026-12-17T09:18:33.990208+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "IND"
     },
     {
       "id": "401910130_seva",
