@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T21:48:24.759Z",
-  "source_updated_at": "2026-12-16T16:59:13.516306+00:00",
+  "updated_at": "2026-12-17T06:03:25.322Z",
+  "source_updated_at": "2026-12-17T06:02:42.778125+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -5525,6 +5525,45 @@
       "home_abbr": "MIN",
       "status": "pre",
       "status_detail": "Wed, December 16th at 9:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910130": {
+      "event_id": "401910130",
+      "date": "2026-12-18T00:00Z",
+      "name": "Portland Trail Blazers at Indiana Pacers",
+      "short_name": "POR @ IND",
+      "away_team": "Portland Trail Blazers",
+      "away_abbr": "POR",
+      "home_team": "Indiana Pacers",
+      "home_abbr": "IND",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910131": {
+      "event_id": "401910131",
+      "date": "2026-12-18T00:00Z",
+      "name": "Dallas Mavericks at Philadelphia 76ers",
+      "short_name": "DAL @ PHI",
+      "away_team": "Dallas Mavericks",
+      "away_abbr": "DAL",
+      "home_team": "Philadelphia 76ers",
+      "home_abbr": "PHI",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910132": {
+      "event_id": "401910132",
+      "date": "2026-12-18T02:00Z",
+      "name": "Atlanta Hawks at Denver Nuggets",
+      "short_name": "ATL @ DEN",
+      "away_team": "Atlanta Hawks",
+      "away_abbr": "ATL",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Thu, December 17th at 9:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -17057,6 +17096,9 @@
         "voted_at": "2026-12-16T06:55:28.871190+00:00"
       }
     },
+    "401910130": {},
+    "401910131": {},
+    "401910132": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
