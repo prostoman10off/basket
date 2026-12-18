@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-17T16:59:48.092Z",
+  "updatedAt": "2026-12-18T06:04:58.490Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-17T16:59:47.892Z",
-    "currentSeason": "2026-12-17T16:59:47.826Z",
-    "previousSeason": "2026-12-17T16:59:47.826Z"
+    "picks": "2026-12-18T06:04:58.346Z",
+    "currentSeason": "2026-12-18T06:04:58.290Z",
+    "previousSeason": "2026-12-18T06:04:58.290Z"
   },
   "scoring": {
     "correct": 1,
@@ -11,34 +11,34 @@
   },
   "leaderboard": [
     {
-      "playerId": "ivan",
-      "name": "Иван",
-      "photo": "Ivan.jpg",
-      "favoriteTeam": "Celtics",
-      "points": 263,
-      "correctPicks": 263,
-      "wrongPicks": 133,
-      "pendingPicks": 3,
-      "latePicks": 0,
-      "voidPicks": 0,
-      "totalPicks": 399,
-      "gradedPicks": 396,
-      "accuracy": 66,
-      "place": 1
-    },
-    {
       "playerId": "andrei",
       "name": "Андрей",
       "photo": "Andrei.jpg",
       "favoriteTeam": "76ers",
-      "points": 262,
-      "correctPicks": 262,
-      "wrongPicks": 132,
-      "pendingPicks": 3,
+      "points": 264,
+      "correctPicks": 264,
+      "wrongPicks": 133,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 397,
-      "gradedPicks": 394,
+      "gradedPicks": 397,
+      "accuracy": 66,
+      "place": 1
+    },
+    {
+      "playerId": "ivan",
+      "name": "Иван",
+      "photo": "Ivan.jpg",
+      "favoriteTeam": "Celtics",
+      "points": 264,
+      "correctPicks": 264,
+      "wrongPicks": 135,
+      "pendingPicks": 0,
+      "latePicks": 0,
+      "voidPicks": 0,
+      "totalPicks": 399,
+      "gradedPicks": 399,
       "accuracy": 66,
       "place": 2
     },
@@ -47,19 +47,49 @@
       "name": "Сева",
       "photo": "Seva.jpg",
       "favoriteTeam": "Warriors",
-      "points": 253,
-      "correctPicks": 253,
-      "wrongPicks": 143,
-      "pendingPicks": 3,
+      "points": 255,
+      "correctPicks": 255,
+      "wrongPicks": 144,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 399,
-      "gradedPicks": 396,
+      "gradedPicks": 399,
       "accuracy": 64,
       "place": 3
     }
   ],
   "dailyTotals": [
+    {
+      "date": "2026-12-18",
+      "timeZone": "Asia/Novosibirsk",
+      "players": {
+        "ivan": {
+          "playerId": "ivan",
+          "name": "Иван",
+          "points": 1,
+          "correctPicks": 1,
+          "wrongPicks": 2,
+          "totalPicks": 3
+        },
+        "seva": {
+          "playerId": "seva",
+          "name": "Сева",
+          "points": 2,
+          "correctPicks": 2,
+          "wrongPicks": 1,
+          "totalPicks": 3
+        },
+        "andrei": {
+          "playerId": "andrei",
+          "name": "Андрей",
+          "points": 2,
+          "correctPicks": 2,
+          "wrongPicks": 1,
+          "totalPicks": 3
+        }
+      }
+    },
     {
       "date": "2026-12-17",
       "timeZone": "Asia/Novosibirsk",
@@ -1723,9 +1753,9 @@
       "pickedTeamAbbr": "DEN",
       "pickedTeamName": "Denver Nuggets",
       "votedAt": "2026-12-17T09:20:23.168199+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "ATL",
       "awayTeamAbbr": "ATL",
       "homeTeamAbbr": "DEN"
     },
@@ -1740,9 +1770,9 @@
       "pickedTeamAbbr": "ATL",
       "pickedTeamName": "Atlanta Hawks",
       "votedAt": "2026-12-17T06:25:19.227733+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "ATL",
       "awayTeamAbbr": "ATL",
       "homeTeamAbbr": "DEN"
     },
@@ -1757,9 +1787,9 @@
       "pickedTeamAbbr": "DEN",
       "pickedTeamName": "Denver Nuggets",
       "votedAt": "2026-12-17T06:40:21.646684+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "ATL",
       "awayTeamAbbr": "ATL",
       "homeTeamAbbr": "DEN"
     },
@@ -1774,9 +1804,9 @@
       "pickedTeamAbbr": "IND",
       "pickedTeamName": "Indiana Pacers",
       "votedAt": "2026-12-17T09:18:33.990208+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "POR",
       "awayTeamAbbr": "POR",
       "homeTeamAbbr": "IND"
     },
@@ -1791,9 +1821,9 @@
       "pickedTeamAbbr": "IND",
       "pickedTeamName": "Indiana Pacers",
       "votedAt": "2026-12-17T06:25:05.091127+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "POR",
       "awayTeamAbbr": "POR",
       "homeTeamAbbr": "IND"
     },
@@ -1808,9 +1838,9 @@
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
       "votedAt": "2026-12-17T06:40:06.878078+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "POR",
       "awayTeamAbbr": "POR",
       "homeTeamAbbr": "IND"
     },
@@ -1825,9 +1855,9 @@
       "pickedTeamAbbr": "PHI",
       "pickedTeamName": "Philadelphia 76ers",
       "votedAt": "2026-12-17T09:20:14.987970+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "PHI",
       "awayTeamAbbr": "DAL",
       "homeTeamAbbr": "PHI"
     },
@@ -1842,9 +1872,9 @@
       "pickedTeamAbbr": "PHI",
       "pickedTeamName": "Philadelphia 76ers",
       "votedAt": "2026-12-17T06:25:12.501723+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "PHI",
       "awayTeamAbbr": "DAL",
       "homeTeamAbbr": "PHI"
     },
@@ -1859,9 +1889,9 @@
       "pickedTeamAbbr": "PHI",
       "pickedTeamName": "Philadelphia 76ers",
       "votedAt": "2026-12-17T06:40:16.055707+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "PHI",
       "awayTeamAbbr": "DAL",
       "homeTeamAbbr": "PHI"
     },
