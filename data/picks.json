@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:59:08.544975+00:00",
+  "updated_at": "2026-12-18T06:59:15.277094+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -18523,6 +18523,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-18T06:29:55.616094+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-18T06:59:15.277094+00:00"
       }
     }
   },
