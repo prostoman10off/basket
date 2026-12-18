@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:58:01.003180+00:00",
+  "updated_at": "2026-12-18T06:58:10.735463+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -18343,6 +18343,14 @@
         "picked_abbr": "NY",
         "picked_team": "New York Knicks",
         "voted_at": "2026-12-18T06:28:52.573327+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-18T06:58:10.735463+00:00"
       }
     },
     "401910139": {
