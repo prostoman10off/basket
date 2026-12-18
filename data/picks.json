@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:58:22.740072+00:00",
+  "updated_at": "2026-12-18T06:58:31.184949+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -18397,6 +18397,14 @@
         "picked_abbr": "ORL",
         "picked_team": "Orlando Magic",
         "voted_at": "2026-12-18T06:29:12.303368+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "ORL",
+        "picked_team": "Orlando Magic",
+        "voted_at": "2026-12-18T06:58:31.184949+00:00"
       }
     },
     "401910138": {
