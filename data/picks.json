@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T06:58:10.735463+00:00",
+  "updated_at": "2026-12-18T06:58:16.850091+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -18361,6 +18361,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-18T06:29:00.008588+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-18T06:58:16.850091+00:00"
       }
     },
     "401910136": {
