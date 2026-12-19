@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T04:25:19.011Z",
-  "source_updated_at": "2026-12-19T04:24:50.717781+00:00",
+  "updated_at": "2026-12-19T06:01:22.104Z",
+  "source_updated_at": "2026-12-19T06:00:58.809285+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -5720,6 +5720,58 @@
       "home_abbr": "SA",
       "status": "pre",
       "status_detail": "Fri, December 18th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910145": {
+      "event_id": "401910145",
+      "date": "2026-12-19T23:00Z",
+      "name": "Portland Trail Blazers at Charlotte Hornets",
+      "short_name": "POR @ CHA",
+      "away_team": "Portland Trail Blazers",
+      "away_abbr": "POR",
+      "home_team": "Charlotte Hornets",
+      "home_abbr": "CHA",
+      "status": "pre",
+      "status_detail": "Sat, December 19th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910146": {
+      "event_id": "401910146",
+      "date": "2026-12-20T00:00Z",
+      "name": "Orlando Magic at Atlanta Hawks",
+      "short_name": "ORL @ ATL",
+      "away_team": "Orlando Magic",
+      "away_abbr": "ORL",
+      "home_team": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "status": "pre",
+      "status_detail": "Sat, December 19th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910147": {
+      "event_id": "401910147",
+      "date": "2026-12-20T01:00Z",
+      "name": "Chicago Bulls at Dallas Mavericks",
+      "short_name": "CHI @ DAL",
+      "away_team": "Chicago Bulls",
+      "away_abbr": "CHI",
+      "home_team": "Dallas Mavericks",
+      "home_abbr": "DAL",
+      "status": "pre",
+      "status_detail": "Sat, December 19th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910148": {
+      "event_id": "401910148",
+      "date": "2026-12-20T02:00Z",
+      "name": "Los Angeles Lakers at Denver Nuggets",
+      "short_name": "LAL @ DEN",
+      "away_team": "Los Angeles Lakers",
+      "away_abbr": "LAL",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Sat, December 19th at 9:00 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -17642,6 +17694,10 @@
         "voted_at": "2026-12-18T06:29:55.616094+00:00"
       }
     },
+    "401910145": {},
+    "401910146": {},
+    "401910147": {},
+    "401910148": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
