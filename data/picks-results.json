@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T06:22:30.727Z",
+  "updatedAt": "2026-12-19T07:06:51.712Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-19T06:22:30.576Z",
-    "currentSeason": "2026-12-19T06:22:30.519Z",
-    "previousSeason": "2026-12-19T06:22:30.518Z"
+    "picks": "2026-12-19T07:06:51.589Z",
+    "currentSeason": "2026-12-19T07:06:51.541Z",
+    "previousSeason": "2026-12-19T07:06:51.541Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 270,
       "correctPicks": 270,
       "wrongPicks": 139,
-      "pendingPicks": 0,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 409,
+      "totalPicks": 413,
       "gradedPicks": 409,
       "accuracy": 66,
       "place": 2
@@ -1790,6 +1790,23 @@
       "homeTeamAbbr": "DEN"
     },
     {
+      "id": "401910148_andrei",
+      "gameId": "401910148",
+      "gameDate": "2026-12-20T02:00Z",
+      "gameName": "Los Angeles Lakers at Denver Nuggets",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "DEN",
+      "pickedTeamName": "Denver Nuggets",
+      "votedAt": "2026-12-19T07:06:06.091736+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
       "id": "401910147_seva",
       "gameId": "401910147",
       "gameDate": "2026-12-20T01:00Z",
@@ -1800,6 +1817,23 @@
       "pickedTeamAbbr": "DAL",
       "pickedTeamName": "Dallas Mavericks",
       "votedAt": "2026-12-19T06:01:48.823594+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CHI",
+      "homeTeamAbbr": "DAL"
+    },
+    {
+      "id": "401910147_andrei",
+      "gameId": "401910147",
+      "gameDate": "2026-12-20T01:00Z",
+      "gameName": "Chicago Bulls at Dallas Mavericks",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-19T07:06:00.064106+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
@@ -1824,6 +1858,23 @@
       "homeTeamAbbr": "ATL"
     },
     {
+      "id": "401910146_andrei",
+      "gameId": "401910146",
+      "gameDate": "2026-12-20T00:00Z",
+      "gameName": "Orlando Magic at Atlanta Hawks",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "ATL",
+      "pickedTeamName": "Atlanta Hawks",
+      "votedAt": "2026-12-19T07:05:53.694464+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ORL",
+      "homeTeamAbbr": "ATL"
+    },
+    {
       "id": "401910145_seva",
       "gameId": "401910145",
       "gameDate": "2026-12-19T23:00Z",
@@ -1834,6 +1885,23 @@
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
       "votedAt": "2026-12-19T06:01:30.866104+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "CHA"
+    },
+    {
+      "id": "401910145_andrei",
+      "gameId": "401910145",
+      "gameDate": "2026-12-19T23:00Z",
+      "gameName": "Portland Trail Blazers at Charlotte Hornets",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-19T07:05:47.476872+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
