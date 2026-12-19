@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T07:06:51.712Z",
+  "updatedAt": "2026-12-19T07:09:53.696Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-19T07:06:51.589Z",
-    "currentSeason": "2026-12-19T07:06:51.541Z",
-    "previousSeason": "2026-12-19T07:06:51.541Z"
+    "picks": "2026-12-19T07:09:53.491Z",
+    "currentSeason": "2026-12-19T07:09:53.426Z",
+    "previousSeason": "2026-12-19T07:09:53.426Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 271,
       "correctPicks": 271,
       "wrongPicks": 140,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 411,
+      "totalPicks": 413,
       "gradedPicks": 411,
       "accuracy": 66,
       "place": 1
@@ -1841,6 +1841,23 @@
       "homeTeamAbbr": "DAL"
     },
     {
+      "id": "401910146_ivan",
+      "gameId": "401910146",
+      "gameDate": "2026-12-20T00:00Z",
+      "gameName": "Orlando Magic at Atlanta Hawks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "ATL",
+      "pickedTeamName": "Atlanta Hawks",
+      "votedAt": "2026-12-19T07:09:24.718649+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ORL",
+      "homeTeamAbbr": "ATL"
+    },
+    {
       "id": "401910146_seva",
       "gameId": "401910146",
       "gameDate": "2026-12-20T00:00Z",
@@ -1873,6 +1890,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "ORL",
       "homeTeamAbbr": "ATL"
+    },
+    {
+      "id": "401910145_ivan",
+      "gameId": "401910145",
+      "gameDate": "2026-12-19T23:00Z",
+      "gameName": "Portland Trail Blazers at Charlotte Hornets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-19T07:09:11.733356+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "CHA"
     },
     {
       "id": "401910145_seva",
