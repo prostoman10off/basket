@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T07:09:53.696Z",
+  "updatedAt": "2026-12-19T07:11:06.589Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-19T07:09:53.491Z",
-    "currentSeason": "2026-12-19T07:09:53.426Z",
-    "previousSeason": "2026-12-19T07:09:53.426Z"
+    "picks": "2026-12-19T07:11:06.380Z",
+    "currentSeason": "2026-12-19T07:11:06.317Z",
+    "previousSeason": "2026-12-19T07:11:06.317Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 271,
       "correctPicks": 271,
       "wrongPicks": 140,
-      "pendingPicks": 2,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 413,
+      "totalPicks": 415,
       "gradedPicks": 411,
       "accuracy": 66,
       "place": 1
@@ -1773,6 +1773,23 @@
   ],
   "results": [
     {
+      "id": "401910148_ivan",
+      "gameId": "401910148",
+      "gameDate": "2026-12-20T02:00Z",
+      "gameName": "Los Angeles Lakers at Denver Nuggets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "LAL",
+      "pickedTeamName": "Los Angeles Lakers",
+      "votedAt": "2026-12-19T07:10:42.355144+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
       "id": "401910148_seva",
       "gameId": "401910148",
       "gameDate": "2026-12-20T02:00Z",
@@ -1805,6 +1822,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "LAL",
       "homeTeamAbbr": "DEN"
+    },
+    {
+      "id": "401910147_ivan",
+      "gameId": "401910147",
+      "gameDate": "2026-12-20T01:00Z",
+      "gameName": "Chicago Bulls at Dallas Mavericks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-19T07:10:33.724257+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CHI",
+      "homeTeamAbbr": "DAL"
     },
     {
       "id": "401910147_seva",
@@ -1850,7 +1884,7 @@
       "playerPhoto": "Ivan.jpg",
       "pickedTeamAbbr": "ATL",
       "pickedTeamName": "Atlanta Hawks",
-      "votedAt": "2026-12-19T07:09:24.718649+00:00",
+      "votedAt": "2026-12-19T07:10:25.341428+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
@@ -1901,7 +1935,7 @@
       "playerPhoto": "Ivan.jpg",
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
-      "votedAt": "2026-12-19T07:09:11.733356+00:00",
+      "votedAt": "2026-12-19T07:10:17.102877+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
