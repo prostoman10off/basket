@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T06:01:22.320Z",
+  "updatedAt": "2026-12-19T06:02:27.675Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-19T06:01:22.104Z",
-    "currentSeason": "2026-12-19T06:01:22.036Z",
-    "previousSeason": "2026-12-19T06:01:22.036Z"
+    "picks": "2026-12-19T06:02:27.547Z",
+    "currentSeason": "2026-12-19T06:02:27.498Z",
+    "previousSeason": "2026-12-19T06:02:27.498Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 261,
       "correctPicks": 261,
       "wrongPicks": 150,
-      "pendingPicks": 0,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 411,
+      "totalPicks": 415,
       "gradedPicks": 411,
       "accuracy": 64,
       "place": 3
@@ -1772,6 +1772,74 @@
     }
   ],
   "results": [
+    {
+      "id": "401910148_seva",
+      "gameId": "401910148",
+      "gameDate": "2026-12-20T02:00Z",
+      "gameName": "Los Angeles Lakers at Denver Nuggets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "LAL",
+      "pickedTeamName": "Los Angeles Lakers",
+      "votedAt": "2026-12-19T06:01:56.047923+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAL",
+      "homeTeamAbbr": "DEN"
+    },
+    {
+      "id": "401910147_seva",
+      "gameId": "401910147",
+      "gameDate": "2026-12-20T01:00Z",
+      "gameName": "Chicago Bulls at Dallas Mavericks",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-19T06:01:48.823594+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CHI",
+      "homeTeamAbbr": "DAL"
+    },
+    {
+      "id": "401910146_seva",
+      "gameId": "401910146",
+      "gameDate": "2026-12-20T00:00Z",
+      "gameName": "Orlando Magic at Atlanta Hawks",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "ORL",
+      "pickedTeamName": "Orlando Magic",
+      "votedAt": "2026-12-19T06:01:37.872383+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ORL",
+      "homeTeamAbbr": "ATL"
+    },
+    {
+      "id": "401910145_seva",
+      "gameId": "401910145",
+      "gameDate": "2026-12-19T23:00Z",
+      "gameName": "Portland Trail Blazers at Charlotte Hornets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2026-12-19T06:01:30.866104+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "POR",
+      "homeTeamAbbr": "CHA"
+    },
     {
       "id": "401910134_ivan",
       "gameId": "401910134",
