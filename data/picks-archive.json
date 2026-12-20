@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T07:10:23.114Z",
-  "source_updated_at": "2026-12-20T07:09:44.785551+00:00",
+  "updated_at": "2026-12-20T07:46:47.957Z",
+  "source_updated_at": "2026-12-20T07:46:24.937321+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -17936,6 +17936,14 @@
         "picked_abbr": "BKN",
         "picked_team": "Brooklyn Nets",
         "voted_at": "2026-12-20T07:07:46.802739+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-12-20T07:46:24.937321+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T07:10:23.283Z",
+  "updatedAt": "2026-12-20T07:46:48.176Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-20T07:10:23.114Z",
-    "currentSeason": "2026-12-20T07:10:23.050Z",
-    "previousSeason": "2026-12-20T07:10:23.050Z"
+    "picks": "2026-12-20T07:46:47.957Z",
+    "currentSeason": "2026-12-20T07:46:47.893Z",
+    "previousSeason": "2026-12-20T07:46:47.893Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 264,
       "correctPicks": 264,
       "wrongPicks": 151,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 415,
+      "totalPicks": 416,
       "gradedPicks": 415,
       "accuracy": 64,
       "place": 3
@@ -2119,6 +2119,23 @@
       "pickedTeamAbbr": "BKN",
       "pickedTeamName": "Brooklyn Nets",
       "votedAt": "2026-12-20T07:07:46.802739+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "WAS",
+      "homeTeamAbbr": "BKN"
+    },
+    {
+      "id": "401910149_seva",
+      "gameId": "401910149",
+      "gameDate": "2026-12-20T20:00Z",
+      "gameName": "Washington Wizards at Brooklyn Nets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "WAS",
+      "pickedTeamName": "Washington Wizards",
+      "votedAt": "2026-12-20T07:46:24.937321+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
