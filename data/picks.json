@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:09:17.013018+00:00",
+  "updated_at": "2026-12-20T07:09:25.514948+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -19085,6 +19085,14 @@
         "picked_abbr": "IND",
         "picked_team": "Indiana Pacers",
         "voted_at": "2026-12-20T06:05:24.521113+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAC",
+        "picked_team": "LA Clippers",
+        "voted_at": "2026-12-20T07:09:25.514948+00:00"
       }
     }
   },
