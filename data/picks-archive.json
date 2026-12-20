@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T07:46:47.957Z",
-  "source_updated_at": "2026-12-20T07:46:24.937321+00:00",
+  "updated_at": "2026-12-20T07:48:28.369Z",
+  "source_updated_at": "2026-12-20T07:47:42.793961+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -17981,6 +17981,14 @@
         "picked_team": "Memphis Grizzlies",
         "voted_at": "2026-12-20T07:08:03.696402+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MEM",
+        "picked_team": "Memphis Grizzlies",
+        "voted_at": "2026-12-20T07:46:55.035776+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -17998,6 +18006,14 @@
         "picked_abbr": "CLE",
         "picked_team": "Cleveland Cavaliers",
         "voted_at": "2026-12-20T07:08:10.827240+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "CLE",
+        "picked_team": "Cleveland Cavaliers",
+        "voted_at": "2026-12-20T07:47:00.886313+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -18017,6 +18033,14 @@
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-20T07:08:17.752376+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-20T07:47:07.278794+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -18034,6 +18058,14 @@
         "picked_abbr": "OKC",
         "picked_team": "Oklahoma City Thunder",
         "voted_at": "2026-12-20T07:08:55.965295+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "ATL",
+        "picked_team": "Atlanta Hawks",
+        "voted_at": "2026-12-20T07:47:13.419448+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -18053,6 +18085,14 @@
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-20T07:09:03.148312+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-20T07:47:21.142373+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -18070,6 +18110,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-20T07:09:10.053146+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-20T07:47:27.263808+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -18089,6 +18137,14 @@
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-20T07:09:17.013018+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-20T07:47:36.866237+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -18106,6 +18162,14 @@
         "picked_abbr": "LAC",
         "picked_team": "LA Clippers",
         "voted_at": "2026-12-20T07:09:44.785551+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "IND",
+        "picked_team": "Indiana Pacers",
+        "voted_at": "2026-12-20T07:47:42.793961+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
