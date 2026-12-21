@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T06:04:39.611Z",
-  "source_updated_at": "2026-12-21T06:04:15.858029+00:00",
+  "updated_at": "2026-12-21T07:10:06.589Z",
+  "source_updated_at": "2026-12-21T07:09:44.804413+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -18319,6 +18319,14 @@
       }
     },
     "401910159": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-21T07:09:44.804413+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",
