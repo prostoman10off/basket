@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-21T03:28:04.996Z",
+  "updatedAt": "2026-12-21T03:31:46.002Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910157",
+      "name": "Golden State Warriors at Milwaukee Bucks",
+      "shortName": "GS @ MIL",
+      "date": "2026-12-21T01:00Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "15",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "abbreviation": "MIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "score": 101
+      },
+      "awayTeam": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "abbreviation": "GS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "score": 116
+      }
+    },
     {
       "id": "401910154",
       "name": "Oklahoma City Thunder at Atlanta Hawks",
