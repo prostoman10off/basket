@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T05:11:10.377Z",
+  "updatedAt": "2026-12-21T06:04:39.731Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-21T05:11:10.224Z",
-    "currentSeason": "2026-12-21T05:11:10.166Z",
-    "previousSeason": "2026-12-21T05:11:10.166Z"
+    "picks": "2026-12-21T06:04:39.611Z",
+    "currentSeason": "2026-12-21T06:04:39.559Z",
+    "previousSeason": "2026-12-21T06:04:39.559Z"
   },
   "scoring": {
     "correct": 1,
@@ -17,13 +17,13 @@
       "favoriteTeam": "Celtics",
       "points": 282,
       "correctPicks": 282,
-      "wrongPicks": 142,
-      "pendingPicks": 1,
+      "wrongPicks": 143,
+      "pendingPicks": 0,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 425,
-      "gradedPicks": 424,
-      "accuracy": 67,
+      "gradedPicks": 425,
+      "accuracy": 66,
       "place": 1
     },
     {
@@ -31,14 +31,14 @@
       "name": "Андрей",
       "photo": "Andrei.jpg",
       "favoriteTeam": "76ers",
-      "points": 279,
-      "correctPicks": 279,
+      "points": 280,
+      "correctPicks": 280,
       "wrongPicks": 143,
-      "pendingPicks": 11,
+      "pendingPicks": 10,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 433,
-      "gradedPicks": 422,
+      "gradedPicks": 423,
       "accuracy": 66,
       "place": 2
     },
@@ -47,15 +47,15 @@
       "name": "Сева",
       "photo": "Seva.jpg",
       "favoriteTeam": "Warriors",
-      "points": 269,
-      "correctPicks": 269,
+      "points": 270,
+      "correctPicks": 270,
       "wrongPicks": 155,
-      "pendingPicks": 11,
+      "pendingPicks": 10,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 435,
-      "gradedPicks": 424,
-      "accuracy": 63,
+      "gradedPicks": 425,
+      "accuracy": 64,
       "place": 3
     }
   ],
@@ -69,24 +69,24 @@
           "name": "Иван",
           "points": 7,
           "correctPicks": 7,
-          "wrongPicks": 2,
-          "totalPicks": 9
+          "wrongPicks": 3,
+          "totalPicks": 10
         },
         "seva": {
           "playerId": "seva",
           "name": "Сева",
-          "points": 5,
-          "correctPicks": 5,
+          "points": 6,
+          "correctPicks": 6,
           "wrongPicks": 4,
-          "totalPicks": 9
+          "totalPicks": 10
         },
         "andrei": {
           "playerId": "andrei",
           "name": "Андрей",
-          "points": 6,
-          "correctPicks": 6,
+          "points": 7,
+          "correctPicks": 7,
           "wrongPicks": 3,
-          "totalPicks": 9
+          "totalPicks": 10
         }
       }
     },
@@ -2183,9 +2183,9 @@
       "pickedTeamAbbr": "LAC",
       "pickedTeamName": "LA Clippers",
       "votedAt": "2026-12-20T07:09:44.785551+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "IND",
       "awayTeamAbbr": "IND",
       "homeTeamAbbr": "LAC"
     },
@@ -2200,9 +2200,9 @@
       "pickedTeamAbbr": "IND",
       "pickedTeamName": "Indiana Pacers",
       "votedAt": "2026-12-20T09:51:21.987481+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "IND",
       "awayTeamAbbr": "IND",
       "homeTeamAbbr": "LAC"
     },
@@ -2217,9 +2217,9 @@
       "pickedTeamAbbr": "IND",
       "pickedTeamName": "Indiana Pacers",
       "votedAt": "2026-12-20T06:05:24.521113+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "IND",
       "awayTeamAbbr": "IND",
       "homeTeamAbbr": "LAC"
     },
