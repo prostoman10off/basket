@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T06:42:14.250Z",
+  "updatedAt": "2026-12-22T06:50:08.032Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T06:42:14.120Z",
-    "currentSeason": "2026-12-22T06:42:14.071Z",
-    "previousSeason": "2026-12-22T06:42:14.071Z"
+    "picks": "2026-12-22T06:50:07.877Z",
+    "currentSeason": "2026-12-22T06:50:07.823Z",
+    "previousSeason": "2026-12-22T06:50:07.823Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 288,
       "correctPicks": 288,
       "wrongPicks": 147,
-      "pendingPicks": 0,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 435,
+      "totalPicks": 436,
       "gradedPicks": 435,
       "accuracy": 66,
       "place": 1
@@ -1895,6 +1895,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "DET",
       "homeTeamAbbr": "OKC"
+    },
+    {
+      "id": "401910169_ivan",
+      "gameId": "401910169",
+      "gameDate": "2026-12-23T00:00Z",
+      "gameName": "Toronto Raptors at Washington Wizards",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "WAS",
+      "pickedTeamName": "Washington Wizards",
+      "votedAt": "2026-12-22T06:49:45.485216+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "TOR",
+      "homeTeamAbbr": "WAS"
     },
     {
       "id": "401910169_andrei",

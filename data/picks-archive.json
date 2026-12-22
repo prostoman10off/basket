@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T06:42:14.120Z",
-  "source_updated_at": "2026-12-22T06:41:30.029936+00:00",
+  "updated_at": "2026-12-22T06:50:07.877Z",
+  "source_updated_at": "2026-12-22T06:49:45.485216+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -18618,6 +18618,14 @@
       }
     },
     "401910169": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-12-22T06:49:45.485216+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
