@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T06:52:16.365Z",
+  "updatedAt": "2026-12-22T06:52:45.080Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T06:52:16.240Z",
-    "currentSeason": "2026-12-22T06:52:16.194Z",
-    "previousSeason": "2026-12-22T06:52:16.193Z"
+    "picks": "2026-12-22T06:52:44.917Z",
+    "currentSeason": "2026-12-22T06:52:44.861Z",
+    "previousSeason": "2026-12-22T06:52:44.861Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 288,
       "correctPicks": 288,
       "wrongPicks": 147,
-      "pendingPicks": 2,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 437,
+      "totalPicks": 438,
       "gradedPicks": 435,
       "accuracy": 66,
       "place": 1
@@ -1912,6 +1912,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "DAL",
       "homeTeamAbbr": "GSW"
+    },
+    {
+      "id": "401910170_ivan",
+      "gameId": "401910170",
+      "gameDate": "2026-12-23T01:00Z",
+      "gameName": "Detroit Pistons at Oklahoma City Thunder",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "OKC",
+      "pickedTeamName": "Oklahoma City Thunder",
+      "votedAt": "2026-12-22T06:52:25.173892+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DET",
+      "homeTeamAbbr": "OKC"
     },
     {
       "id": "401910170_seva",
