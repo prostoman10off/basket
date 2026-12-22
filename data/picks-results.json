@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T06:51:03.183Z",
+  "updatedAt": "2026-12-22T06:52:16.365Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T06:51:03.025Z",
-    "currentSeason": "2026-12-22T06:51:02.971Z",
-    "previousSeason": "2026-12-22T06:51:02.971Z"
+    "picks": "2026-12-22T06:52:16.240Z",
+    "currentSeason": "2026-12-22T06:52:16.194Z",
+    "previousSeason": "2026-12-22T06:52:16.193Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 288,
       "correctPicks": 288,
       "wrongPicks": 147,
-      "pendingPicks": 1,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 436,
+      "totalPicks": 437,
       "gradedPicks": 435,
       "accuracy": 66,
       "place": 1
@@ -1862,6 +1862,23 @@
     }
   ],
   "results": [
+    {
+      "id": "401910171_ivan",
+      "gameId": "401910171",
+      "gameDate": "2026-12-23T03:30Z",
+      "gameName": "Dallas Mavericks at Golden State Warriors",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-22T06:51:57.828237+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "GSW"
+    },
     {
       "id": "401910171_seva",
       "gameId": "401910171",
