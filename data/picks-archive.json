@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T06:50:07.877Z",
-  "source_updated_at": "2026-12-22T06:49:45.485216+00:00",
+  "updated_at": "2026-12-22T06:51:03.025Z",
+  "source_updated_at": "2026-12-22T06:50:28.816927+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -18626,6 +18626,14 @@
         "picked_team": "Washington Wizards",
         "voted_at": "2026-12-22T06:49:45.485216+00:00"
       },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "WSH",
+        "picked_team": "Washington Wizards",
+        "voted_at": "2026-12-22T06:50:28.816927+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -18636,6 +18644,14 @@
       }
     },
     "401910170": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-22T06:50:23.633200+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",
@@ -18646,6 +18662,14 @@
       }
     },
     "401910171": {
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-22T06:50:18.471376+00:00"
+      },
       "5280657145": {
         "user_id": 5280657145,
         "username": "Garlan23",

@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T06:50:08.032Z",
+  "updatedAt": "2026-12-22T06:51:03.183Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T06:50:07.877Z",
-    "currentSeason": "2026-12-22T06:50:07.823Z",
-    "previousSeason": "2026-12-22T06:50:07.823Z"
+    "picks": "2026-12-22T06:51:03.025Z",
+    "currentSeason": "2026-12-22T06:51:02.971Z",
+    "previousSeason": "2026-12-22T06:51:02.971Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 276,
       "correctPicks": 276,
       "wrongPicks": 159,
-      "pendingPicks": 0,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 435,
+      "totalPicks": 438,
       "gradedPicks": 435,
       "accuracy": 63,
       "place": 3
@@ -1863,6 +1863,23 @@
   ],
   "results": [
     {
+      "id": "401910171_seva",
+      "gameId": "401910171",
+      "gameDate": "2026-12-23T03:30Z",
+      "gameName": "Dallas Mavericks at Golden State Warriors",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "GSW",
+      "pickedTeamName": "Golden State Warriors",
+      "votedAt": "2026-12-22T06:50:18.471376+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "GSW"
+    },
+    {
       "id": "401910171_andrei",
       "gameId": "401910171",
       "gameDate": "2026-12-23T03:30Z",
@@ -1878,6 +1895,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "DAL",
       "homeTeamAbbr": "GSW"
+    },
+    {
+      "id": "401910170_seva",
+      "gameId": "401910170",
+      "gameDate": "2026-12-23T01:00Z",
+      "gameName": "Detroit Pistons at Oklahoma City Thunder",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-22T06:50:23.633200+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DET",
+      "homeTeamAbbr": "OKC"
     },
     {
       "id": "401910170_andrei",
@@ -1907,6 +1941,23 @@
       "pickedTeamAbbr": "WAS",
       "pickedTeamName": "Washington Wizards",
       "votedAt": "2026-12-22T06:49:45.485216+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "TOR",
+      "homeTeamAbbr": "WAS"
+    },
+    {
+      "id": "401910169_seva",
+      "gameId": "401910169",
+      "gameDate": "2026-12-23T00:00Z",
+      "gameName": "Toronto Raptors at Washington Wizards",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "WAS",
+      "pickedTeamName": "Washington Wizards",
+      "votedAt": "2026-12-22T06:50:28.816927+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
