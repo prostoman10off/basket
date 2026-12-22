@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T06:41:05.930Z",
+  "updatedAt": "2026-12-22T06:42:14.250Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T06:41:05.807Z",
-    "currentSeason": "2026-12-22T06:41:05.761Z",
-    "previousSeason": "2026-12-22T06:41:05.761Z"
+    "picks": "2026-12-22T06:42:14.120Z",
+    "currentSeason": "2026-12-22T06:42:14.071Z",
+    "previousSeason": "2026-12-22T06:42:14.071Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 286,
       "correctPicks": 286,
       "wrongPicks": 147,
-      "pendingPicks": 0,
+      "pendingPicks": 3,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 433,
+      "totalPicks": 436,
       "gradedPicks": 433,
       "accuracy": 66,
       "place": 2
@@ -1862,6 +1862,57 @@
     }
   ],
   "results": [
+    {
+      "id": "401910171_andrei",
+      "gameId": "401910171",
+      "gameDate": "2026-12-23T03:30Z",
+      "gameName": "Dallas Mavericks at Golden State Warriors",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "DAL",
+      "pickedTeamName": "Dallas Mavericks",
+      "votedAt": "2026-12-22T06:41:30.029936+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "GSW"
+    },
+    {
+      "id": "401910170_andrei",
+      "gameId": "401910170",
+      "gameDate": "2026-12-23T01:00Z",
+      "gameName": "Detroit Pistons at Oklahoma City Thunder",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-22T06:41:24.940103+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DET",
+      "homeTeamAbbr": "OKC"
+    },
+    {
+      "id": "401910169_andrei",
+      "gameId": "401910169",
+      "gameDate": "2026-12-23T00:00Z",
+      "gameName": "Toronto Raptors at Washington Wizards",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "TOR",
+      "pickedTeamName": "Toronto Raptors",
+      "votedAt": "2026-12-22T06:41:20.102245+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "TOR",
+      "homeTeamAbbr": "WAS"
+    },
     {
       "id": "401910168_ivan",
       "gameId": "401910168",
