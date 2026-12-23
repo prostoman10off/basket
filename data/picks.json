@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:08:57.811436+00:00",
+  "updated_at": "2026-12-23T06:09:05.898341+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20065,6 +20065,14 @@
         "picked_abbr": "OKC",
         "picked_team": "Oklahoma City Thunder",
         "voted_at": "2026-12-23T06:03:46.558272+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-23T06:09:05.898341+00:00"
       }
     },
     "401910183": {
