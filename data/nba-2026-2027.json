@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-23T06:02:12.336Z",
+  "updatedAt": "2026-12-23T06:04:43.316Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910171",
+      "name": "Dallas Mavericks at Golden State Warriors",
+      "shortName": "DAL @ GS",
+      "date": "2026-12-23T03:30Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "abbreviation": "GS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "score": 118
+      },
+      "awayTeam": {
+        "id": "6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "abbreviation": "DAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "score": 128
+      }
+    },
     {
       "id": "401910170",
       "name": "Detroit Pistons at Oklahoma City Thunder",
