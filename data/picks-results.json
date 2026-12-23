@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T16:59:23.219Z",
+  "updatedAt": "2026-12-23T06:02:12.548Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-22T16:59:23.067Z",
-    "currentSeason": "2026-12-22T16:59:23.014Z",
-    "previousSeason": "2026-12-22T16:59:23.014Z"
+    "picks": "2026-12-23T06:02:12.392Z",
+    "currentSeason": "2026-12-23T06:02:12.336Z",
+    "previousSeason": "2026-12-23T06:02:12.336Z"
   },
   "scoring": {
     "correct": 1,
@@ -15,14 +15,14 @@
       "name": "Иван",
       "photo": "Ivan.jpg",
       "favoriteTeam": "Celtics",
-      "points": 288,
-      "correctPicks": 288,
-      "wrongPicks": 147,
-      "pendingPicks": 3,
+      "points": 289,
+      "correctPicks": 289,
+      "wrongPicks": 148,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 438,
-      "gradedPicks": 435,
+      "gradedPicks": 437,
       "accuracy": 66,
       "place": 1
     },
@@ -31,14 +31,14 @@
       "name": "Андрей",
       "photo": "Andrei.jpg",
       "favoriteTeam": "76ers",
-      "points": 286,
-      "correctPicks": 286,
-      "wrongPicks": 147,
-      "pendingPicks": 3,
+      "points": 287,
+      "correctPicks": 287,
+      "wrongPicks": 148,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 436,
-      "gradedPicks": 433,
+      "gradedPicks": 435,
       "accuracy": 66,
       "place": 2
     },
@@ -47,19 +47,49 @@
       "name": "Сева",
       "photo": "Seva.jpg",
       "favoriteTeam": "Warriors",
-      "points": 276,
-      "correctPicks": 276,
+      "points": 278,
+      "correctPicks": 278,
       "wrongPicks": 159,
-      "pendingPicks": 3,
+      "pendingPicks": 1,
       "latePicks": 0,
       "voidPicks": 0,
       "totalPicks": 438,
-      "gradedPicks": 435,
-      "accuracy": 63,
+      "gradedPicks": 437,
+      "accuracy": 64,
       "place": 3
     }
   ],
   "dailyTotals": [
+    {
+      "date": "2026-12-23",
+      "timeZone": "Asia/Novosibirsk",
+      "players": {
+        "ivan": {
+          "playerId": "ivan",
+          "name": "Иван",
+          "points": 1,
+          "correctPicks": 1,
+          "wrongPicks": 1,
+          "totalPicks": 2
+        },
+        "seva": {
+          "playerId": "seva",
+          "name": "Сева",
+          "points": 2,
+          "correctPicks": 2,
+          "wrongPicks": 0,
+          "totalPicks": 2
+        },
+        "andrei": {
+          "playerId": "andrei",
+          "name": "Андрей",
+          "points": 1,
+          "correctPicks": 1,
+          "wrongPicks": 1,
+          "totalPicks": 2
+        }
+      }
+    },
     {
       "date": "2026-12-22",
       "timeZone": "Asia/Novosibirsk",
@@ -1924,9 +1954,9 @@
       "pickedTeamAbbr": "OKC",
       "pickedTeamName": "Oklahoma City Thunder",
       "votedAt": "2026-12-22T06:52:25.173892+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "DET",
       "awayTeamAbbr": "DET",
       "homeTeamAbbr": "OKC"
     },
@@ -1941,9 +1971,9 @@
       "pickedTeamAbbr": "DET",
       "pickedTeamName": "Detroit Pistons",
       "votedAt": "2026-12-22T06:50:23.633200+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "DET",
       "awayTeamAbbr": "DET",
       "homeTeamAbbr": "OKC"
     },
@@ -1958,9 +1988,9 @@
       "pickedTeamAbbr": "DET",
       "pickedTeamName": "Detroit Pistons",
       "votedAt": "2026-12-22T06:41:24.940103+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "DET",
       "awayTeamAbbr": "DET",
       "homeTeamAbbr": "OKC"
     },
@@ -1975,9 +2005,9 @@
       "pickedTeamAbbr": "WAS",
       "pickedTeamName": "Washington Wizards",
       "votedAt": "2026-12-22T06:49:45.485216+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "WAS",
       "awayTeamAbbr": "TOR",
       "homeTeamAbbr": "WAS"
     },
@@ -1992,9 +2022,9 @@
       "pickedTeamAbbr": "WAS",
       "pickedTeamName": "Washington Wizards",
       "votedAt": "2026-12-22T06:50:28.816927+00:00",
-      "status": "pending",
-      "points": 0,
-      "winnerTeamAbbr": null,
+      "status": "correct",
+      "points": 1,
+      "winnerTeamAbbr": "WAS",
       "awayTeamAbbr": "TOR",
       "homeTeamAbbr": "WAS"
     },
@@ -2009,9 +2039,9 @@
       "pickedTeamAbbr": "TOR",
       "pickedTeamName": "Toronto Raptors",
       "votedAt": "2026-12-22T06:41:20.102245+00:00",
-      "status": "pending",
+      "status": "wrong",
       "points": 0,
-      "winnerTeamAbbr": null,
+      "winnerTeamAbbr": "WAS",
       "awayTeamAbbr": "TOR",
       "homeTeamAbbr": "WAS"
     },
