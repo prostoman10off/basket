@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:34:48.699163+00:00",
+  "updated_at": "2026-12-23T10:34:53.578703+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20075,6 +20075,14 @@
         "picked_abbr": "HOU",
         "picked_team": "Houston Rockets",
         "voted_at": "2026-12-23T06:08:39.147499+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "HOU",
+        "picked_team": "Houston Rockets",
+        "voted_at": "2026-12-23T10:34:53.578703+00:00"
       }
     },
     "401910180": {
