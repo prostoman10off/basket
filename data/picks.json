@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:34:16.443320+00:00",
+  "updated_at": "2026-12-23T10:34:21.639435+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -19919,6 +19919,14 @@
         "picked_abbr": "CHA",
         "picked_team": "Charlotte Hornets",
         "voted_at": "2026-12-23T06:07:38.536647+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "ORL",
+        "picked_team": "Orlando Magic",
+        "voted_at": "2026-12-23T10:34:21.639435+00:00"
       }
     },
     "401910174": {
