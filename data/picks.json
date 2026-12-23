@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:08:12.749634+00:00",
+  "updated_at": "2026-12-23T06:08:19.891606+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -19975,6 +19975,14 @@
         "picked_abbr": "MIA",
         "picked_team": "Miami Heat",
         "voted_at": "2026-12-23T06:03:19.405184+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-23T06:08:19.891606+00:00"
       }
     },
     "401910178": {
