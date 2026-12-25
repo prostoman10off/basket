@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T06:54:34.551Z",
-  "source_updated_at": "2026-12-25T06:54:04.128233+00:00",
+  "updated_at": "2026-12-25T07:02:28.346Z",
+  "source_updated_at": "2026-12-25T07:01:55.139897+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8511,6 +8511,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-25T06:53:42.595587+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-25T07:01:49.077114+00:00"
       }
     },
     "401909099": {
@@ -8521,6 +8529,14 @@
         "picked_abbr": "LAL",
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-12-25T06:53:50.190667+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-25T07:01:55.139897+00:00"
       }
     },
     "401909100": {

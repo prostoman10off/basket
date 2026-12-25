@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T06:54:34.729Z",
+  "updatedAt": "2026-12-25T07:02:28.606Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-25T06:54:34.551Z",
-    "currentSeason": "2026-12-25T06:54:34.472Z",
-    "previousSeason": "2026-12-25T06:54:34.472Z"
+    "picks": "2026-12-25T07:02:28.346Z",
+    "currentSeason": "2026-12-25T07:02:28.277Z",
+    "previousSeason": "2026-12-25T07:02:28.277Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 286,
       "correctPicks": 286,
       "wrongPicks": 167,
-      "pendingPicks": 0,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 453,
+      "totalPicks": 455,
       "gradedPicks": 453,
       "accuracy": 63,
       "place": 3
@@ -1974,6 +1974,23 @@
       "homeTeamAbbr": "LAL"
     },
     {
+      "id": "401909099_seva",
+      "gameId": "401909099",
+      "gameDate": "2026-12-25T22:00Z",
+      "gameName": "Philadelphia 76ers at Los Angeles Lakers",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2026-12-25T07:01:55.139897+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHI",
+      "homeTeamAbbr": "LAL"
+    },
+    {
       "id": "401909098_ivan",
       "gameId": "401909098",
       "gameDate": "2026-12-25T19:30Z",
@@ -1984,6 +2001,23 @@
       "pickedTeamAbbr": "BOS",
       "pickedTeamName": "Boston Celtics",
       "votedAt": "2026-12-25T06:53:42.595587+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIA",
+      "homeTeamAbbr": "BOS"
+    },
+    {
+      "id": "401909098_seva",
+      "gameId": "401909098",
+      "gameDate": "2026-12-25T19:30Z",
+      "gameName": "Miami Heat at Boston Celtics",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-25T07:01:49.077114+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
