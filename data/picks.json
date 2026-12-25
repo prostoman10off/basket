@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:54:04.128233+00:00",
+  "updated_at": "2026-12-25T07:01:49.077114+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20350,6 +20350,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-25T06:53:42.595587+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-25T07:01:49.077114+00:00"
       }
     },
     "401909099": {
