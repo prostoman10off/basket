@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:59:00.748037+00:00",
+  "updated_at": "2026-12-25T06:53:00.009448+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -6759,6 +6759,71 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Wed, December 23rd at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909097": {
+      "event_id": "401909097",
+      "date": "2026-12-25T17:00Z",
+      "name": "San Antonio Spurs at New York Knicks",
+      "short_name": "SA @ NY",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "New York Knicks",
+      "home_abbr": "NY",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 12:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909098": {
+      "event_id": "401909098",
+      "date": "2026-12-25T19:30Z",
+      "name": "Miami Heat at Boston Celtics",
+      "short_name": "MIA @ BOS",
+      "away_team": "Miami Heat",
+      "away_abbr": "MIA",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 2:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909099": {
+      "event_id": "401909099",
+      "date": "2026-12-25T22:00Z",
+      "name": "Philadelphia 76ers at Los Angeles Lakers",
+      "short_name": "PHI @ LAL",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "Los Angeles Lakers",
+      "home_abbr": "LAL",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909100": {
+      "event_id": "401909100",
+      "date": "2026-12-26T01:00Z",
+      "name": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "short_name": "OKC @ MIN",
+      "away_team": "Oklahoma City Thunder",
+      "away_abbr": "OKC",
+      "home_team": "Minnesota Timberwolves",
+      "home_abbr": "MIN",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909101": {
+      "event_id": "401909101",
+      "date": "2026-12-26T03:30Z",
+      "name": "Denver Nuggets at Golden State Warriors",
+      "short_name": "DEN @ GS",
+      "away_team": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "home_team": "Golden State Warriors",
+      "home_abbr": "GS",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 10:30 PM EST",
       "winner_abbr": null
     }
   },
@@ -20266,7 +20331,12 @@
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-23T10:35:32.290183+00:00"
       }
-    }
+    },
+    "401909097": {},
+    "401909098": {},
+    "401909099": {},
+    "401909100": {},
+    "401909101": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -25366,6 +25436,29 @@
       "reminder_at": "2026-12-23T14:00:00+00:00",
       "reminder_sent_at": "2026-12-23T14:00:00.269605+00:00",
       "closes_at": "2026-12-23T16:59:00+00:00"
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "event_ids": [
+        "401909097",
+        "401909098",
+        "401909099",
+        "401909100",
+        "401909101"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-25T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-25T16:59:00+00:00"
     }
   }
 }
