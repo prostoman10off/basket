@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T12:48:04.058Z",
-  "source_updated_at": "2026-12-25T12:47:35.168890+00:00",
+  "updated_at": "2026-12-25T12:51:55.167Z",
+  "source_updated_at": "2026-12-25T12:51:19.097992+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8508,7 +8508,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
-        "voted_at": "2026-12-25T12:47:35.168890+00:00"
+        "voted_at": "2026-12-25T12:50:56.090375+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -8534,7 +8534,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
-        "voted_at": "2026-12-25T12:47:25.422303+00:00"
+        "voted_at": "2026-12-25T12:50:49.325845+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -8560,7 +8560,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "PHI",
         "picked_team": "Philadelphia 76ers",
-        "voted_at": "2026-12-25T12:47:17.695548+00:00"
+        "voted_at": "2026-12-25T12:50:42.876991+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -8586,7 +8586,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
-        "voted_at": "2026-12-25T12:47:08.468612+00:00"
+        "voted_at": "2026-12-25T12:50:35.511562+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
@@ -8610,9 +8610,9 @@
         "user_id": 58800473,
         "username": "AmaterasuOwned",
         "full_name": "Всеволод Воробьев",
-        "picked_abbr": "DEN",
-        "picked_team": "Denver Nuggets",
-        "voted_at": "2026-12-25T12:46:55.660541+00:00"
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-25T12:51:19.097992+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,
