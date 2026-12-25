@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T16:34:54.514Z",
-  "source_updated_at": "2026-12-23T16:59:00.748037+00:00",
+  "updated_at": "2026-12-25T06:54:34.551Z",
+  "source_updated_at": "2026-12-25T06:54:04.128233+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -832,6 +832,71 @@
       "home_abbr": "SA",
       "status": "pre",
       "status_detail": "Fri, October 23rd at 9:30 PM EDT",
+      "winner_abbr": null
+    },
+    "401909097": {
+      "event_id": "401909097",
+      "date": "2026-12-25T17:00Z",
+      "name": "San Antonio Spurs at New York Knicks",
+      "short_name": "SA @ NY",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "New York Knicks",
+      "home_abbr": "NY",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 12:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909098": {
+      "event_id": "401909098",
+      "date": "2026-12-25T19:30Z",
+      "name": "Miami Heat at Boston Celtics",
+      "short_name": "MIA @ BOS",
+      "away_team": "Miami Heat",
+      "away_abbr": "MIA",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 2:30 PM EST",
+      "winner_abbr": null
+    },
+    "401909099": {
+      "event_id": "401909099",
+      "date": "2026-12-25T22:00Z",
+      "name": "Philadelphia 76ers at Los Angeles Lakers",
+      "short_name": "PHI @ LAL",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "Los Angeles Lakers",
+      "home_abbr": "LAL",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909100": {
+      "event_id": "401909100",
+      "date": "2026-12-26T01:00Z",
+      "name": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "short_name": "OKC @ MIN",
+      "away_team": "Oklahoma City Thunder",
+      "away_abbr": "OKC",
+      "home_team": "Minnesota Timberwolves",
+      "home_abbr": "MIN",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401909101": {
+      "event_id": "401909101",
+      "date": "2026-12-26T03:30Z",
+      "name": "Denver Nuggets at Golden State Warriors",
+      "short_name": "DEN @ GS",
+      "away_team": "Denver Nuggets",
+      "away_abbr": "DEN",
+      "home_team": "Golden State Warriors",
+      "home_abbr": "GS",
+      "status": "pre",
+      "status_detail": "Fri, December 25th at 10:30 PM EST",
       "winner_abbr": null
     },
     "401909277": {
@@ -8426,6 +8491,56 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-10-23T06:34:20.107002+00:00"
+      }
+    },
+    "401909097": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-25T06:53:34.731508+00:00"
+      }
+    },
+    "401909098": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-25T06:53:42.595587+00:00"
+      }
+    },
+    "401909099": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-25T06:53:50.190667+00:00"
+      }
+    },
+    "401909100": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-25T06:53:57.253564+00:00"
+      }
+    },
+    "401909101": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-25T06:54:04.128233+00:00"
       }
     },
     "401909277": {
