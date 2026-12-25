@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:51:06.489Z",
-  "source_updated_at": "2026-12-25T08:50:37.730254+00:00",
+  "updated_at": "2026-12-25T08:52:46.290Z",
+  "source_updated_at": "2026-12-25T08:51:55.709957+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -8527,6 +8527,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-25T07:01:49.077114+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "MIA",
+        "picked_team": "Miami Heat",
+        "voted_at": "2026-12-25T08:51:27.026995+00:00"
       }
     },
     "401909099": {
@@ -8545,6 +8553,14 @@
         "picked_abbr": "PHI",
         "picked_team": "Philadelphia 76ers",
         "voted_at": "2026-12-25T07:01:55.139897+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "PHI",
+        "picked_team": "Philadelphia 76ers",
+        "voted_at": "2026-12-25T08:51:37.469597+00:00"
       }
     },
     "401909100": {
@@ -8555,6 +8571,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-25T06:53:57.253564+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-25T08:51:47.072007+00:00"
       }
     },
     "401909101": {
@@ -8565,6 +8589,14 @@
         "picked_abbr": "DEN",
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-12-25T06:54:04.128233+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-25T08:51:55.709957+00:00"
       }
     },
     "401909277": {
