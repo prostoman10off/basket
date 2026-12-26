@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:32:18.080264+00:00",
+  "updated_at": "2026-12-26T11:32:24.626523+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20712,6 +20712,14 @@
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
         "voted_at": "2026-12-26T09:12:45.937816+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-26T11:32:24.626523+00:00"
       }
     },
     "401910193": {
