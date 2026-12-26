@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:32:02.221565+00:00",
+  "updated_at": "2026-12-26T11:32:07.238891+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20634,6 +20634,14 @@
         "picked_abbr": "IND",
         "picked_team": "Indiana Pacers",
         "voted_at": "2026-12-26T09:12:25.275102+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "UTAH",
+        "picked_team": "Utah Jazz",
+        "voted_at": "2026-12-26T11:32:07.238891+00:00"
       }
     },
     "401910190": {
