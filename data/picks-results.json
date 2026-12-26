@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T09:14:27.636Z",
+  "updatedAt": "2026-12-26T09:14:52.246Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-26T09:14:27.504Z",
-    "currentSeason": "2026-12-26T09:14:27.452Z",
-    "previousSeason": "2026-12-26T09:14:27.452Z"
+    "picks": "2026-12-26T09:14:52.026Z",
+    "currentSeason": "2026-12-26T09:14:51.961Z",
+    "previousSeason": "2026-12-26T09:14:51.961Z"
   },
   "scoring": {
     "correct": 1,
@@ -2217,7 +2217,7 @@
       "playerPhoto": "Seva.jpg",
       "pickedTeamAbbr": "POR",
       "pickedTeamName": "Portland Trail Blazers",
-      "votedAt": "2026-12-26T09:13:50.833373+00:00",
+      "votedAt": "2026-12-26T09:14:31.518118+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
