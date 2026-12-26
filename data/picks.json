@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:32:07.238891+00:00",
+  "updated_at": "2026-12-26T11:32:12.899605+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20660,6 +20660,14 @@
         "picked_abbr": "NO",
         "picked_team": "New Orleans Pelicans",
         "voted_at": "2026-12-26T09:12:30.668956+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "BKN",
+        "picked_team": "Brooklyn Nets",
+        "voted_at": "2026-12-26T11:32:12.899605+00:00"
       }
     },
     "401910191": {
