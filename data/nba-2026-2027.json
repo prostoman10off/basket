@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-26T06:01:16.911Z",
+  "updatedAt": "2026-12-26T06:05:40.353Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401909101",
+      "name": "Denver Nuggets at Golden State Warriors",
+      "shortName": "DEN @ GS",
+      "date": "2026-12-26T03:30Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "abbreviation": "GS",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "score": 108
+      },
+      "awayTeam": {
+        "id": "7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "abbreviation": "DEN",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "score": 116
+      }
+    },
     {
       "id": "401909100",
       "name": "Oklahoma City Thunder at Minnesota Timberwolves",
