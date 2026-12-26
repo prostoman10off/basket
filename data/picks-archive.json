@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T01:29:41.314Z",
-  "source_updated_at": "2026-12-26T01:29:19.115154+00:00",
+  "updated_at": "2026-12-26T06:00:42.588Z",
+  "source_updated_at": "2026-12-26T06:00:21.076031+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -6331,6 +6331,110 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Wed, December 23rd at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910187": {
+      "event_id": "401910187",
+      "date": "2026-12-26T18:00Z",
+      "name": "Portland Trail Blazers at Washington Wizards",
+      "short_name": "POR @ WSH",
+      "away_team": "Portland Trail Blazers",
+      "away_abbr": "POR",
+      "home_team": "Washington Wizards",
+      "home_abbr": "WSH",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 1:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910188": {
+      "event_id": "401910188",
+      "date": "2026-12-26T20:30Z",
+      "name": "Charlotte Hornets at Atlanta Hawks",
+      "short_name": "CHA @ ATL",
+      "away_team": "Charlotte Hornets",
+      "away_abbr": "CHA",
+      "home_team": "Atlanta Hawks",
+      "home_abbr": "ATL",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 3:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910189": {
+      "event_id": "401910189",
+      "date": "2026-12-26T22:00Z",
+      "name": "Indiana Pacers at Utah Jazz",
+      "short_name": "IND @ UTAH",
+      "away_team": "Indiana Pacers",
+      "away_abbr": "IND",
+      "home_team": "Utah Jazz",
+      "home_abbr": "UTAH",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910190": {
+      "event_id": "401910190",
+      "date": "2026-12-26T23:00Z",
+      "name": "New Orleans Pelicans at Brooklyn Nets",
+      "short_name": "NO @ BKN",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Brooklyn Nets",
+      "home_abbr": "BKN",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910191": {
+      "event_id": "401910191",
+      "date": "2026-12-27T00:00Z",
+      "name": "Toronto Raptors at Orlando Magic",
+      "short_name": "TOR @ ORL",
+      "away_team": "Toronto Raptors",
+      "away_abbr": "TOR",
+      "home_team": "Orlando Magic",
+      "home_abbr": "ORL",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910192": {
+      "event_id": "401910192",
+      "date": "2026-12-27T01:00Z",
+      "name": "Detroit Pistons at Chicago Bulls",
+      "short_name": "DET @ CHI",
+      "away_team": "Detroit Pistons",
+      "away_abbr": "DET",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910193": {
+      "event_id": "401910193",
+      "date": "2026-12-27T01:00Z",
+      "name": "Phoenix Suns at Dallas Mavericks",
+      "short_name": "PHX @ DAL",
+      "away_team": "Phoenix Suns",
+      "away_abbr": "PHX",
+      "home_team": "Dallas Mavericks",
+      "home_abbr": "DAL",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910194": {
+      "event_id": "401910194",
+      "date": "2026-12-27T03:30Z",
+      "name": "Memphis Grizzlies at LA Clippers",
+      "short_name": "MEM @ LAC",
+      "away_team": "Memphis Grizzlies",
+      "away_abbr": "MEM",
+      "home_team": "LA Clippers",
+      "home_abbr": "LAC",
+      "status": "pre",
+      "status_detail": "Sat, December 26th at 10:30 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -19475,6 +19579,14 @@
         "voted_at": "2026-12-23T10:35:32.290183+00:00"
       }
     },
+    "401910187": {},
+    "401910188": {},
+    "401910189": {},
+    "401910190": {},
+    "401910191": {},
+    "401910192": {},
+    "401910193": {},
+    "401910194": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
