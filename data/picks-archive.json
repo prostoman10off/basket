@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T07:20:56.227Z",
-  "source_updated_at": "2026-12-26T06:44:14.708645+00:00",
+  "updated_at": "2026-12-26T09:13:35.063Z",
+  "source_updated_at": "2026-12-26T09:12:57.619671+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -19587,6 +19587,14 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-12-26T06:03:30.834405+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-26T09:12:13.639398+00:00"
       }
     },
     "401910188": {
@@ -19604,7 +19612,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "ATL",
         "picked_team": "Atlanta Hawks",
-        "voted_at": "2026-12-26T06:43:40.946218+00:00"
+        "voted_at": "2026-12-26T09:12:18.741395+00:00"
       }
     },
     "401910189": {
@@ -19622,7 +19630,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "IND",
         "picked_team": "Indiana Pacers",
-        "voted_at": "2026-12-26T06:43:46.297234+00:00"
+        "voted_at": "2026-12-26T09:12:25.275102+00:00"
       }
     },
     "401910190": {
@@ -19640,7 +19648,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "NO",
         "picked_team": "New Orleans Pelicans",
-        "voted_at": "2026-12-26T06:43:54.013769+00:00"
+        "voted_at": "2026-12-26T09:12:30.668956+00:00"
       }
     },
     "401910191": {
@@ -19656,9 +19664,9 @@
         "user_id": 58800473,
         "username": "AmaterasuOwned",
         "full_name": "Всеволод Воробьев",
-        "picked_abbr": "ORL",
-        "picked_team": "Orlando Magic",
-        "voted_at": "2026-12-26T06:43:59.295837+00:00"
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-26T09:12:40.962611+00:00"
       }
     },
     "401910192": {
@@ -19676,7 +19684,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
-        "voted_at": "2026-12-26T06:44:04.773677+00:00"
+        "voted_at": "2026-12-26T09:12:45.937816+00:00"
       }
     },
     "401910193": {
@@ -19694,7 +19702,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "PHX",
         "picked_team": "Phoenix Suns",
-        "voted_at": "2026-12-26T06:44:09.696116+00:00"
+        "voted_at": "2026-12-26T09:12:52.458009+00:00"
       }
     },
     "401910194": {
@@ -19712,7 +19720,7 @@
         "full_name": "Всеволод Воробьев",
         "picked_abbr": "MEM",
         "picked_team": "Memphis Grizzlies",
-        "voted_at": "2026-12-26T06:44:14.708645+00:00"
+        "voted_at": "2026-12-26T09:12:57.619671+00:00"
       }
     },
     "401914101": {
