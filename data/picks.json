@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:09:15.752442+00:00",
+  "updated_at": "2026-12-27T08:09:51.010331+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21050,6 +21050,14 @@
         "picked_abbr": "ORL",
         "picked_team": "Orlando Magic",
         "voted_at": "2026-12-27T06:58:32.726360+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "ORL",
+        "picked_team": "Orlando Magic",
+        "voted_at": "2026-12-27T08:09:51.010331+00:00"
       }
     },
     "401910200": {
