@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:56:52.207240+00:00",
+  "updated_at": "2026-12-27T06:58:10.201278+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -20948,6 +20948,14 @@
         "picked_abbr": "CLE",
         "picked_team": "Cleveland Cavaliers",
         "voted_at": "2026-12-27T06:55:49.070511+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "CLE",
+        "picked_team": "Cleveland Cavaliers",
+        "voted_at": "2026-12-27T06:58:10.201278+00:00"
       }
     },
     "401910197": {
