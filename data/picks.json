@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:59:19.361874+00:00",
+  "updated_at": "2026-12-27T06:54:45.086900+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -6928,6 +6928,162 @@
       "home_abbr": "LAC",
       "status": "pre",
       "status_detail": "Sat, December 26th at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910195": {
+      "event_id": "401910195",
+      "date": "2026-12-27T20:30Z",
+      "name": "Oklahoma City Thunder at Houston Rockets",
+      "short_name": "OKC @ HOU",
+      "away_team": "Oklahoma City Thunder",
+      "away_abbr": "OKC",
+      "home_team": "Houston Rockets",
+      "home_abbr": "HOU",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 3:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910196": {
+      "event_id": "401910196",
+      "date": "2026-12-27T23:00Z",
+      "name": "Washington Wizards at Cleveland Cavaliers",
+      "short_name": "WSH @ CLE",
+      "away_team": "Washington Wizards",
+      "away_abbr": "WSH",
+      "home_team": "Cleveland Cavaliers",
+      "home_abbr": "CLE",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910197": {
+      "event_id": "401910197",
+      "date": "2026-12-27T23:00Z",
+      "name": "Charlotte Hornets at Miami Heat",
+      "short_name": "CHA @ MIA",
+      "away_team": "Charlotte Hornets",
+      "away_abbr": "CHA",
+      "home_team": "Miami Heat",
+      "home_abbr": "MIA",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910198": {
+      "event_id": "401910198",
+      "date": "2026-12-27T23:00Z",
+      "name": "Brooklyn Nets at New York Knicks",
+      "short_name": "BKN @ NY",
+      "away_team": "Brooklyn Nets",
+      "away_abbr": "BKN",
+      "home_team": "New York Knicks",
+      "home_abbr": "NY",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910199": {
+      "event_id": "401910199",
+      "date": "2026-12-27T23:00Z",
+      "name": "Milwaukee Bucks at Orlando Magic",
+      "short_name": "MIL @ ORL",
+      "away_team": "Milwaukee Bucks",
+      "away_abbr": "MIL",
+      "home_team": "Orlando Magic",
+      "home_abbr": "ORL",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910200": {
+      "event_id": "401910200",
+      "date": "2026-12-27T23:00Z",
+      "name": "Utah Jazz at Sacramento Kings",
+      "short_name": "UTAH @ SAC",
+      "away_team": "Utah Jazz",
+      "away_abbr": "UTAH",
+      "home_team": "Sacramento Kings",
+      "home_abbr": "SAC",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 6:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910201": {
+      "event_id": "401910201",
+      "date": "2026-12-28T00:00Z",
+      "name": "Portland Trail Blazers at Detroit Pistons",
+      "short_name": "POR @ DET",
+      "away_team": "Portland Trail Blazers",
+      "away_abbr": "POR",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910202": {
+      "event_id": "401910202",
+      "date": "2026-12-28T00:00Z",
+      "name": "Atlanta Hawks at San Antonio Spurs",
+      "short_name": "ATL @ SA",
+      "away_team": "Atlanta Hawks",
+      "away_abbr": "ATL",
+      "home_team": "San Antonio Spurs",
+      "home_abbr": "SA",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910203": {
+      "event_id": "401910203",
+      "date": "2026-12-28T01:00Z",
+      "name": "Indiana Pacers at Denver Nuggets",
+      "short_name": "IND @ DEN",
+      "away_team": "Indiana Pacers",
+      "away_abbr": "IND",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910204": {
+      "event_id": "401910204",
+      "date": "2026-12-28T01:30Z",
+      "name": "Minnesota Timberwolves at Golden State Warriors",
+      "short_name": "MIN @ GS",
+      "away_team": "Minnesota Timberwolves",
+      "away_abbr": "MIN",
+      "home_team": "Golden State Warriors",
+      "home_abbr": "GS",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 8:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910205": {
+      "event_id": "401910205",
+      "date": "2026-12-28T02:00Z",
+      "name": "Philadelphia 76ers at LA Clippers",
+      "short_name": "PHI @ LAC",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "LA Clippers",
+      "home_abbr": "LAC",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910206": {
+      "event_id": "401910206",
+      "date": "2026-12-28T02:00Z",
+      "name": "Memphis Grizzlies at Los Angeles Lakers",
+      "short_name": "MEM @ LAL",
+      "away_team": "Memphis Grizzlies",
+      "away_abbr": "MEM",
+      "home_team": "Los Angeles Lakers",
+      "home_abbr": "LAL",
+      "status": "pre",
+      "status_detail": "Sun, December 27th at 9:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -20773,7 +20929,19 @@
         "picked_team": "Memphis Grizzlies",
         "voted_at": "2026-12-26T11:32:35.968548+00:00"
       }
-    }
+    },
+    "401910195": {},
+    "401910196": {},
+    "401910197": {},
+    "401910198": {},
+    "401910199": {},
+    "401910200": {},
+    "401910201": {},
+    "401910202": {},
+    "401910203": {},
+    "401910204": {},
+    "401910205": {},
+    "401910206": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -26002,6 +26170,36 @@
       "reminder_at": "2026-12-26T14:00:00+00:00",
       "reminder_sent_at": "2026-12-26T14:00:19.445598+00:00",
       "closes_at": "2026-12-26T16:59:00+00:00"
+    },
+    "2026-12-28": {
+      "date": "2026-12-28",
+      "event_ids": [
+        "401910195",
+        "401910196",
+        "401910197",
+        "401910198",
+        "401910199",
+        "401910200",
+        "401910201",
+        "401910202",
+        "401910203",
+        "401910204",
+        "401910205",
+        "401910206"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-27T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-27T16:59:00+00:00"
     }
   }
 }
