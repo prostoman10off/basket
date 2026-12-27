@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:58:43.660592+00:00",
+  "updated_at": "2026-12-27T06:58:50.754464+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21064,6 +21064,14 @@
         "picked_abbr": "SA",
         "picked_team": "San Antonio Spurs",
         "voted_at": "2026-12-27T06:56:28.956676+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "SA",
+        "picked_team": "San Antonio Spurs",
+        "voted_at": "2026-12-27T06:58:50.754464+00:00"
       }
     },
     "401910203": {
