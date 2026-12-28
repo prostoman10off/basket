@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:39:29.235691+00:00",
+  "updated_at": "2026-12-28T07:03:02.891635+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21302,6 +21302,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2026-12-28T06:38:44.283992+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-12-28T07:03:02.890714+00:00"
       }
     },
     "401910208": {
