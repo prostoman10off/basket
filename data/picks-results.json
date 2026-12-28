@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T06:39:57.519Z",
+  "updatedAt": "2026-12-28T07:03:45.697Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-28T06:39:57.345Z",
-    "currentSeason": "2026-12-28T06:39:57.286Z",
-    "previousSeason": "2026-12-28T06:39:57.286Z"
+    "picks": "2026-12-28T07:03:45.534Z",
+    "currentSeason": "2026-12-28T07:03:45.474Z",
+    "previousSeason": "2026-12-28T07:03:45.474Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 301,
       "correctPicks": 301,
       "wrongPicks": 177,
-      "pendingPicks": 0,
+      "pendingPicks": 4,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 478,
+      "totalPicks": 482,
       "gradedPicks": 478,
       "accuracy": 63,
       "place": 3
@@ -2030,6 +2030,23 @@
       "homeTeamAbbr": "DEN"
     },
     {
+      "id": "401910210_seva",
+      "gameId": "401910210",
+      "gameDate": "2026-12-29T03:30Z",
+      "gameName": "Minnesota Timberwolves at Denver Nuggets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "MIN",
+      "pickedTeamName": "Minnesota Timberwolves",
+      "votedAt": "2026-12-28T07:03:18.588511+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "MIN",
+      "homeTeamAbbr": "DEN"
+    },
+    {
       "id": "401910209_ivan",
       "gameId": "401910209",
       "gameDate": "2026-12-29T02:00Z",
@@ -2040,6 +2057,23 @@
       "pickedTeamAbbr": "PHX",
       "pickedTeamName": "Phoenix Suns",
       "votedAt": "2026-12-28T06:39:21.031428+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "GSW",
+      "homeTeamAbbr": "PHX"
+    },
+    {
+      "id": "401910209_seva",
+      "gameId": "401910209",
+      "gameDate": "2026-12-29T02:00Z",
+      "gameName": "Golden State Warriors at Phoenix Suns",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "GSW",
+      "pickedTeamName": "Golden State Warriors",
+      "votedAt": "2026-12-28T07:03:13.682761+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
@@ -2064,6 +2098,23 @@
       "homeTeamAbbr": "BOS"
     },
     {
+      "id": "401910208_seva",
+      "gameId": "401910208",
+      "gameDate": "2026-12-29T01:00Z",
+      "gameName": "Cleveland Cavaliers at Boston Celtics",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2026-12-28T07:03:08.017498+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "CLE",
+      "homeTeamAbbr": "BOS"
+    },
+    {
       "id": "401910207_ivan",
       "gameId": "401910207",
       "gameDate": "2026-12-29T00:30Z",
@@ -2074,6 +2125,23 @@
       "pickedTeamAbbr": "TOR",
       "pickedTeamName": "Toronto Raptors",
       "votedAt": "2026-12-28T06:38:44.283992+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NOP",
+      "homeTeamAbbr": "TOR"
+    },
+    {
+      "id": "401910207_seva",
+      "gameId": "401910207",
+      "gameDate": "2026-12-29T00:30Z",
+      "gameName": "New Orleans Pelicans at Toronto Raptors",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "NOP",
+      "pickedTeamName": "New Orleans Pelicans",
+      "votedAt": "2026-12-28T07:03:02.890714+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,

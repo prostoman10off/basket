@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T06:39:57.345Z",
-  "source_updated_at": "2026-12-28T06:39:29.235691+00:00",
+  "updated_at": "2026-12-28T07:03:45.534Z",
+  "source_updated_at": "2026-12-28T07:03:18.588511+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -20315,6 +20315,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2026-12-28T06:38:44.283992+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "NO",
+        "picked_team": "New Orleans Pelicans",
+        "voted_at": "2026-12-28T07:03:02.890714+00:00"
       }
     },
     "401910208": {
@@ -20325,6 +20333,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-28T06:39:29.234682+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-28T07:03:08.017498+00:00"
       }
     },
     "401910209": {
@@ -20335,6 +20351,14 @@
         "picked_abbr": "PHX",
         "picked_team": "Phoenix Suns",
         "voted_at": "2026-12-28T06:39:21.031428+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "GS",
+        "picked_team": "Golden State Warriors",
+        "voted_at": "2026-12-28T07:03:13.682761+00:00"
       }
     },
     "401910210": {
@@ -20345,6 +20369,14 @@
         "picked_abbr": "DEN",
         "picked_team": "Denver Nuggets",
         "voted_at": "2026-12-28T06:39:13.147976+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "MIN",
+        "picked_team": "Minnesota Timberwolves",
+        "voted_at": "2026-12-28T07:03:18.588511+00:00"
       }
     },
     "401914101": {
