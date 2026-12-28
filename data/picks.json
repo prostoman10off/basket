@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:24:51.762449+00:00",
+  "updated_at": "2026-12-28T06:02:46.622418+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -7084,6 +7084,58 @@
       "home_abbr": "LAL",
       "status": "pre",
       "status_detail": "Sun, December 27th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910207": {
+      "event_id": "401910207",
+      "date": "2026-12-29T00:30Z",
+      "name": "New Orleans Pelicans at Toronto Raptors",
+      "short_name": "NO @ TOR",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910208": {
+      "event_id": "401910208",
+      "date": "2026-12-29T01:00Z",
+      "name": "Cleveland Cavaliers at Boston Celtics",
+      "short_name": "CLE @ BOS",
+      "away_team": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910209": {
+      "event_id": "401910209",
+      "date": "2026-12-29T02:00Z",
+      "name": "Golden State Warriors at Phoenix Suns",
+      "short_name": "GS @ PHX",
+      "away_team": "Golden State Warriors",
+      "away_abbr": "GS",
+      "home_team": "Phoenix Suns",
+      "home_abbr": "PHX",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910210": {
+      "event_id": "401910210",
+      "date": "2026-12-29T03:30Z",
+      "name": "Minnesota Timberwolves at Denver Nuggets",
+      "short_name": "MIN @ DEN",
+      "away_team": "Minnesota Timberwolves",
+      "away_abbr": "MIN",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 10:30 PM EST",
       "winner_abbr": null
     }
   },
@@ -21241,7 +21293,11 @@
         "picked_team": "Memphis Grizzlies",
         "voted_at": "2026-12-27T08:10:56.533407+00:00"
       }
-    }
+    },
+    "401910207": {},
+    "401910208": {},
+    "401910209": {},
+    "401910210": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -26573,6 +26629,28 @@
       "reminder_at": "2026-12-27T14:00:00+00:00",
       "reminder_sent_at": "2026-12-27T14:00:19.100044+00:00",
       "closes_at": "2026-12-27T16:59:00+00:00"
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "event_ids": [
+        "401910207",
+        "401910208",
+        "401910209",
+        "401910210"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-28T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-28T16:59:00+00:00"
     }
   }
 }
