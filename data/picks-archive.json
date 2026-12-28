@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T02:25:19.580Z",
-  "source_updated_at": "2026-12-28T02:24:51.762449+00:00",
+  "updated_at": "2026-12-28T06:03:31.539Z",
+  "source_updated_at": "2026-12-28T06:03:07.459717+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -6591,6 +6591,58 @@
       "home_abbr": "LAL",
       "status": "pre",
       "status_detail": "Sun, December 27th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910207": {
+      "event_id": "401910207",
+      "date": "2026-12-29T00:30Z",
+      "name": "New Orleans Pelicans at Toronto Raptors",
+      "short_name": "NO @ TOR",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910208": {
+      "event_id": "401910208",
+      "date": "2026-12-29T01:00Z",
+      "name": "Cleveland Cavaliers at Boston Celtics",
+      "short_name": "CLE @ BOS",
+      "away_team": "Cleveland Cavaliers",
+      "away_abbr": "CLE",
+      "home_team": "Boston Celtics",
+      "home_abbr": "BOS",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910209": {
+      "event_id": "401910209",
+      "date": "2026-12-29T02:00Z",
+      "name": "Golden State Warriors at Phoenix Suns",
+      "short_name": "GS @ PHX",
+      "away_team": "Golden State Warriors",
+      "away_abbr": "GS",
+      "home_team": "Phoenix Suns",
+      "home_abbr": "PHX",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910210": {
+      "event_id": "401910210",
+      "date": "2026-12-29T03:30Z",
+      "name": "Minnesota Timberwolves at Denver Nuggets",
+      "short_name": "MIN @ DEN",
+      "away_team": "Minnesota Timberwolves",
+      "away_abbr": "MIN",
+      "home_team": "Denver Nuggets",
+      "home_abbr": "DEN",
+      "status": "pre",
+      "status_detail": "Mon, December 28th at 10:30 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -20255,6 +20307,10 @@
         "voted_at": "2026-12-27T06:59:13.496066+00:00"
       }
     },
+    "401910207": {},
+    "401910208": {},
+    "401910209": {},
+    "401910210": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
