@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T08:16:10.970Z",
-  "source_updated_at": "2026-12-28T07:03:18.588511+00:00",
+  "updated_at": "2026-12-28T12:57:01.865Z",
+  "source_updated_at": "2026-12-28T12:56:37.075805+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -20323,6 +20323,14 @@
         "picked_abbr": "NO",
         "picked_team": "New Orleans Pelicans",
         "voted_at": "2026-12-28T07:03:02.890714+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "TOR",
+        "picked_team": "Toronto Raptors",
+        "voted_at": "2026-12-28T12:56:15.796742+00:00"
       }
     },
     "401910208": {
@@ -20341,6 +20349,14 @@
         "picked_abbr": "BOS",
         "picked_team": "Boston Celtics",
         "voted_at": "2026-12-28T07:03:08.017498+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2026-12-28T12:56:23.596396+00:00"
       }
     },
     "401910209": {
@@ -20359,6 +20375,14 @@
         "picked_abbr": "GS",
         "picked_team": "Golden State Warriors",
         "voted_at": "2026-12-28T07:03:13.682761+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "PHX",
+        "picked_team": "Phoenix Suns",
+        "voted_at": "2026-12-28T12:56:30.629355+00:00"
       }
     },
     "401910210": {
@@ -20377,6 +20401,14 @@
         "picked_abbr": "MIN",
         "picked_team": "Minnesota Timberwolves",
         "voted_at": "2026-12-28T07:03:18.588511+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "DEN",
+        "picked_team": "Denver Nuggets",
+        "voted_at": "2026-12-28T12:56:37.075805+00:00"
       }
     },
     "401914101": {
