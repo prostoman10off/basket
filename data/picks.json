@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:39:08.144135+00:00",
+  "updated_at": "2026-12-29T06:39:14.311916+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21613,6 +21613,14 @@
         "picked_abbr": "OKC",
         "picked_team": "Oklahoma City Thunder",
         "voted_at": "2026-12-29T06:14:25.001248+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "OKC",
+        "picked_team": "Oklahoma City Thunder",
+        "voted_at": "2026-12-29T06:39:14.311916+00:00"
       }
     },
     "401910217": {
