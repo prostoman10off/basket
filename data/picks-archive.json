@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T06:43:35.493Z",
-  "source_updated_at": "2026-12-29T06:42:44.916178+00:00",
+  "updated_at": "2026-12-29T06:45:17.505Z",
+  "source_updated_at": "2026-12-29T06:44:54.518536+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -20737,6 +20737,14 @@
       }
     },
     "401910219": {
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2026-12-29T06:44:54.518536+00:00"
+      },
       "58800473": {
         "user_id": 58800473,
         "username": "AmaterasuOwned",

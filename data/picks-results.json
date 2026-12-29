@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-29T06:43:35.633Z",
+  "updatedAt": "2026-12-29T06:45:17.689Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-29T06:43:35.493Z",
-    "currentSeason": "2026-12-29T06:43:35.443Z",
-    "previousSeason": "2026-12-29T06:43:35.443Z"
+    "picks": "2026-12-29T06:45:17.505Z",
+    "currentSeason": "2026-12-29T06:45:17.442Z",
+    "previousSeason": "2026-12-29T06:45:17.442Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 319,
       "correctPicks": 319,
       "wrongPicks": 163,
-      "pendingPicks": 8,
+      "pendingPicks": 9,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 490,
+      "totalPicks": 491,
       "gradedPicks": 482,
       "accuracy": 66,
       "place": 1
@@ -2042,6 +2042,23 @@
     }
   ],
   "results": [
+    {
+      "id": "401910219_ivan",
+      "gameId": "401910219",
+      "gameDate": "2026-12-30T03:30Z",
+      "gameName": "Houston Rockets at Los Angeles Lakers",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "LAL",
+      "pickedTeamName": "Los Angeles Lakers",
+      "votedAt": "2026-12-29T06:44:54.518536+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "HOU",
+      "homeTeamAbbr": "LAL"
+    },
     {
       "id": "401910219_seva",
       "gameId": "401910219",
