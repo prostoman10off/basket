@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:39:14.311916+00:00",
+  "updated_at": "2026-12-29T06:39:19.828847+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21631,6 +21631,14 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2026-12-29T06:14:32.258342+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "POR",
+        "picked_team": "Portland Trail Blazers",
+        "voted_at": "2026-12-29T06:39:19.828847+00:00"
       }
     },
     "401910218": {
