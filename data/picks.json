@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:05:41.958731+00:00",
+  "updated_at": "2026-12-30T06:05:46.931784+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -7253,6 +7253,84 @@
       "home_abbr": "LAL",
       "status": "pre",
       "status_detail": "Tue, December 29th at 10:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910220": {
+      "event_id": "401910220",
+      "date": "2026-12-31T00:00Z",
+      "name": "New Orleans Pelicans at Detroit Pistons",
+      "short_name": "NO @ DET",
+      "away_team": "New Orleans Pelicans",
+      "away_abbr": "NO",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 7:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910221": {
+      "event_id": "401910221",
+      "date": "2026-12-31T00:30Z",
+      "name": "Washington Wizards at Toronto Raptors",
+      "short_name": "WSH @ TOR",
+      "away_team": "Washington Wizards",
+      "away_abbr": "WSH",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910222": {
+      "event_id": "401910222",
+      "date": "2026-12-31T01:00Z",
+      "name": "Boston Celtics at Chicago Bulls",
+      "short_name": "BOS @ CHI",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Chicago Bulls",
+      "home_abbr": "CHI",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910223": {
+      "event_id": "401910223",
+      "date": "2026-12-31T02:00Z",
+      "name": "Philadelphia 76ers at Phoenix Suns",
+      "short_name": "PHI @ PHX",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "Phoenix Suns",
+      "home_abbr": "PHX",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910224": {
+      "event_id": "401910224",
+      "date": "2026-12-31T02:00Z",
+      "name": "New York Knicks at Utah Jazz",
+      "short_name": "NY @ UTAH",
+      "away_team": "New York Knicks",
+      "away_abbr": "NY",
+      "home_team": "Utah Jazz",
+      "home_abbr": "UTAH",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910225": {
+      "event_id": "401910225",
+      "date": "2026-12-31T03:00Z",
+      "name": "Houston Rockets at Golden State Warriors",
+      "short_name": "HOU @ GS",
+      "away_team": "Houston Rockets",
+      "away_abbr": "HOU",
+      "home_team": "Golden State Warriors",
+      "home_abbr": "GS",
+      "status": "pre",
+      "status_detail": "Wed, December 30th at 10:00 PM EST",
       "winner_abbr": null
     }
   },
@@ -21748,7 +21826,13 @@
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2026-12-29T06:44:54.518536+00:00"
       }
-    }
+    },
+    "401910220": {},
+    "401910221": {},
+    "401910222": {},
+    "401910223": {},
+    "401910224": {},
+    "401910225": {}
   },
   "rounds": {
     "2026-10-06": {
@@ -27209,6 +27293,30 @@
       "reminder_at": "2026-12-29T14:00:00+00:00",
       "reminder_sent_at": null,
       "closes_at": "2026-12-29T16:59:00+00:00"
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "event_ids": [
+        "401910220",
+        "401910221",
+        "401910222",
+        "401910223",
+        "401910224",
+        "401910225"
+      ],
+      "participant_ids": [
+        "42552913",
+        "58800473",
+        "5280657145"
+      ],
+      "accepted_at": null,
+      "closed": false,
+      "closed_at": null,
+      "chat_id": -1003329582837,
+      "messages": {},
+      "reminder_at": "2026-12-30T14:00:00+00:00",
+      "reminder_sent_at": null,
+      "closes_at": "2026-12-30T16:59:00+00:00"
     }
   }
 }
