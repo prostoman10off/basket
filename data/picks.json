@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:08:34.350334+00:00",
+  "updated_at": "2026-12-30T06:08:39.969933+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -21835,6 +21835,14 @@
         "picked_abbr": "DET",
         "picked_team": "Detroit Pistons",
         "voted_at": "2026-12-30T06:07:43.236211+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "DET",
+        "picked_team": "Detroit Pistons",
+        "voted_at": "2026-12-30T06:08:39.969933+00:00"
       }
     },
     "401910221": {},
