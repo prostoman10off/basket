@@ -2,9 +2,40 @@
   "season": "2026-2027",
   "seasonStart": "2026-10-01",
   "seasonEnd": "2027-10-01",
-  "updatedAt": "2026-12-30T06:08:11.658Z",
+  "updatedAt": "2026-12-30T06:12:33.703Z",
   "source": "ESPN API",
   "seasonGames": [
+    {
+      "id": "401910219",
+      "name": "Houston Rockets at Los Angeles Lakers",
+      "shortName": "HOU @ LAL",
+      "date": "2026-12-30T03:30Z",
+      "statusName": "STATUS_FINAL",
+      "statusState": "post",
+      "statusDescription": "Final",
+      "isCompleted": true,
+      "stage": {
+        "label": "Регулярка",
+        "className": "regular"
+      },
+      "seriesText": "",
+      "homeTeam": {
+        "id": "13",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "abbreviation": "LAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "score": 131
+      },
+      "awayTeam": {
+        "id": "10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "abbreviation": "HOU",
+        "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "score": 113
+      }
+    },
     {
       "id": "401910217",
       "name": "Brooklyn Nets at Portland Trail Blazers",
