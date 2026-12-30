@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T06:06:27.422Z",
+  "updatedAt": "2026-12-30T06:08:11.957Z",
   "sourceUpdatedAt": {
-    "picks": "2026-12-30T06:06:27.211Z",
-    "currentSeason": "2026-12-30T06:06:27.148Z",
-    "previousSeason": "2026-12-30T06:06:27.148Z"
+    "picks": "2026-12-30T06:08:11.723Z",
+    "currentSeason": "2026-12-30T06:08:11.658Z",
+    "previousSeason": "2026-12-30T06:08:11.658Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 327,
       "correctPicks": 327,
       "wrongPicks": 163,
-      "pendingPicks": 1,
+      "pendingPicks": 2,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 491,
+      "totalPicks": 492,
       "gradedPicks": 490,
       "accuracy": 67,
       "place": 1
@@ -2072,6 +2072,23 @@
     }
   ],
   "results": [
+    {
+      "id": "401910220_ivan",
+      "gameId": "401910220",
+      "gameDate": "2026-12-31T00:00Z",
+      "gameName": "New Orleans Pelicans at Detroit Pistons",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2026-12-30T06:07:43.236211+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "NOP",
+      "homeTeamAbbr": "DET"
+    },
     {
       "id": "401910219_ivan",
       "gameId": "401910219",
