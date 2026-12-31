@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:39:41.460213+00:00",
+  "updated_at": "2026-12-31T06:39:48.393531+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22142,6 +22142,14 @@
         "picked_abbr": "ATL",
         "picked_team": "Atlanta Hawks",
         "voted_at": "2026-12-31T06:39:26.574343+00:00"
+      },
+      "5280657145": {
+        "user_id": 5280657145,
+        "username": "Garlan23",
+        "full_name": "Andrey",
+        "picked_abbr": "ATL",
+        "picked_team": "Atlanta Hawks",
+        "voted_at": "2026-12-31T06:39:48.393531+00:00"
       }
     },
     "401910228": {
