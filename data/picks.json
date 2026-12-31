@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:41:09.568032+00:00",
+  "updated_at": "2026-12-31T06:41:19.574643+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22246,6 +22246,14 @@
         "picked_abbr": "BKN",
         "picked_team": "Brooklyn Nets",
         "voted_at": "2026-12-31T06:40:14.282733+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BKN",
+        "picked_team": "Brooklyn Nets",
+        "voted_at": "2026-12-31T06:41:19.574643+00:00"
       }
     },
     "401910232": {
