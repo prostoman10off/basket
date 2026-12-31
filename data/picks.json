@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:41:45.068528+00:00",
+  "updated_at": "2026-12-31T06:42:01.135024+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22324,6 +22324,14 @@
         "picked_abbr": "NY",
         "picked_team": "New York Knicks",
         "voted_at": "2026-12-31T06:40:36.187959+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "NY",
+        "picked_team": "New York Knicks",
+        "voted_at": "2026-12-31T06:42:01.135024+00:00"
       }
     }
   },
@@ -27866,7 +27874,7 @@
         "58800473",
         "5280657145"
       ],
-      "accepted_at": null,
+      "accepted_at": "2026-12-31T06:42:01.135024+00:00",
       "closed": false,
       "closed_at": null,
       "chat_id": -1003329582837,
