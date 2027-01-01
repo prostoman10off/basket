@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T06:14:50.364687+00:00",
+  "updated_at": "2027-01-01T06:14:55.276863+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22502,6 +22502,14 @@
         "picked_abbr": "UTAH",
         "picked_team": "Utah Jazz",
         "voted_at": "2027-01-01T06:12:52.482482+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2027-01-01T06:14:55.276863+00:00"
       }
     }
   },
