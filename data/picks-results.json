@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T06:13:28.869Z",
+  "updatedAt": "2027-01-01T06:15:24.564Z",
   "sourceUpdatedAt": {
-    "picks": "2027-01-01T06:13:28.739Z",
-    "currentSeason": "2027-01-01T06:13:28.690Z",
-    "previousSeason": "2027-01-01T06:13:28.690Z"
+    "picks": "2027-01-01T06:15:24.322Z",
+    "currentSeason": "2027-01-01T06:15:24.251Z",
+    "previousSeason": "2027-01-01T06:15:24.251Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 321,
       "correctPicks": 321,
       "wrongPicks": 185,
-      "pendingPicks": 0,
+      "pendingPicks": 5,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 506,
+      "totalPicks": 511,
       "gradedPicks": 506,
       "accuracy": 63,
       "place": 3
@@ -2133,6 +2133,23 @@
   ],
   "results": [
     {
+      "id": "401910240_seva",
+      "gameId": "401910240",
+      "gameDate": "2027-01-02T02:30Z",
+      "gameName": "Boston Celtics at Utah Jazz",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2027-01-01T06:14:55.276863+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "UTA"
+    },
+    {
       "id": "401910240_andrei",
       "gameId": "401910240",
       "gameDate": "2027-01-02T02:30Z",
@@ -2148,6 +2165,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "BOS",
       "homeTeamAbbr": "UTA"
+    },
+    {
+      "id": "401910239_seva",
+      "gameId": "401910239",
+      "gameDate": "2027-01-02T01:30Z",
+      "gameName": "Dallas Mavericks at Houston Rockets",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "HOU",
+      "pickedTeamName": "Houston Rockets",
+      "votedAt": "2027-01-01T06:14:50.364687+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "HOU"
     },
     {
       "id": "401910239_andrei",
@@ -2167,6 +2201,23 @@
       "homeTeamAbbr": "HOU"
     },
     {
+      "id": "401910238_seva",
+      "gameId": "401910238",
+      "gameDate": "2027-01-02T01:00Z",
+      "gameName": "Philadelphia 76ers at Milwaukee Bucks",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2027-01-01T06:14:44.813528+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHI",
+      "homeTeamAbbr": "MIL"
+    },
+    {
       "id": "401910238_andrei",
       "gameId": "401910238",
       "gameDate": "2027-01-02T01:00Z",
@@ -2182,6 +2233,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "PHI",
       "homeTeamAbbr": "MIL"
+    },
+    {
+      "id": "401910236_seva",
+      "gameId": "401910236",
+      "gameDate": "2027-01-02T00:30Z",
+      "gameName": "Orlando Magic at Detroit Pistons",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2027-01-01T06:14:37.969728+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ORL",
+      "homeTeamAbbr": "DET"
     },
     {
       "id": "401910236_andrei",
@@ -2216,6 +2284,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "LAC",
       "homeTeamAbbr": "TOR"
+    },
+    {
+      "id": "401910235_seva",
+      "gameId": "401910235",
+      "gameDate": "2027-01-01T22:00Z",
+      "gameName": "San Antonio Spurs at Washington Wizards",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2027-01-01T06:14:32.255711+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "WAS"
     },
     {
       "id": "401910235_andrei",
