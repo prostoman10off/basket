@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T08:29:17.428Z",
-  "source_updated_at": "2027-01-01T06:32:56.750066+00:00",
+  "updated_at": "2027-01-01T13:20:36.602Z",
+  "source_updated_at": "2027-01-01T13:20:04.617861+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -21485,6 +21485,14 @@
         "picked_abbr": "TOR",
         "picked_team": "Toronto Raptors",
         "voted_at": "2027-01-01T06:32:35.061836+00:00"
+      },
+      "58800473": {
+        "user_id": 58800473,
+        "username": "AmaterasuOwned",
+        "full_name": "Всеволод Воробьев",
+        "picked_abbr": "LAC",
+        "picked_team": "LA Clippers",
+        "voted_at": "2027-01-01T13:20:04.617861+00:00"
       },
       "5280657145": {
         "user_id": 5280657145,

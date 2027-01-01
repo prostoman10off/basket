@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T08:29:17.612Z",
+  "updatedAt": "2027-01-01T13:20:36.744Z",
   "sourceUpdatedAt": {
-    "picks": "2027-01-01T08:29:17.428Z",
-    "currentSeason": "2027-01-01T08:29:17.362Z",
-    "previousSeason": "2027-01-01T08:29:17.362Z"
+    "picks": "2027-01-01T13:20:36.602Z",
+    "currentSeason": "2027-01-01T13:20:36.553Z",
+    "previousSeason": "2027-01-01T13:20:36.553Z"
   },
   "scoring": {
     "correct": 1,
@@ -50,10 +50,10 @@
       "points": 321,
       "correctPicks": 321,
       "wrongPicks": 185,
-      "pendingPicks": 5,
+      "pendingPicks": 6,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 511,
+      "totalPicks": 512,
       "gradedPicks": 506,
       "accuracy": 63,
       "place": 3
@@ -2347,6 +2347,23 @@
       "pickedTeamAbbr": "TOR",
       "pickedTeamName": "Toronto Raptors",
       "votedAt": "2027-01-01T06:32:35.061836+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAC",
+      "homeTeamAbbr": "TOR"
+    },
+    {
+      "id": "401910237_seva",
+      "gameId": "401910237",
+      "gameDate": "2027-01-02T00:30Z",
+      "gameName": "LA Clippers at Toronto Raptors",
+      "playerId": "seva",
+      "playerName": "Сева",
+      "playerPhoto": "Seva.jpg",
+      "pickedTeamAbbr": "LAC",
+      "pickedTeamName": "LA Clippers",
+      "votedAt": "2027-01-01T13:20:04.617861+00:00",
       "status": "pending",
       "points": 0,
       "winnerTeamAbbr": null,
