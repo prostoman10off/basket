@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T17:16:59.690Z",
-  "source_updated_at": "2026-12-31T16:59:11.618411+00:00",
+  "updated_at": "2027-01-01T06:07:40.863Z",
+  "source_updated_at": "2027-01-01T06:07:19.831994+00:00",
   "games": {
     "401898388": {
       "event_id": "401898388",
@@ -6955,6 +6955,84 @@
       "home_abbr": "PHX",
       "status": "pre",
       "status_detail": "Thu, December 31st at 9:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910235": {
+      "event_id": "401910235",
+      "date": "2027-01-01T22:00Z",
+      "name": "San Antonio Spurs at Washington Wizards",
+      "short_name": "SA @ WSH",
+      "away_team": "San Antonio Spurs",
+      "away_abbr": "SA",
+      "home_team": "Washington Wizards",
+      "home_abbr": "WSH",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 5:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910236": {
+      "event_id": "401910236",
+      "date": "2027-01-02T00:30Z",
+      "name": "Orlando Magic at Detroit Pistons",
+      "short_name": "ORL @ DET",
+      "away_team": "Orlando Magic",
+      "away_abbr": "ORL",
+      "home_team": "Detroit Pistons",
+      "home_abbr": "DET",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910237": {
+      "event_id": "401910237",
+      "date": "2027-01-02T00:30Z",
+      "name": "LA Clippers at Toronto Raptors",
+      "short_name": "LAC @ TOR",
+      "away_team": "LA Clippers",
+      "away_abbr": "LAC",
+      "home_team": "Toronto Raptors",
+      "home_abbr": "TOR",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 7:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910238": {
+      "event_id": "401910238",
+      "date": "2027-01-02T01:00Z",
+      "name": "Philadelphia 76ers at Milwaukee Bucks",
+      "short_name": "PHI @ MIL",
+      "away_team": "Philadelphia 76ers",
+      "away_abbr": "PHI",
+      "home_team": "Milwaukee Bucks",
+      "home_abbr": "MIL",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 8:00 PM EST",
+      "winner_abbr": null
+    },
+    "401910239": {
+      "event_id": "401910239",
+      "date": "2027-01-02T01:30Z",
+      "name": "Dallas Mavericks at Houston Rockets",
+      "short_name": "DAL @ HOU",
+      "away_team": "Dallas Mavericks",
+      "away_abbr": "DAL",
+      "home_team": "Houston Rockets",
+      "home_abbr": "HOU",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 8:30 PM EST",
+      "winner_abbr": null
+    },
+    "401910240": {
+      "event_id": "401910240",
+      "date": "2027-01-02T02:30Z",
+      "name": "Boston Celtics at Utah Jazz",
+      "short_name": "BOS @ UTAH",
+      "away_team": "Boston Celtics",
+      "away_abbr": "BOS",
+      "home_team": "Utah Jazz",
+      "home_abbr": "UTAH",
+      "status": "pre",
+      "status_detail": "Fri, January 1st at 9:30 PM EST",
       "winner_abbr": null
     },
     "401914101": {
@@ -21347,6 +21425,12 @@
         "voted_at": "2026-12-31T06:40:36.187959+00:00"
       }
     },
+    "401910235": {},
+    "401910236": {},
+    "401910237": {},
+    "401910238": {},
+    "401910239": {},
+    "401910240": {},
     "401914101": {
       "42552913": {
         "user_id": 42552913,
