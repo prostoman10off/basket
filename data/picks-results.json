@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T06:15:24.564Z",
+  "updatedAt": "2027-01-01T06:33:30.626Z",
   "sourceUpdatedAt": {
-    "picks": "2027-01-01T06:15:24.322Z",
-    "currentSeason": "2027-01-01T06:15:24.251Z",
-    "previousSeason": "2027-01-01T06:15:24.251Z"
+    "picks": "2027-01-01T06:33:30.447Z",
+    "currentSeason": "2027-01-01T06:33:30.386Z",
+    "previousSeason": "2027-01-01T06:33:30.386Z"
   },
   "scoring": {
     "correct": 1,
@@ -18,10 +18,10 @@
       "points": 339,
       "correctPicks": 339,
       "wrongPicks": 167,
-      "pendingPicks": 0,
+      "pendingPicks": 6,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 506,
+      "totalPicks": 512,
       "gradedPicks": 506,
       "accuracy": 67,
       "place": 1
@@ -2133,6 +2133,23 @@
   ],
   "results": [
     {
+      "id": "401910240_ivan",
+      "gameId": "401910240",
+      "gameDate": "2027-01-02T02:30Z",
+      "gameName": "Boston Celtics at Utah Jazz",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "BOS",
+      "pickedTeamName": "Boston Celtics",
+      "votedAt": "2027-01-01T06:32:56.750066+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "UTA"
+    },
+    {
       "id": "401910240_seva",
       "gameId": "401910240",
       "gameDate": "2027-01-02T02:30Z",
@@ -2165,6 +2182,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "BOS",
       "homeTeamAbbr": "UTA"
+    },
+    {
+      "id": "401910239_ivan",
+      "gameId": "401910239",
+      "gameDate": "2027-01-02T01:30Z",
+      "gameName": "Dallas Mavericks at Houston Rockets",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "HOU",
+      "pickedTeamName": "Houston Rockets",
+      "votedAt": "2027-01-01T06:32:49.643967+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "DAL",
+      "homeTeamAbbr": "HOU"
     },
     {
       "id": "401910239_seva",
@@ -2201,6 +2235,23 @@
       "homeTeamAbbr": "HOU"
     },
     {
+      "id": "401910238_ivan",
+      "gameId": "401910238",
+      "gameDate": "2027-01-02T01:00Z",
+      "gameName": "Philadelphia 76ers at Milwaukee Bucks",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "PHI",
+      "pickedTeamName": "Philadelphia 76ers",
+      "votedAt": "2027-01-01T06:32:43.048664+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "PHI",
+      "homeTeamAbbr": "MIL"
+    },
+    {
       "id": "401910238_seva",
       "gameId": "401910238",
       "gameDate": "2027-01-02T01:00Z",
@@ -2233,6 +2284,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "PHI",
       "homeTeamAbbr": "MIL"
+    },
+    {
+      "id": "401910236_ivan",
+      "gameId": "401910236",
+      "gameDate": "2027-01-02T00:30Z",
+      "gameName": "Orlando Magic at Detroit Pistons",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "DET",
+      "pickedTeamName": "Detroit Pistons",
+      "votedAt": "2027-01-01T06:32:24.653455+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "ORL",
+      "homeTeamAbbr": "DET"
     },
     {
       "id": "401910236_seva",
@@ -2269,6 +2337,23 @@
       "homeTeamAbbr": "DET"
     },
     {
+      "id": "401910237_ivan",
+      "gameId": "401910237",
+      "gameDate": "2027-01-02T00:30Z",
+      "gameName": "LA Clippers at Toronto Raptors",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "TOR",
+      "pickedTeamName": "Toronto Raptors",
+      "votedAt": "2027-01-01T06:32:35.061836+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "LAC",
+      "homeTeamAbbr": "TOR"
+    },
+    {
       "id": "401910237_andrei",
       "gameId": "401910237",
       "gameDate": "2027-01-02T00:30Z",
@@ -2284,6 +2369,23 @@
       "winnerTeamAbbr": null,
       "awayTeamAbbr": "LAC",
       "homeTeamAbbr": "TOR"
+    },
+    {
+      "id": "401910235_ivan",
+      "gameId": "401910235",
+      "gameDate": "2027-01-01T22:00Z",
+      "gameName": "San Antonio Spurs at Washington Wizards",
+      "playerId": "ivan",
+      "playerName": "Иван",
+      "playerPhoto": "Ivan.jpg",
+      "pickedTeamAbbr": "SAS",
+      "pickedTeamName": "San Antonio Spurs",
+      "votedAt": "2027-01-01T06:32:16.435472+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAS",
+      "homeTeamAbbr": "WAS"
     },
     {
       "id": "401910235_seva",
