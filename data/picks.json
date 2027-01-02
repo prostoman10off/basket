@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:07:18.794051+00:00",
+  "updated_at": "2027-01-02T09:07:28.488534+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22948,6 +22948,14 @@
         "picked_abbr": "POR",
         "picked_team": "Portland Trail Blazers",
         "voted_at": "2027-01-02T09:05:57.163225+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "BOS",
+        "picked_team": "Boston Celtics",
+        "voted_at": "2027-01-02T09:07:28.488534+00:00"
       }
     }
   },
@@ -28634,7 +28642,7 @@
         "58800473",
         "5280657145"
       ],
-      "accepted_at": null,
+      "accepted_at": "2027-01-02T09:07:28.488534+00:00",
       "closed": false,
       "closed_at": null,
       "chat_id": -1003329582837,
