@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-02T08:54:37.008Z",
+  "updatedAt": "2027-01-02T08:55:54.958Z",
   "sourceUpdatedAt": {
-    "picks": "2027-01-02T08:54:36.817Z",
-    "currentSeason": "2027-01-02T08:54:36.755Z",
-    "previousSeason": "2027-01-02T08:54:36.755Z"
+    "picks": "2027-01-02T08:55:54.807Z",
+    "currentSeason": "2027-01-02T08:55:54.758Z",
+    "previousSeason": "2027-01-02T08:55:54.758Z"
   },
   "scoring": {
     "correct": 1,
@@ -34,10 +34,10 @@
       "points": 339,
       "correctPicks": 339,
       "wrongPicks": 171,
-      "pendingPicks": 7,
+      "pendingPicks": 10,
       "latePicks": 0,
       "voidPicks": 0,
-      "totalPicks": 517,
+      "totalPicks": 520,
       "gradedPicks": 510,
       "accuracy": 66,
       "place": 2
@@ -2162,6 +2162,57 @@
     }
   ],
   "results": [
+    {
+      "id": "401910250_andrei",
+      "gameId": "401910250",
+      "gameDate": "2027-01-03T03:00Z",
+      "gameName": "Boston Celtics at Portland Trail Blazers",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "POR",
+      "pickedTeamName": "Portland Trail Blazers",
+      "votedAt": "2027-01-02T08:55:12.061662+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BOS",
+      "homeTeamAbbr": "POR"
+    },
+    {
+      "id": "401910249_andrei",
+      "gameId": "401910249",
+      "gameDate": "2027-01-03T02:00Z",
+      "gameName": "Sacramento Kings at Phoenix Suns",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "PHX",
+      "pickedTeamName": "Phoenix Suns",
+      "votedAt": "2027-01-02T08:55:04.037206+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "SAC",
+      "homeTeamAbbr": "PHX"
+    },
+    {
+      "id": "401910248_andrei",
+      "gameId": "401910248",
+      "gameDate": "2027-01-03T01:30Z",
+      "gameName": "Brooklyn Nets at Golden State Warriors",
+      "playerId": "andrei",
+      "playerName": "Андрей",
+      "playerPhoto": "Andrei.jpg",
+      "pickedTeamAbbr": "GSW",
+      "pickedTeamName": "Golden State Warriors",
+      "votedAt": "2027-01-02T08:54:52.552602+00:00",
+      "status": "pending",
+      "points": 0,
+      "winnerTeamAbbr": null,
+      "awayTeamAbbr": "BKN",
+      "homeTeamAbbr": "GSW"
+    },
     {
       "id": "401910246_andrei",
       "gameId": "401910246",
