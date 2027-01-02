@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:06:48.899559+00:00",
+  "updated_at": "2027-01-02T09:06:55.581122+00:00",
   "games": {
     "401902644": {
       "event_id": "401902644",
@@ -22844,6 +22844,14 @@
         "picked_abbr": "LAL",
         "picked_team": "Los Angeles Lakers",
         "voted_at": "2027-01-02T09:05:34.980270+00:00"
+      },
+      "42552913": {
+        "user_id": 42552913,
+        "username": "Ivan10off",
+        "full_name": "Иван Чириков",
+        "picked_abbr": "LAL",
+        "picked_team": "Los Angeles Lakers",
+        "voted_at": "2027-01-02T09:06:55.581122+00:00"
       }
     },
     "401910247": {
